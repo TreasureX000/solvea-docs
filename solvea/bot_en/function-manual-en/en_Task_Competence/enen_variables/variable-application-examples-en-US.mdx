@@ -1,0 +1,99 @@
+---
+title: "Practices for Variable application"
+description: "So how can we unleash the power of variables to get the best results with solvea? Next, we will use a few scenarios to illustrate.Multi-category, model product response scenarioFor"
+legacyId: 33061
+legacySlug: "variable-application-examples-en-US"
+taxonomy: "bot_en"
+category: "Guide / Task Competence / Variables"
+author: "Cassie Zhuang"
+date: "2025-08-08T08:48:01.000Z"
+sourceUrl: "https://www.voc.ai/docs/bot/variable-application-examples-en-US"
+---
+
+So how can we unleash the power of variables to get the best results with solvea? Next, we will use a few scenarios to illustrate.
+
+# **Multi-category, model product response scenario**
+
+For e-commerce sellers, it usually involves multiple product categories, as well as different product models or SKUs. In the pre-sales and after-sales service scenarios, different models of products often correspond to different issues and response methods. How can Solvea ensure to provide precise and correct answers based on specific categories and models?
+
+**In the past** required the use of intent, strategy, and complex Multi-Agent setups to achieve the correct response effect.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-07/332dc96d-b136-403c-ba66-2dd3816b508d.png)
+
+**Now** only requires a simple Single Agent to achieve more precise response effects.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-07/db257c1c-bf78-49e5-bfaf-cefbd5b0c312.png)
+
+##
+
+## **How can this effect be achieved?**
+
+## **Step1: Variable Configuration**
+
+**1\. Configure Category System Predefined Variables**
+
+① Recommend turning on "AI Extraction" to let Solvea automatically identify categories.
+
+💡If you want more precise category recognition, you can turn off smart retrieval and add keywords for matching.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-07/4e700106-8a29-49ac-ab71-ec46304bfc82.png)
+
+② add category options
+
+If "AI Extraction" is not enabled, you must include the relevant "keywords" for variable values.
+
+⚠️ Currently, only one keyword can be added!
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-07/32582c5f-9e8f-4aab-9bc3-9b2693a665c6.png)
+
+If "AI Extraction" is enabled, the "Description" of the variable value must be added.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-07/d1a43b2a-cc41-4746-b341-ededfa35cb5d.png)
+
+**2\. Configure model numbers, SKUs, and other custom variables**
+
+You can configure variables such as model, SKU, etc., according to the needs of the business scenario to assist in organizing and accurately recalling knowledge.
+
+👉 Operation steps: [https://www.voc.ai/cn/docs/bot/customized-variables](https://www.voc.ai/cn/docs/bot/customized-variables)
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-07/4a11b4c2-f784-4453-af29-0011beac273c.png)
+
+## **Step2: Knowledge organization and variable matching**
+
+**1\. Knowledge folder hierarchy is organized in a clear manner and matches variables.**
+
+Best way to organize:
+
+Level 1: Brand or Site
+
+Level 2: Category.
+
+Level 3: Model or SKU.
+
+(You can reduce levels and change the order according to the specific situation.)
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-07/3fec2ebc-d29e-4f58-817a-95e7a8a99f21.png)
+
+**2\. The title of the knowledge needs to include the product model or SKU, and remain consistent with the variable value.**
+
+**⚠️**Attention: Variables matched in the knowledge folder only work when recalling knowledge. Solvea cannot perceive the folder information while generating replies, so it is necessary to add the product model or SKU in the title of the knowledge to improve the accuracy of the response.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-07/4d787427-4bc9-48dc-931f-9711b5ce221e.png)
+
+**3\. General knowledge needs to be manually tagged.**
+
+💡To ensure that general knowledge can be successfully recalled in actual conversations, it is essential to tag it; otherwise, it may not be hit due to insufficient weight.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-07/bbdf7c2f-d44d-49d9-af88-ba81b1149769.png)
+
+**Operation steps:**
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-07/079f4767-2b8f-4e08-9445-4444462c0a67.png)
+
+## Step3: Single Agent setup
+
+When using the **KB\_Reply** tool in PE, Solvea will automatically recall knowledge related to product models or SKUs in replies.
+
+In order to reply more accurately, it is necessary to emphasize in PE that only knowledge with the same category or model information should be used.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-07/c5958351-2653-49e7-8a91-f01abb9988a1.png)

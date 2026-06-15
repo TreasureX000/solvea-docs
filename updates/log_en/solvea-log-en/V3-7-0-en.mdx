@@ -1,0 +1,137 @@
+---
+title: "【V3.7.0】Livechat Analytics, Chat History, and Custom Icons；Knowledge Q&A Nodes, Batch Multi-Turn Testing, and Global Prompt Configuration；Multi-Turn AI Self-Learning, Knowledge Base Variable Logic Upgrade；New Member Management，Custom Variable Display in Tickets；AI Quality Inspection for Amazon Tickets"
+description: "We're thrilled to announce a comprehensive update across Solvea's core modules: Livechat, Chatflow, Knowledge Base, Helpdesk (Beta), and Voice AI (Beta). This release focuses on en"
+legacyId: 33592
+legacySlug: "V3.7.0-en"
+taxonomy: "log_en"
+category: "Solvea"
+author: "Cassie Zhuang"
+date: "2026-01-09T09:51:20.000Z"
+sourceUrl: "https://www.voc.ai/docs/log/V3.7.0-en"
+---
+
+We're thrilled to announce a comprehensive update across Solvea's core modules: **Livechat, Chatflow, Knowledge Base, Helpdesk (Beta), and Voice AI (Beta)**. This release focuses on enhancing conversion analysis, refining conversational experiences, boosting configuration efficiency, and streamlining knowledge management. With numerous feature upgrades and optimizations, Solvea is now more powerful and efficient than ever, empowering your team to achieve new levels of productivity and customer satisfaction.
+
+# **【Livechat 】**
+
+## **Livechat Pre-sales Conversion Analytics Upgrade — Unify Your Conversion Journey**
+
+![image](https://cdn.shulex-voc.com/assets/1767944923702/livechat-report.gif)
+
+Gain real-time insights into your Livechat pre-sales conversion performance with our enhanced analytics report. Integrated with our **new product recommendation capabilities**, this report tracks the entire conversion funnel—**from visits and interactions to recommendations, cart additions, and orders**—allowing you to precisely evaluate the value driven by your AI customer service.
+
+## **Enhanced Chat History Viewing — Instant Access to Past Conversations**
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-01-09/ef830679-0e5e-4e8c-b821-8ebe904da6eb.png)
+
+We've optimized the Livechat conversation history viewing experience by adding a direct access point for historical messages. Users can now click a button to retrieve all conversation records instantly, eliminating the need for endless scrolling and making it easier to find past interactions.
+
+## **Customizable Livechat Entry Icon — Brand Your Customer Touchpoint**
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-01-09/e8ca3638-af93-4f52-a35f-73d7e7e07c29.png)
+
+Personalize your Livechat entry point with custom icons. You can now edit or upload your brand's exclusive icon, enhancing brand recognition and ensuring consistency with your overall visual identity.
+
+How to set it up: Integration -> Livechat -> Appearance & Personalization -> LiveChat icon -> Add
+
+## **Other Livechat Enhancements**
+
+1.  **\- Product Recommendation Image Search Upgrade:** Improves recommendation accuracy, helping users quickly locate target products.
+
+# **【Chatflow】**
+
+## **Knowledge Node Split Upgrade — Precision Control for Every Interaction**
+
+![image](https://cdn.shulex-voc.com/assets/1767931365725/livechat-node.gif)
+
+Our Chatflow Knowledge node has been upgraded and split into two independent nodes: **Pure Knowledge Reply Node** and **Knowledge Interaction Node**. This allows for flexible selection based on the complexity of the knowledge response, preventing scenarios where the AI engages in multiple turns when only a single response is needed before proceeding to the next node.
+
+Recommendation:
+
+1.  **\- Pure Knowledge Reply Node**: Ideal for simple scenarios where the AI provides a single knowledge-based response and then moves to the next step without waiting for customer input.
+2.  \- **Knowledge Interaction Node**: Suitable for complex knowledge responses that require the AI to engage in multiple turns based on customer input before proceeding.
+
+## **Batch Multi-Turn Testing — Streamline Your Optimization**
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-01-09/d216452d-ad4b-4a14-9e7d-c199a1e1312d.png)
+
+Introducing our new batch multi-turn testing feature. Download a template, fill in multi-turn user messages, and quickly validate the effectiveness of your Chatflow's multi-turn conversations. This significantly reduces testing time and boosts optimization efficiency.
+
+## **Global Prompt Configuration — Define Once, Apply Everywhere**
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-01-09/4cd31660-97d8-49c7-ae59-aad5b6eb3a79.png)
+
+Now supporting global Prompt configuration for Chatflow. Define roles and background information once, and it applies across all nodes, drastically improving Chatflow configuration efficiency. You no longer need to fill in the "#Role" repeatedly.
+
+## **Enhanced Chatflow & Report Linkage**
+
+We've upgraded the linkage between Chatflow and reports, providing clear monitoring of Chatflow's operational performance:
+
+1.  \- "Tool call failures" are now categorized under **"Call Tool Error"** for agent transfer.
+2.  \- When using the agent transfer tool in PE, the **transfer reason** will be mapped to the **"explain" field** in the exported report.
+3.  \-The **name of the agent transfer node** will be mapped as the transfer reason in the **"explain" field**.
+
+## **Optimized Parameter Extraction Node**
+
+The **Parameter Extraction Node** now supports multiple data sources, improving the success rate of parameter extraction.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-01-09/fbb3e65a-b1cd-4a1a-a943-1a746db7e5fb.png)
+
+# **【Knowledge Base】**
+
+## **Variable Application Logic Upgrade — More Accurate Knowledge Retrieval**
+
+We've upgraded the Knowledge Base's **variable application logic**. If a knowledge folder is specified in the Agent, the system will execute the selected variable application mode within that folder, replacing the previous logic of default weighted retrieval when a knowledge scope was specified. This significantly enhances knowledge retrieval accuracy.
+
+## **AI Self-Learning Supports Multi-Turn Conversations — Comprehensive Learning**
+
+Our Knowledge Base **AI self-learning capability** has been upgraded. For tickets escalated to human agents due to missing or irrelevant knowledge:
+
+1.  **\- \[Previously\]:** The AI could only learn from the first turn of human conversation after escalation.
+2.  **\- \[Now\]:** The AI can learn from **subsequent multi-turn human conversations** and automatically add them to the Knowledge Base, expanding the scope of knowledge learning and making the Knowledge Base more comprehensive.
+
+# **【Helpdesk（Beta）】**
+
+## New Member Management Module — Adapt to Your Unique Needs
+
+![image](https://cdn.shulex-voc.com/assets/1767931382296/helpdesk-member.gif)
+
+Our new Member Management module is officially launched, supporting the editing of member roles, custom role types, and configuration of member permissions. This allows for precise alignment with your customer service team's management requirements, enabling personalized team management.
+
+[User Guide](https://www.voc.ai/cn/docs/helpdesk/helpdesk_accountmanagement)
+
+## Customizable Variable Display in Ticket Details — Comprehensive Information Presentation
+
+![image](https://cdn.shulex-voc.com/assets/1767944881584/ticket-variable.gif)
+
+Now supporting the display of specified custom variables in different modules of the ticket details. This allows for flexible configuration of information display based on business needs, making ticket details more comprehensive and precisely meeting personalized business requirements.
+
+[User Guide](https://www.voc.ai/cn/docs/helpdesk/helpdesk_customvariables)
+
+## Amazon In-Station Message Support AI Quality Inspection for Human Replies
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-01-09/9e81e1be-e9bf-4e14-9b07-23e38f0ad103.png)
+
+When human agents reply to Amazon in-station messages, the system will perform AI quality inspection using custom inspection items. This allows for real-time detection of issues in reply content, effectively preventing customer dissatisfaction caused by incorrect replies and ensuring service quality.
+
+How to set it up: AI Quality Inspection -> Custom Quality Inspection -> Select "Customer Reply" -> Select "Stop Reply and Transfer to Human" -> Complete other configurations
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-01-09/b867b38f-16be-4377-87a0-f85072fed3ed.png)
+
+## Other Helpdesk Enhancements
+
+1.  \- New "No Tag" Option in Ticket Filtering: Quickly filter untagged tickets, improving ticket management efficiency.
+2.  \-Enhanced Email Forwarding Capability: Forwarded emails now retain original quoted content, and support direct forwarding without entering text.
+3.  **\-** Amazon in-station messages have a new feature to display the original text, which efficiently assists customer service representatives in replying.
+
+# **【Voice AI (Beta)】**
+
+## Expanded Voice Agent Tones — Richer Personalized Voice Expression
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-01-09/b2bcf914-5228-4d9a-9855-2ac43f38a7d0.png)
+
+Voice Agent now offers over 470 new selectable voice tones. Additionally, it supports fine-grained adjustment of speech rate, pitch, volume, and emotion, enriching personalized voice expression.
+
+## Other improvements
+
+1.  \- The Voice Agent has newly added the ability to query product knowledge based on SKU and product model. To enable this capability, you need to contact the technical staff of the voice team first.

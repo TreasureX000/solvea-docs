@@ -1,0 +1,56 @@
+---
+title: "访问官网速度慢该怎么办？"
+description: "💡访问官网速度慢的解决方法指南很多用户反馈说国内访问官网会有延迟、访问速度慢的问题，这可以通过切换域名的方法来解决。以域名desk.shulex.com 作为案例，可以尝试替换为以下任一域名：desk-cdn.shulex.com（优先考虑）desk-cn.shulex.com若是替换后还是没有解决问题可以找研发帮忙处理具体案例：1.当访问地址是工单：htt"
+legacyId: 33037
+legacySlug: "slow-website-access-issues-guide"
+taxonomy: "bot_cn"
+category: "📋 功能使用手册 / 常见问题"
+author: "Cassie Zhuang"
+date: "2025-08-06T07:30:42.000Z"
+sourceUrl: "https://www.voc.ai/cn/docs/bot/slow-website-access-issues-guide"
+---
+
+# **💡访问官网速度慢的解决方法指南**
+
+很多用户反馈说国内访问官网会有延迟、访问速度慢的问题，这可以通过切换域名的方法来解决。
+
+以域名**desk.shulex.com** 作为案例，可以尝试替换为以下任一域名：
+
+1.  **desk-cdn.shulex.com（优先考虑）**
+2.  **desk-cn.shulex.com**
+
+若是替换后还是没有解决问题可以找研发帮忙处理
+
+## **具体案例：**
+
+1.当访问地址是工单：[https://desk.shulex.com/#/ticket/views/all\_list/2391408](https://desk.shulex.com/#/ticket/views/all_list/2391408) ，可尝试使用
+
+1.  [https://desk-cn.shulex.com/#/ticket/views/all\_list/239140](https://desk-cn.shulex.com/#/ticket/views/all_list/239140)
+2.  [https://desk-cdn.shulex.com/#/ticket/views/all\_list/239140](https://desk-cdn.shulex.com/#/ticket/views/all_list/239140)
+
+2.当访问地址是BOT： [https://apps.voc.ai/chatbot#/inbox](https://apps.voc.ai/chatbot#/inbox) ，可尝试使用
+
+1.  [https://desk-cn.shulex.com/chatbot#/inbox](https://desk-cn.shulex.com/chatbot#/inbox)
+2.  [https://desk-cdn.shulex.com/chatbot#/inbox](https://desk-cdn.shulex.com/chatbot#/inbox)
+
+###
+
+# **如何检查网络？**
+
+您可以通过 ping 命令检测访问速度，判断网络是否异常。
+
+**「以检查访问域名desk.shulex.com为例」**
+
+**MAC电脑**：打开控制台，执行ping desk.shulex.com
+
+**Windwos电脑：** 开始->搜索cmd 回车进入控制台 ->执行 ping desk.shulex.com -t
+
+## **异常情况**
+
+如果出现断断续续或是连续出现Request timeout，说明存在丢包问题，需要切换域名。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-06/7f84614b-fc9f-45b2-a63f-f21cb97d7fe0.png)
+
+**解决方法：**尝试ping desk-cn.shulex.com 或 desk-cdn.shulex.com 域名直到正常（如下图），稳定无丢包情况，则可使用该对应的域名。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-06/65d9fb10-c01f-49af-9e67-9dff3f957b3e.png)

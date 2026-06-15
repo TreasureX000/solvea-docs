@@ -1,0 +1,111 @@
+---
+title: "告警通知"
+description: "Solvea 支持配置异常告警通知，覆盖钉钉群、飞书群及邮件多渠道，实时推送异常信息，助力快速发现问题、及时落地应对方案。操作步骤点击右上角的“预警通知”，进入设置模块。① 点击“添加告警设置”② 输入质检告警规则名称③ 选择需要被告警的质检项💡 若选择多个质检项，则命中任一质检项都会触发此告警。④ 选择通知的时间- 立即通知：出现问题立即通知。- 每日指定"
+legacyId: 33533
+legacySlug: "alert-notification"
+taxonomy: "bot_cn"
+category: "📋 功能使用手册 / AI 安全"
+author: "Cassie Zhuang"
+date: "2025-12-26T04:06:35.000Z"
+sourceUrl: "https://www.voc.ai/cn/docs/bot/alert-notification"
+---
+
+Solvea 支持配置异常告警通知，覆盖钉钉群、飞书群及邮件多渠道，实时推送异常信息，助力快速发现问题、及时落地应对方案。
+
+# **操作步骤**
+
+点击右上角的“预警通知”，进入设置模块。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-26/2323f9f2-c18f-42ff-9ac3-9d74d097318d.png)
+
+**① 点击“添加告警设置”**
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-26/3ee220ac-c707-4587-a1e0-2b604a74710b.png)
+
+**② 输入质检告警规则名称**
+
+**③ 选择需要被告警的质检项**
+
+💡 若选择多个质检项，则命中任一质检项都会触发此告警。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-26/2c6c5ac1-2f50-4970-813f-eef9a578d6f3.png)
+
+**④ 选择通知的时间**
+
+1.  \- 立即通知：出现问题立即通知。
+2.  \- 每日指定时间汇总通知：每日在选择的时间通知最近 24 小时的所有质检问题。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-26/5f52474e-da29-4c70-9641-0dd2830b17ad.png)
+
+⑤ 选择通知的渠道
+
+1.  \- 邮件：输入收件邮箱地址。
+2.  \- 钉钉：输入钉钉群的**机器人名称**以及**Webhook URL**
+3.  \- 飞书：输入飞书群的**机器人名称**以及**Webhook URL**
+
+💡 创建钉钉群机器人以及飞书群机器人的操作指南在本文最后 - 附：群机器人搭建指南
+
+# **告警消息**
+
+在“告警消息”模块可以查看所有的历史告警记录。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-26/cc6c2b43-fefc-40d9-b51e-e020255d81cb.png)
+
+#
+
+# ﻿**附：群机器人搭建指南**
+
+## **钉钉**
+
+**前提条件：**已经创建了用于接受告警通知的钉钉群。
+
+① 单击右上角群设置图标。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-26/219accd2-9afa-45d8-8759-6f55453a9e46.png)
+
+② 在群设置面板单击**“机器人”**。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-26/4810594a-9bf6-4273-9009-d784a70d6deb.png)
+
+③ 在智能群助手面板单击添加机器人，继续单击**添加机器人**，然后选择**添加自定义**。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-26/690ea14a-a18d-4e06-8b8a-bcd97b9be9fb.png)
+
+④ 在机器人详情对话框单击添加。
+
+⑤ 在添加机器人对话框中执行以下操作。
+
+1.  \- 设置机器人头像和名字。
+2.  \- 安全设置选中自定义关键词，设置关键词为告警。
+3.  \- 选中我已阅读并同意《自定义机器人服务及免责条款》。
+4.  \- 单击完成。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-26/4d5f01db-7bdc-4035-a4df-3add95b8b393.png)
+
+⑥复制生成的机器人**Webhook地址**，然后单击完成。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-26/477ed205-7108-44fe-8a22-d6149bff5d8d.png)
+
+详细说明请参考：
+
+[https://help.aliyun.com/zh/arms/alarm-operation-center/obtain-the-webhook-url-of-a-dingtalk-chatbot](https://help.aliyun.com/zh/arms/alarm-operation-center/obtain-the-webhook-url-of-a-dingtalk-chatbot)
+
+## **飞书**
+
+**前提条件：**已经创建了用于接受告警通知的飞书
+
+① 在飞书群右上角选择 **“设置”**，然后单击**“群机器人”。**
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-26/22d630bf-b82c-4f58-a2f7-251033d8fa2e.png)
+
+② 在群机器人面板单击**添加机器人**，然后选择**自定义机器人**。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-26/a2ec53ea-0048-4f86-a0c9-e0db45a92432.png)
+
+③ 在机器人配置页设置**机器人名称和描述**，然后单击**添加。**
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-26/2ce8e96d-6328-462b-9675-93c6c1e5d9e5.png)
+
+④ 复制**Webhook地址**，然后选中**自定义关键词**并输入关键词为**告警**。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-26/3dcbd05c-4016-47e4-a872-612a150bd2b7.png)

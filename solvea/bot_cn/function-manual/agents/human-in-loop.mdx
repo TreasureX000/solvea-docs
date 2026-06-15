@@ -1,0 +1,120 @@
+---
+title: "Human in Loop 人机协同"
+description: "Human in Loop（人机协同）是 AI 与人工协同处理客诉的功能，适配AI 自动处理中需人工补全信息 / 审批确认才能继续的场景。典型使用场景：- 补发场景：AI 需要客服提供补单单号和 Return Label，才能继续回复消费者- 审批场景：AI 需要客服确认是否同意这个操作。以前需要转人工处理的场景，现在仅需人工完成节点操作，AI 自动走完剩余"
+legacyId: 33937
+legacySlug: "human-in-loop"
+taxonomy: "bot_cn"
+category: "📋 功能使用手册 / Solvea 任务能力"
+author: "Cassie Zhuang"
+date: "2026-04-15T09:11:05.000Z"
+sourceUrl: "https://www.voc.ai/cn/docs/bot/human-in-loop"
+---
+
+Human in Loop（人机协同）是 AI 与人工协同处理客诉的功能，适配**AI 自动处理中需人工补全信息 / 审批确认才能继续**的场景。
+
+典型使用场景：
+
+1.  \- 补发场景：AI 需要客服提供补单单号和 Return Label，才能继续回复消费者
+2.  \- 审批场景：AI 需要客服确认是否同意这个操作。
+
+以前需要转人工处理的场景，现在仅需人工完成节点操作，AI 自动走完剩余全流程，大幅提升 AI 消息回复率、工单解决率与客诉处理效率。
+
+**本章学习内容：**
+
+1.  \- Chatflow 中 Human in Loop 节点的配置方法，设置人工介入的关键节点规则
+2.  \- Inbox 中需人工介入工单的查看与操作方法
+3.  \- Helpdesk 中需人工介入工单的查看、权限规则与操作
+
+# Chatflow：Human in Loop 节点配置
+
+“Human in Loop” 节点可以设置 AI 在处理流程中需要人工介入的时机和方式。支持 2 种协同模式：
+
+1.  **\- 审批**：人工选择「同意 / 拒绝」，AI 按选择执行对应分支流程
+2.  **\- 填写**：人工补充 AI 无法获取的信息，AI 获取后继续执行流程
+
+**操作步骤：**
+
+① 添加描述。（这段描述将会在 Inbox / Helpdesk 展示，提示人工客服需要完成的操作）
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-04-15/d6942be9-2aec-47a8-9173-7545117f5896.png)
+
+② 选择人工协同的类型并完成配置
+
+1.  \- 审批模式：无需额外字段配置，系统自动生成「同意 / 拒绝」操作按钮
+2.  \- 填写模式：添加人工需填写的**字段名**以及**字段类型**，支持文本、选项、附件 3 种类型，可配置多字段
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-04-15/82dbd8ce-bb5d-4b51-9420-d1f34e385516.png)
+
+示例：选择填写模式，新增字段名「return label」，类型选择「附件」。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-04-15/bbc4235c-83b2-4a78-8610-96a0a1bc87e8.png)
+
+③ 连接后续流程节点
+
+1.  \- 审批模式：分别为「同意 / 拒绝」分支连接对应后续节点
+2.  \- 填写模式：推荐后续连接**「Agent」节点**，在 prompt 中引用配置的字段，将人工填写的信息用于 AI 后续处理与回复
+
+示例：在故障排除 Chatflow 中，加入人工提供运单号的 Human in Loop 节点。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-04-15/48af8183-fc3a-4852-b75e-d5b066a05387.png)
+
+# Inbox
+
+Inbox 可承接所有 Human in Loop 节点工单，操作完成后 AI 将自动进行后续的 Chatflow 流程。
+
+**审批类工单**
+
+展示：Human in Loop 卡片 +「同意 / 拒绝」按钮
+
+操作：按需点击「同意 / 拒绝」即可
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-04-15/747239ab-ba58-4321-9290-d9416a7f39ad.png)
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-04-15/16105d93-c952-4252-866b-ae9b119ef2af.png)
+
+**填写类工单**
+
+展示：Human in Loop 卡片 + 对应字段输入
+
+操作：按要求填写 / 上传信息后提交
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-04-15/56b0e4b3-d025-4e3f-80f6-e96a6f60d4af.png)
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-04-15/ab4b8276-751f-4686-82bb-e62fc644ac68.png)
+
+# Helpdesk
+
+Helpdesk 小工单也能承接 human in loop 节点，人工客服可以在 Helpdesk 中进行操作。
+
+**在哪里查看Human in Loop 工单？**
+
+在AI Processing -> Human in Loop 视图下查看
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-04-15/bddd1ec3-72f2-477d-a32e-d4aaa334c721.png)
+
+💡 注意：
+
+1.  \- 工单全员可见、全员可操作
+2.  \- 工单状态为「AI Processing」，不分配指定客服
+
+**审批类工单**
+
+展示：Human in Loop 卡片 +「同意 / 拒绝」按钮
+
+操作：按需点击「同意 / 拒绝」即可
+
+后续：AI 继续进行设定的 Chatflow 流程。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-04-15/26a1ceab-75e8-46f3-be53-9591b6c1791e.png)
+
+**填写类工单**
+
+展示：Human in Loop 卡片 + 对应字段输入
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-04-15/f58fda24-3015-47ce-bbc2-3c07affeceb8.png)
+
+操作：按要求填写 / 上传信息后提交
+
+后续：AI 获取字段值继续进行设定的 Chatflow 流程。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-04-15/a26908cb-c147-4756-b1c7-aa23dbea9893.png)

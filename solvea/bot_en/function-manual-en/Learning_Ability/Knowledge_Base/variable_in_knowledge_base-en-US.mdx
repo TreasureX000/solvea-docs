@@ -1,0 +1,107 @@
+---
+title: "Variables application in Knowledge Base"
+description: "Variables used correctly in the knowledge base can effectively improve the accuracy and effectiveness of knowledge retrieval.Next, this chapter will focus on:▶︎ How to use variable"
+legacyId: 33252
+legacySlug: "variable_in_knowledge_base-en-US"
+taxonomy: "bot_en"
+category: "Guide / Learning Ability / Knowledge Base"
+author: "Cassie Zhuang"
+date: "2025-09-26T08:01:05.000Z"
+sourceUrl: "https://www.voc.ai/docs/bot/variable_in_knowledge_base-en-US"
+---
+
+Variables used correctly in the knowledge base can effectively improve the accuracy and effectiveness of knowledge retrieval.
+
+Next, this chapter will focus on:
+
+▶︎ How to use variables for knowledge management
+
+▶︎ How to switch knowledge retrieval mode
+
+# **Knowledge Management and Variable Matching**
+
+Variables applications want to achieve ideal results, the premise is to do a good job of knowledge management, and match variables accurately.
+
+## 1\. The folder of knowledge is organized in the best way.
+
+Best way to organize: Level
+
+1: Brand or Site Level
+
+2: Category. Level
+
+3: Model or SKU.
+
+(You can reduce levels and change the order according to specific situations)
+
+💡**General Knowledge Folder Naming:** Please name each level of the general knowledge folder as **“General”** or **“general”**, the system will automatically recognize it as a general knowledge folder and apply it in subsequent knowledge retrieval.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-24/92fb653d-69a1-4f5e-948b-6693c2eca1d3.png)
+
+## **2\. Configure variables and match folders**
+
+Currently, the variables that can be applied in the folder only include **Category** and **custom variables**.
+
+**Matching principle:** When the folder name matches a value in Category or a custom variable, the variable is automatically matched.
+
+🌰 For example: If the folder name is "Headphones," and there is a variable value of "Headphones" in the Category, the folder will automatically be labeled "Headphones." When a customer mentions headphone issues in an email, the system will prioritize recalling the contents of that folder.
+
+**Operation Steps**
+
+▶︎ Configure Category system pre-installed variables
+
+Operation Guide: [https://www.voc.ai/cn/docs/bot/variable-application-examples](https://www.voc.ai/cn/docs/bot/variable-application-examples)
+
+▶︎ Configure model numbers, SKUs, and other custom variables
+
+Operation guide: [https://www.voc.ai/cn/docs/bot/customized-variables](https://www.voc.ai/cn/docs/bot/customized-variables)
+
+▶︎ Variable matching folder
+
+The system will automatically match the corresponding variables for the folders, and add annotations to the folders.
+
+#
+
+# **Knowledge retrieval mode switch**
+
+Knowledge retrieval supports flexible switching between the **"Weight Enhancement Mode"** and the **"Strictly Isolation Mode"**, adapting to diverse needs. When the system extracts variables from consumer letters and matches them with corresponding variable folders, knowledge will be retrieved according to the selected mode's different rules.
+
+## **「Weight Enhancement Mode」(Default Mode)**
+
+The knowledge in the corresponding variable folder will be given a higher weight and will be prioritized for use by Solvea.
+
+💡 Note: When variables extracted from consumer letters match multiple folders, only the knowledge in the folder with the smallest hierarchy is weighted.
+
+🌰 **Example**
+
+When extracting the "Category" variable value as "Seatings" and the "SubCategory" variable value as "Sofa" from the content of consumer letters, the knowledge folder named "Sofa" with the smallest hierarchy will have all knowledge within the "Sofa" folder weighted up, and all knowledge will be recalled and evaluated together.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-24/371b2c67-2f2a-441f-8c1b-33ac918b1168.png)
+
+## **「Forced Isolation Mode」**
+
+Strictly prioritize the use of knowledge replies in the variable folder. When a reply cannot be generated, the system will look at common knowledge at the same or higher level.
+
+**Knowledge Recall Rules:**
+
+1.  First, only recall knowledge from the corresponding folder to avoid irrelevant knowledge interference.
+2.  If there is no relevant knowledge in the corresponding folder, AI will access knowledge named "general" or "通用" in the same-level folder to ensure the use of common knowledge.
+3.  If the same-level general folder still cannot generate a response, it will recursively recall knowledge from the upper-level general folder.
+
+💡 Note: When variables extracted from consumer letters match multiple folders, only knowledge from the folder with the smallest hierarchy will be retrieved first.
+
+🌰 **Example**
+
+In the same scenario as the previous example, under the "Forced Isolation Mode," only the knowledge in the "Sofa" folder is first recalled. If a response cannot be generated, the AI will sequentially recall general knowledge at the same level or higher and attempt to generate a response.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-24/afef660b-2667-4f59-8692-1a8c6ddd6f59.png)
+
+## **Operation Steps**
+
+① Click the settings button in the upper right corner select "Variable Folder Settings".
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-24/f8fdd29c-8ae1-442b-9c53-962e2d3f9d8b.png)
+
+② According to demand, choose different knowledge retrieval modes, with the default state being "Weight Enhancement Mode".
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-26/cfd1666b-0428-41b9-a4b6-56acb07866f3.png)

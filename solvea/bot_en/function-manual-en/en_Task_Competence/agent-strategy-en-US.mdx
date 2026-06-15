@@ -1,0 +1,140 @@
+---
+title: "Agent Construction Process & User Experience Optimization - Update Notes"
+description: "⚠️ This update will be released around 18:00 on May 19th! ⚠️In this update, Solvea merges the original Agent module and Strategy module into a unified Builder. All \"execution units"
+legacyId: 34070
+legacySlug: "agent-strategy-en-US"
+taxonomy: "bot_en"
+category: "Guide / Task Competence"
+author: "Cassie Zhuang"
+date: "2026-05-18T05:22:43.000Z"
+sourceUrl: "https://www.voc.ai/docs/bot/agent-strategy-en-US"
+---
+
+## **⚠️ This update will be released around 18:00 on May 19th! ⚠️**
+
+In this update, Solvea merges the original **Agent module** and **Strategy module** into a unified **Builder**. All "execution units" — whether Agents themselves or the strategies that trigger them — are now managed from a single entry point. At the same time, the Agent view has been upgraded from a card grid to a list, with new **tag management** and **multi-dimensional filtering** that make it easy to locate, categorize, and coordinate across large numbers of Agents.
+
+> ⚠️ The legacy "Strategy Settings" menu has been merged into Builder; the standalone entry is no longer available. If you previously bookmarked the "Strategy Settings" link, please update it to the new location.
+
+# 1\. Why This Matters
+
+1.  **\- Single entry point**: Agents and strategies are both execution units. Merging them removes the need to switch between two menus and gives you a more coherent configuration model.
+2.  **\- List-view management**: The shift from card grid to table list fits more Agents on a single screen and supports viewing/sorting by type, tags, modifier, and update time.
+3.  **\- Flexible tag-based grouping**: Tag Agents by any dimension — business line (presales / postsales), language (EN / JP / ZH), or owning team — and stop relying on naming conventions to find them.
+4.  **\- Faster locating via filtering**: Combine **type + tag + name search** to pinpoint the right Agent within dozens or hundreds in seconds.
+5.  **\- Clear strategy-to-Agent binding**: The strategy list directly shows each strategy's "Execution Action" (SINGLE\_AGENT / CHAT\_FLOW), so you no longer need to jump between modules to see what is bound to what.
+6.  **\- Quickly bind a strategy when publishing an unlinked Agent**: When you save an Agent, the system automatically checks whether it is linked to a strategy. If none exists, you can quickly configure one right before publishing — no need to navigate away.
+
+# 2\. How to Use
+
+## A. Browse and Find Agents
+
+①In the left navigation, click **Builder → Text** to open the Builder page. By default, you land on the **My Agents** tab, where all Agents are displayed as a list.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-05-18/bf61481e-0c0c-4121-acc5-4d4f0b5cf15e.png)
+
+Column reference:
+
+Column
+
+Meaning
+
+Name
+
+Agent name; click to enter the editor
+
+Type
+
+Chatflow / Advanced Agent / Simple Agent
+
+Tags
+
+Bound tags; un-tagged Agents show an **Add Tag** entry
+
+Modified by
+
+The team member who last modified this Agent
+
+Last updated
+
+Most recent update time; click the column header to sort
+
+Actions
+
+Edit / Delete and other actions
+
+②Use the **search box** at the top to find Agents by name keyword.
+
+③Click the **"All Types"** dropdown to filter by Agent type (Chatflow / Advanced Agent / Simple Agent).
+
+④Click the **"All Tags"** dropdown to filter by one or more tags. All three filters can be combined.
+
+> 💡 Tip: In multi-language or multi-business-line scenarios, narrow down first by **Type**, then refine with **Tags** for the most efficient search.
+
+## B. Tag Your Agents
+
+⑤Find the target Agent in the list. Hover over **"Add Tag"** in the Tags column to open the tag input. Type a new tag and press Enter to create it, or pick from existing tags in the dropdown.
+
+⑥Bound tags appear as colored badges. Click a badge to remove that tag, or continue adding more — an Agent supports multiple tags simultaneously.
+
+> 💡 Naming convention: Use a `Business-Language-Stage` pattern (e.g., `Presales-EN`, `Postsales-JP`) for maximum filtering efficiency later on.
+
+## C. View and Manage Strategies Inside Builder
+
+⑦At the top right of the Builder page, switch from **"My Agents"** to the **"Strategy Execution"** tab to enter the strategy list.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-05-18/58a060af-aa04-4bea-a274-1430ba1a6a0f.png)
+
+Column reference:
+
+Column
+
+Meaning
+
+Name
+
+Strategy name
+
+Execution Action
+
+The execution unit bound to this strategy: `SINGLE_AGENT` (bound to one Agent) or `CHAT_FLOW` (bound to a Chatflow)
+
+Modified by
+
+The team member who last modified this strategy
+
+Runs
+
+Cumulative number of times this strategy has been triggered
+
+Status
+
+Toggle that controls whether the strategy is active
+
+Actions
+
+Edit / Delete
+
+⑧Use the three filters at the top — **Search by Agent Name**, **All Status**, **All Actions** — to quickly locate the strategy you want.
+
+⑨Click the **"Execution Rules"** button in the top right to create a new strategy. Click a strategy's name in the list to edit its trigger conditions and bound execution unit.
+
+> ⚠️ Note: The **Execution Action** column directly reflects the type of execution unit this strategy invokes. If you change an Agent's type (e.g., upgrade a Simple Agent to a Chatflow), revisit the corresponding strategy to make sure the Execution Action is still consistent.
+
+# 3\. FAQ
+
+**Q1. Where did the old "Strategy Settings" menu go?**
+
+A: It has been merged into the Agent list. Go to **Builder → Text** and switch to the **"Strategy Execution"** tab in the top right.
+
+**Q2. Can I tag multiple Agents in bulk?**
+
+A: The current version supports tagging Agents one at a time, one tag per action.
+
+**Q3. Has the Agent template been removed?**
+
+A: No. The Agent template entry has been moved to **Builder → Text → Create Agent**.
+
+**Q4. After switching to the "Strategy Execution" tab, can I go back to the Agent list?**
+
+A: Yes. On the same Builder page, you can switch between **My Agents** and **Strategy Execution** at any time from the top-right tab toggle.

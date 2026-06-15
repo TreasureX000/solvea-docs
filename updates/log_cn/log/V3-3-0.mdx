@@ -1,0 +1,171 @@
+---
+title: "【V3.3.0】Chatflow持续升级、知识库新增内部搜索、Livechat 回复提速、策略关键词匹配升级、邮箱集成能力升级、智能服务台功能更新"
+description: "🎉Version 3.3.0 版本升级🎉本期 Solvea 能力全面升级，Chatflow 上线后持续迭代新功能，智能服务台进一步提升了使用效率，知识库、Livechat、策略匹配同步优化，多模块能力齐升级，助力服务体验更高效。Chatflow 节点升级回复类节点升级【Agent 回复节点】新增“下一步”设置，并且支持继续连接所有类型的节点，打通 Agent"
+legacyId: 33454
+legacySlug: "V3.3.0"
+taxonomy: "log_cn"
+category: "Solvea"
+author: "Cassie Zhuang"
+date: "2025-12-05T04:43:17.000Z"
+sourceUrl: "https://www.voc.ai/cn/docs/log/V3.3.0"
+---
+
+# **🎉Version 3.3.0 版本升级🎉**
+
+本期 Solvea 能力全面升级，Chatflow 上线后持续迭代新功能，智能服务台进一步提升了使用效率，知识库、Livechat、策略匹配同步优化，多模块能力齐升级，助力服务体验更高效。
+
+# **Chatflow 节点升级**
+
+## **回复类节点升级**
+
+**【Agent 回复节点】新增“下一步”设置**，并且支持继续**连接所有类型**的节点，打通 Agent 后的流程链路，解决流程卡在 Agent 节点的问题。
+
+\-新增“下一步”设置
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/40190dbf-bc23-4aef-a3a9-3f22cc0db2c2.png)
+
+\-支持继续连接所有类型的节点
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/47c3ce7e-6e54-4c4d-a9b2-e3c7b03779bf.png)
+
+👉点击查看使用说明：[节点全解析](https://www.voc.ai/cn/docs/bot/chatflow-nodes)
+
+**【知识回复节点】支持自定义设置“下一步”！**
+
+「以前」知识回复节点的下一步只有两个选择：已解决、未解决，并且不支持设置下一步指令。
+
+「现在」支持自定义下一步描述，流程配置可贴合实际业务场景，可操作性更强。（不填则默认执行系统预制逻辑）。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/9b725974-d770-4199-a672-0327c9d4f474.png)
+
+## **新增全新转换类节点**
+
+**「参数提取节点」**可在 Chatflow 内直接从对话上下文提取目标字段值，专门服务于判断、信息流转等特定流程，不依赖全局变量提取逻辑。Chatflow 设置更灵活，轻松适配更多业务场景
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/2e8394bb-4aca-4cb3-a32e-9498fcf5ecc8.png)
+
+**「变量赋值节点」**能在 Chatflow 灵活操作变量值：可将工具出参、参数提取值直接赋给变量，也能按需清空变量、设置特定结果。打破此前变量提取的限制，让变量使用更多样。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/a5fc69ad-f27d-483c-8574-b9a67fb1defd.png)
+
+⚠️ 这两个节点的使用仅服务于 chatflow 流程，并不会影响全局变量值提取。
+
+👉点击查看使用说明：[节点全解析](https://www.voc.ai/cn/docs/bot/chatflow-nodes)
+
+## **倾听类节点升级**
+
+**「询问信息节点」**与**「订单收集节点」**询问话术支持**添加模版**！统一规范询问表达，方便集中管理与迭代。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/22bcf04e-daf2-4cde-b938-855ac193719c.png)
+
+**「询问信息节点」**支持结合上下文收集信息，开启后 AI 会根据全部对话内容获取信息，避免重复询问，提升消费者沟通体验。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/603bb0d9-5684-4e35-8e25-2c5d06a24920.png)
+
+**「意图识别节点」**改名为**「问题分类器节点」**，强调了节点的核心用途是根据问题细分情况进行分流，避免与“意图”模块同名引起歧义。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/7dec7f5b-e3f3-4cbc-b470-98cc5c75e977.png)
+
+## **其他升级**
+
+全节点 **“下一步” 文案优化**！“已解决” 升级为 “收集完成，继续执行”，“未解决” 调整为 “收集失败，转人工”，描述更加准确，动作指向更清晰。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/7649508a-d441-495f-8988-fae409b6529a.png)
+
+节点最大轮次默认从 **2 轮改到 10 轮**，避免因忘记手动设置，导致节点未完成全部流程就转人工的问题。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/2f5e9c20-1fec-4f18-8b9c-99e46de87adc.png)
+
+**问候与落款**设置支持添加**变量**，设置更加灵活。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/07d1a807-4d88-4404-92ee-30a04e8b7bd8.png)
+
+**结束节点通用性升级**，所有节点都支持连接结束节点，解决了以前经常无法设置流程终止的问题。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/21459014-9521-4dca-a81f-4e976774883e.png)
+
+# **知识库升级**
+
+**新增【内部提问】模块**，任何关于企业的问题都可以在此询问，AI 将基于知识生成对应的回答，有效帮助客服、交付快速检索知识、生成回复内容，高效响应消费者需求。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/379dcd97-d6b2-4701-ae56-20b47b75ff75.png)
+
+# **Livechat 回复提速**
+
+Livechat 回复全面提速，平均生成回复时间**从 16s** **压缩至** **9s**，平均 **4s****极速出字** ，消费者 Livechat 聊天体验更流畅，告别漫长等待。
+
+# **策略配置能力升级**
+
+策略**关键词匹配**支持**【精准匹配/不匹配】**模式，精准识别单个关键词，大幅提升关键词匹配的准确率。
+
+**「以前」**关键词匹配在【包含】模式下经常出错。例如，消费者来信提到“block”，也识别为包含关键词“lock”，导致错误匹配策略。
+
+**「现在」**关键词有了更精准的匹配方式，策略匹配不再出错。例如，消费者来信提到“block”，不会再识别为包含关键词“lock”。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/72ca10b0-a009-449c-a003-a54b32b3450e.png)
+
+# **邮箱集成能力升级**
+
+邮箱授权能力提升，**Gmail 和 outlook** 邮箱提供 API 授权以外其他授权方式，其他邮箱也可切换多种授权方式，邮件发送更加稳定可靠。
+
+各个授权方式的特征如下：
+
+授权方式
+
+优点
+
+缺点
+
+API
+
+流程简洁易操作
+
+同步、发件受服务商限制
+
+转发
+
+新邮件分钟级同步，极速对接无等待
+
+操作比 API 授权复杂
+
+IMAP/SMTP
+
+稳定性强，仅 10 分钟邮件同步延迟
+
+操作比 API 授权复杂
+
+💡 建议大家完成所有邮箱授权方式的配置，系统会自动按照最稳定的方式发送邮件。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/3399cdfb-2835-48f5-b883-a18867cf065b.png)
+
+# **智能服务台功能更新**
+
+**Amazon 、Ebay、Shopline 订单手动绑定升级：手动绑定订单时，新增 “平台同步”，**支持一键导入订单信息，及时同步订单详情。（需补充店铺名称）
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/b3677e7d-5fee-4ff6-8962-c11aca2ff2c1.png)
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/6bc1e3f2-f9de-4e52-985f-8b46da41bc49.png)
+
+**工单备注交互优化：**工单新增最新备注提示，重要信息不遗漏；点击提示即可查看完整备注列表，查阅更清晰直观。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/cd2f2ad4-c4e0-4d6a-a311-c0cf018dc1ce.png)
+
+**输入框灵活适配：**支持切换为屏幕左侧固定大小输入框，避免遮挡工单信息，边看工单边回信，大幅提升回信效率（建议不收起工单左侧栏）。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/9aada229-7c04-4d21-91f3-3e889b024071.png)
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/eab734bb-881f-42c9-acef-7bdc8c189718.png)
+
+**订单初始化同步进度可视化：**电商平台授权后，首次同步订单将显示实时进度，同步情况一目了然。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/4d83deca-6859-4021-9c5e-ad494d440cd4.png)
+
+**新建工单定时发送：**新建工单支持定时发送，灵活设置发信时间，轻松突破时差障碍。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/66220016-f12a-46f5-ad8c-c3d585199433.png)
+
+**\-亚马逊订单**新增通过**客户邮箱**自动查询订单信息的逻辑。客户未提供订单号时，也能通过邮箱自动查询到订单信息，大幅提升订单信息获取的数量，高效支持工单回复。
+
+**\-工单批量导出新增限制:** 单次导出不允许超过**5000 个工单**。
+
+\-回复 Email、Livechat、Shopify 渠道的工单时，附件大小限制为 **20M**，文件传输更稳定。

@@ -1,0 +1,64 @@
+---
+title: "Custom quality inspection rules"
+description: "Solvea also supports custom quality inspection items to check for specific keywords and rules.Add custom quality inspection rules① Click 「Add Custom Quality Inspection Item」.② Ente"
+legacyId: 33501
+legacySlug: "custom-quality-inspection-en"
+taxonomy: "bot_en"
+category: "Guide / Safeguarding Ability"
+author: "Cassie Zhuang"
+date: "2025-12-18T07:22:25.000Z"
+sourceUrl: "https://www.voc.ai/docs/bot/custom-quality-inspection-en"
+---
+
+Solvea also supports custom quality inspection items to check for specific keywords and rules.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-25/69aaea2e-c2e6-40de-a718-305294fb28f4.png)
+
+# Add custom quality inspection rules
+
+**①** **Click 「Add Custom Quality Inspection Item」.**
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-25/09b1db7d-bc36-4d33-b386-1b9e821582a2.png)
+
+**② Enter the name of the quality inspection item.**
+
+### ③ Select Message Types for Quality Inspection
+
+1.  \- Consumer Letter: Only consumer messages that have entered the AI processing scope will be subject to this quality inspection item.
+2.  \- Customer Service Reply: Only replies sent by agents (AI agents by default) will be subject to this quality inspection item.
+3.  \- All messages of tickets: Inspect all messages across the entire ticket, with the capability to identify contextual relevance.
+
+⚠️ **Note**: To inspect replies from human agents or all ticket-related messages, you need to contact our technical team to enable the corresponding API interface.
+
+**④ Add rules for the quality inspection item:**
+
+1.  \- Description: Based on business needs, describe the scenarios that meet the requirements of this inspection item.
+2.  \- Keywords: Add keywords relevant to this inspection item (separate multiple keywords with commas).
+
+💡 Judgment Logic: The inspection item will be triggered if either the "Description" or "Keywords" condition is met.
+
+**⑤ Select the quality inspection type:**
+
+1.  \- Only Identify: The content will be generated as a normal response, but the response will be tagged with the inspection item label.
+2.  \- Stop Response and Transfer to Agent: The generated content will not be sent; the request will be directly transferred to a human agent for handling.\\
+
+⚠️ **Note**: When the inspection type is set to All messages of tickets, the inspection mode can only be selected as "Only Identify".
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-25/913c7fcf-4160-4c92-ae74-7826c954381f.png)
+
+### ⑥ Select Rule Inspection Scope
+
+1.  \- Inspect All Agents: Messages processed by all agents will be subject to inspection.
+2.  \- Inspect the designated Agents: Only messages processed by specified agents will be subject to inspection.
+
+### ⑦ Enable/Disable Auto-inspection for Newly Added Agents
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-25/ee859261-1295-4a11-9ddf-cdca29f7921f.png)
+
+⑧ Newly created quality inspection items are disabled by default. You need to toggle the switch to enable the inspection.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-25/2908fa41-0352-4245-b072-1f06302ae50c.png)
+
+🌰 Example: Check if the response content complies with regional regulations.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-25/281e7b51-e9a2-45ce-afd1-90cc520484af.png)

@@ -1,0 +1,103 @@
+---
+title: "Custom Tools"
+description: "Solvea supports user-customized tool creation in addition to tool templates. Operation StepsStep 1: Create Tool① Click on the \"Create Tool\" in the upper right corner of the tool li"
+legacyId: 33065
+legacySlug: "customized_tool_new-en-US"
+taxonomy: "bot_en"
+category: "Guide / Task Competence / Tool"
+author: "Cassie Zhuang"
+date: "2025-08-10T13:51:30.000Z"
+sourceUrl: "https://www.voc.ai/docs/bot/customized_tool_new-en-US"
+---
+
+Solvea supports user-customized tool creation in addition to tool templates.
+
+# **Operation Steps**
+
+## **Step 1: Create Tool**
+
+① Click on the "Create Tool" in the upper right corner of the tool list.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-05/5121e808-d677-4239-8b14-53c88b2abbf2.png) ②
+
+② Enter "Tool Name" and "Tool Description" and click "Create" to complete the creation of a custom tool. T
+
+ool name: Please name the tool in English, for example, "warranty\_check".
+
+Tool description: Please describe the tool's function in detail and accurately in English, for example, "The tool can check warranty status according to order number."
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-05/4f9fd2d4-216b-4ff2-a5ce-3053e66fe105.png)
+
+##
+
+## Step 2: Connection settings
+
+**1\. Choose tool construction method.**
+
+**「Building through API」**
+
+① Fill in the API interface address, and select the request method (GET or POST).
+
+② In the "Headers" section, fill in the corresponding Key and Value parameters.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-05/71001719-516b-4d55-84fa-c222c11e7cea.png)
+
+**「Building through data tables」**
+
+① Click "Download Template" to get the standard format for uploading files.
+
+② Fill in the data table content according to the template requirements.
+
+③ Click "Upload File" to complete the interface configuration.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-05/6ba898e3-423b-4069-a9ec-2d1938bc2a7d.png)
+
+**2\. Fill in "Input Parameters"**
+
+Fill in the necessary information for the input parameters, then click "Next.
+
+Parameter name\*: Fill in the field name of this parameter in the metadata.
+
+Parameter Description: Briefly explain the meaning and purpose of this field.
+
+Type of parameter\*: Defines the field type of this parameter.
+
+Parameter Source\*: Select how this parameter is obtained.
+
+⋆⋅⋅⋅⋅⋅⋅⋅⋅⋅⋅⋅⋅⋅⋅⋅⋆
+
+**💡 Tip:**
+
+Currently supported parameter types:
+
+• String / Number / Integer / Boolean / Object / Array / Date
+
+Currently, the parameter sources supported are:
+
+• LLM acquisition: Identify and extract from user letters through LLM
+
+• Interface retrieval: Obtain directly from the interface data
+
+• Custom: Obtain directly from the interface data, can set aliases
+
+⋆⋅⋅⋅⋅⋅⋅⋅⋅⋅⋅⋅⋅⋅⋅⋅⋆
+
+##
+
+## **Step 3: Output settings**
+
+**1\. Output configuration**
+
+[https://www.voc.ai/cn/docs/bot/output\_parameter](https://www.voc.ai/cn/docs/bot/output_parameter)
+
+**2.状态映射**
+
+[https://www.voc.ai/cn/docs/bot/state\_mapping](https://www.voc.ai/cn/docs/bot/state_mapping)
+
+##
+
+## Step 4: **Save and test**
+
+Upon completing the configuration steps above, you can click on "Save" and start "Testing".
+
+⚠️ Attention: Modifications to the status mapping will only take effect in testing after saving, while other configurations can be tested in real time.

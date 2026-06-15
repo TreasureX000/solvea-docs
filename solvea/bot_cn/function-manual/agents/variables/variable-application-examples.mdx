@@ -1,0 +1,95 @@
+---
+title: "变量使用最佳实践"
+description: "那么如何发挥出变量的能力，让solvea发挥出最佳效果呢？接下来会用几个场景进行举例。多品类、型号产品回复场景对于电商卖家而言，通常会涉及多个产品品类，以及不同的产品型号或 SKU。在售前售后的服务场景中，不同型号的产品常常对应着不同的问题和回复方式，如何确保 Solvea 能根据具体的品类和型号给出精准且正确的回答呢？「以前」需要借助意图、策略和复杂的Mu"
+legacyId: 33052
+legacySlug: "variable-application-examples"
+taxonomy: "bot_cn"
+category: "📋 功能使用手册 / Solvea 任务能力 / 变量"
+author: "Cassie Zhuang"
+date: "2025-08-07T11:37:46.000Z"
+sourceUrl: "https://www.voc.ai/cn/docs/bot/variable-application-examples"
+---
+
+那么如何发挥出变量的能力，让solvea发挥出最佳效果呢？接下来会用几个场景进行举例。
+
+# **多品类、型号产品回复场景**
+
+对于电商卖家而言，通常会涉及多个产品品类，以及不同的产品型号或 SKU。在售前售后的服务场景中，不同型号的产品常常对应着不同的问题和回复方式，如何确保 Solvea 能根据具体的品类和型号给出精准且正确的回答呢？
+
+**「以前」**需要借助意图、策略和复杂的Multi Agent 搭建才可以实现正确的回复效果。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-07/332dc96d-b136-403c-ba66-2dd3816b508d.png)
+
+**「现在」**只需要一个简单的Single Agent 就可以实现更加精准的回复效果。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-07/db257c1c-bf78-49e5-bfaf-cefbd5b0c312.png)
+
+## **如何实现这样的效果？**
+
+## **Step1: 变量配置**
+
+**1.配置Category系统预装变量**
+
+① 推荐开启「智能获取」，让Solvea自动识别品类。
+
+💡如果您想要品类的识别更加精准，则可以关闭智能获取，并添加关键词进行匹配。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-07/4e700106-8a29-49ac-ab71-ec46304bfc82.png)
+
+② 添加品类选项
+
+1.  若是没有开启「智能获取」，必须要添加变量值相关的「关键词」。⚠️目前只能添加一个关键词！
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-07/32582c5f-9e8f-4aab-9bc3-9b2693a665c6.png)
+
+1.  若是开启了「智能获取」，必须添加变量值的「描述」。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-07/d1a43b2a-cc41-4746-b341-ededfa35cb5d.png)
+
+**2.配置型号、SKU等自定义变量**
+
+你可以根据业务场景的需要，配置如型号（Model）、SKU 等变量，用于辅助知识的整理与精准召回。
+
+👉 操作步骤：[https://www.voc.ai/cn/docs/bot/customized-variables](https://www.voc.ai/cn/docs/bot/customized-variables)
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-07/4a11b4c2-f784-4453-af29-0011beac273c.png)
+
+## **Step2: 知识整理以及变量匹配**
+
+**1.知识的文件夹层级按照清晰的方式组织，并匹配变量。**
+
+最佳组织方式：
+
+第1级：品牌或者站点
+
+第2级：品类
+
+第3级：型号或者SKU
+
+（可以按照具体情况减少层级、改变顺序。）
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-07/3fec2ebc-d29e-4f58-817a-95e7a8a99f21.png)
+
+**2.知识的标题需要带上产品型号或者SKU，并与变量值保持一致。**
+
+**⚠️**注意点：知识文件夹匹配的变量只在召回知识的时候起作用，Solvea在生成回复的过程中感知不到知识的文件夹信息，所以需要在知识的标题中添加产品型号或SKU, 提升回复的准确性。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-07/4d787427-4bc9-48dc-931f-9711b5ce221e.png)
+
+**3.通用知识的需要手动打上标签。**
+
+💡为确保通用知识在实际对话中能被成功召回，请务必为其配置标签，否则可能因权重不足而无法命中。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-07/bbdf7c2f-d44d-49d9-af88-ba81b1149769.png)
+
+**操作步骤：**
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-07/079f4767-2b8f-4e08-9445-4444462c0a67.png)
+
+## **Step3: Single Agent 搭建**
+
+在PE中使用 **KB\_Reply** 工具，Solvea在回复时就会自动召回和来信中产品型号或SKU相关的知识。
+
+为了回复更加精准，需要在PE中强调只使用带有相同品类或型号信息的知识。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-07/c5958351-2653-49e7-8a91-f01abb9988a1.png)

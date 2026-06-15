@@ -1,0 +1,168 @@
+---
+title: "创建语音智能体"
+description: "语音智能体（VoiceAgent）是Solvea的能力底层，可助力 Solvea 处理各类业务场景下的电话交互需求。操作步骤① 进入「Agents」模块，点击「创建Agent」。② 进入Agent创建页面，完成设置。服务方式：选择Voice。通话类型：目前只支持选择Inbound呼入。Agent类别：目前仅支持选择Single Agent。智能体配置Part"
+legacyId: 33465
+legacySlug: "voice-agent"
+taxonomy: "bot_cn"
+category: "📋 功能使用手册 / Solvea 语音能力"
+author: "Cassie Zhuang"
+date: "2025-12-11T09:53:04.000Z"
+sourceUrl: "https://www.voc.ai/cn/docs/bot/voice-agent"
+---
+
+语音智能体（VoiceAgent）是Solvea的能力底层，可助力 Solvea 处理各类业务场景下的电话交互需求。
+
+# **操作步骤**
+
+① 进入「Agents」模块，点击**「创建Agent」**。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/73e0b683-2e34-4b47-93f6-bff7a2a2a5bf.png)
+
+② 进入Agent创建页面，完成设置。
+
+服务方式：选择**Voice**。
+
+通话类型：目前只支持选择**Inbound呼入。**
+
+Agent类别：目前仅支持选择**Single Agent**。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/0979e1c8-790f-4aa0-8298-35ee78ba4f19.png)
+
+#
+
+# **智能体配置**
+
+## **Part1 常规配置**
+
+**「Prompt」、「Knowledge」、「Tools」**的配置与Email&Livechat Agent操作相同。
+
+知识库与工具库与Email&Livechat Agent共用，无需重复配置。
+
+⚠️ 转人工设置与Agent不同，需要在PE中添加‘Transfer\_to\_Agent' 工具，目前不支持使用Handoff工具。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/d2cdcf87-9c96-4ee6-b4ef-d02bf2918c84.png)
+
+👉 点击查看：[Agent配置](https://www.voc.ai/cn/docs/bot/build_single_agent)
+
+##
+
+## **Part2 语音相关配置**
+
+另外还需要完成贴合语音场景的设置。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/4048b96e-9f4a-409a-b59f-285e78ae00f0.png)
+
+**语言与电话号码设置**
+
+完成语音代理（Agent）的语言配置及电话号码绑定后，可实现单个 Agent 精准对接多国家 / 地区的电话服务需求，并能根据人工客服的工作时间自动转接到人工服务。
+
+每个Agent可以绑定多个电话号码，需要完成以下设置：
+
+1.  \- 时区（Time zone）：选择电话所属时区，将用于判断可转接人工的时间段
+2.  \- 电话号码（Phone Numbers）：选择需绑定的电话号码
+3.  \- 语言（Language）：设置 Solvea 回电时使用的语言
+4.  \- 转接号码（Transfer Number）：输入通话结束后需转接的电话号码
+
+⚠️ 需要转接的电话号码（Phone Numbers）需先完成 SIP 设置，才能确保转接功能正常使用。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/006b0a4b-5e0d-40ba-a10a-b206dd51a2f9.png)
+
+**音色选择**
+
+①点击播放按钮试听声音。若想要选择其他声音，点击「设置」打开声音列表。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/42b9a5f6-14c0-4cd2-aa6d-ce14d1531da4.png)
+
+②声音列表包含 12 种不同类型的声音，覆盖男声、女声、英文、日文等需求，你可从中选择偏好的声音。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/c1f361fa-3480-4174-8634-5170f81591c5.png)
+
+**电话问候**
+
+填写电话问候语，这会作为 Solvea 接通电话后的第一句话。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/251f1c20-7aab-4e94-a06a-a015af02809e.png)
+
+**通话中设置**
+
+通话中设置，用于配置通话过程中各类情况的处理方式，具体包含「呼叫转移」和「闲置提醒」两部分。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/dbcd4021-3527-4910-8b32-d2abd0080df6.png)
+
+**呼叫转移**
+
+完成呼叫转移设置后，当 Solvea 需要转人工时，会在预设的人工客服工作时间内，按照设定话术将呼叫转接到人工客服。
+
+操作步骤：
+
+① 选择人工客服上班的日子。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/64ac9b0a-4db7-473f-bdaa-63da61f724f7.png)
+
+② 选择具体的时间段。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/56839386-1fd9-4ae9-a824-d303c96b259c.png)
+
+③输入在人工客服工作时间段，Solvea转接人工客服时的话术。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/078702dd-114c-4dd7-8d73-c51a2544a807.png)
+
+④输入人工客服非工作时间段（即人工无法接听电话时），Solvea 需播报的回复话术。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/e2a49bb6-1313-4d3c-b013-b2801e20b737.png)
+
+**闲置提醒**
+
+闲置提醒指的是当 Solvea 生成回复需要一定时间时，系统会自动发送预设话术，以安抚客户并提示其耐心等待。
+
+操作步骤
+
+①设置触发阈值：设置当Solvea生成回复超过多少时间后，自动发送安抚话术。
+
+②添加安抚话术：建议添加多个话术，AI会随机选择进行回复，避免用重复话术安抚。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/2aea3f54-58a5-4a99-845c-1e8da226b513.png)
+
+**通话后设置**
+
+通话后设置用于配置Solvea结束通话后的操作，例如发送短信或提取信息。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/87b384fd-2fc8-428a-9ebe-e5413eca586a.png)
+
+**发送短信**
+
+通话结束后，可通过设置自动发送短信，用于确认订单、售后指引等必要信息。
+
+操作步骤：
+
+① 选择需使用的短信模板，直接添加即可完成配置。
+
+② 若暂无合适模板，点击「添加」按钮，即可创建新的短信模板。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/d89e01c6-d53b-4a11-ad71-b9b81ca41928.png)
+
+**提取信息**
+
+通过添加字段，AI 可自动从通话记录中提取所需的必要信息，提取结果可用于后续业务分析或操作。
+
+操作步骤：
+
+直接在信息列表中，选择系统预设的关键信息字段（如客户姓名、品牌、订单号等），即可启用信息提取功能。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/294e3661-b8bc-4f32-9c4a-ce73a2f03786.png)
+
+# 语音智能体的测试
+
+## 调试台
+
+可以在Agent配置右侧的调试台中与Solvea语音对话，方便发现问题及时调整PE，边测边调。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/e29d488e-0fad-465d-bd4a-0ec42c2a0929.png)
+
+## Web demo
+
+网络演示的网页链接可以分享给他人，展示语音Agent的效果。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/8b3dcb62-344f-46dc-9a4f-ea886a4fb2a7.png)
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/6c4cc517-8e88-44d6-a479-2bb0bd6855fa.png)

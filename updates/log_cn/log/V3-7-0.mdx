@@ -1,0 +1,140 @@
+---
+title: "【V3.7.0】Livechat报表、历史消息、自定义图标、Chatflow知识问答节点、批量多轮测试、全局prompt配置、自学习多轮、变量应用知识库升级、全新成员管理、工单自定义变量展示、亚马逊工单AI质检"
+description: "本次产品更新覆盖 Livechat、Chatflow、知识库、Helpdesk（灰度）、Voice AI（灰度）五大模块，聚焦转化分析、对话体验、配置效率、知识管理等核心场景，通过多项功能升级与优化，全面提升 Solvea 工作能力以及产品使用的效率。【Livechat 】Livechat 售前转化分析升级 — 一站式洞察转化全链路Livechat 售前转化"
+legacyId: 33589
+legacySlug: "V3.7.0"
+taxonomy: "log_cn"
+category: "Solvea"
+author: "Cassie Zhuang"
+date: "2026-01-09T04:14:29.000Z"
+sourceUrl: "https://www.voc.ai/cn/docs/log/V3.7.0"
+---
+
+本次产品更新覆盖 Livechat、Chatflow、知识库、Helpdesk（灰度）、Voice AI（灰度）五大模块，聚焦转化分析、对话体验、配置效率、知识管理等核心场景，通过多项功能升级与优化，全面提升 Solvea 工作能力以及产品使用的效率。
+
+# **【Livechat 】**
+
+## **Livechat 售前转化分析升级 — 一站式洞察转化全链路**
+
+![image](https://cdn.shulex-voc.com/assets/1767944923702/livechat-report.gif)
+
+Livechat 售前转化数据分析报表，联动全新商品推荐能力，从访问、互动、推荐、加购、下单等维度，实时呈现 Livechat 售前转化效果，助力精准评估 AI 客服引导价值。
+
+## **对话记录查看升级 — 历史消息一键直达**
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-01-09/ef830679-0e5e-4e8c-b821-8ebe904da6eb.png)
+
+Livechat 优化对话记录查看体验，**新增历史记录点击查看入口**。用户除下拉滚动外，可直接点击按钮调取全部对话记录，解决历史记录查找不便的问题。
+
+## 自定义LiveChat入口图标 — 打造专属品牌标识
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-01-09/e8ca3638-af93-4f52-a35f-73d7e7e07c29.png)
+
+支持个性化设置Livechat入口样式，可自定义编辑或上传品牌专属图标，让入口更具品牌辨识度，契合品牌整体视觉风格。
+
+操作步骤：集成 -> Livechat -> 外观与个性化配置 -> 选择 LiveChat 入口 -> 添加
+
+## **其他提升**
+
+1.  **\- 商品推荐图片搜索能力升级**：提升推荐精准度，帮助用户更快定位目标商品。
+
+# **【Chatflow】**
+
+## **知识问答节点拆分升级 — 按需选节点，控制更精准**
+
+![image](https://cdn.shulex-voc.com/assets/1767931365725/livechat-node.gif)
+
+Chatflow 知识问答节点全新升级，拆分为【**单轮知识回复】**和【**多轮知识问答】**两种独立节点，可根据知识回复复杂度灵活选择，再也不会出现只需要 AI 根据消息回复一轮但回复了多轮，且迟迟不进入下一个节点的情况。
+
+选择建议：
+
+1.  \- 【单轮知识回复】节点：适合简单场景，只想让 AI 根据知识回复消费者，回复后就进入下一个节点的场景，无需根据消费者来信判断进入下一步。
+2.  \- 【多轮知识问答】节点：适合复杂场景的知识回复，需要 AI 根据消费者来信判断进入下一步。
+
+## **批量多轮测试功能上线 — 测试调优更高效**
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-01-09/d216452d-ad4b-4a14-9e7d-c199a1e1312d.png)
+
+全新推出批量多轮测试功能，下载模板并填写多轮用户来信内容，即可快速校验 Chatflow 的多轮对话效果，显著减少测试时间，提升调优效率。
+
+## **全局 Prompt 配置 — 一次定义，全局生效**
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-01-09/4cd31660-97d8-49c7-ae59-aad5b6eb3a79.png)
+
+支持 Chatflow 全局 Prompt 配置，只需一次定义角色与背景信息，无需在各节点重复填写，大幅提升 Chatflow 配置效率。
+
+## **Chatflow 与报表联动升级**
+
+升级 Chatflow 与报表的联动能力，清晰监控 Chatflow 运行表现：
+
+1.  \- “工具调用失败”统计在“call tool error”转人工分类下
+2.  \- PE 里调用转人工工具，转人工原因将映射在报表导出的“explain”字段内
+3.  \- 转人工节点的名称将作为转人工原因映射在“explain”字段内
+
+## **参数提取节点优化**
+
+**【参数提取节点】**支持选择多个数据来源，提升参数提取成功率。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-01-09/fbb3e65a-b1cd-4a1a-a943-1a746db7e5fb.png)
+
+# **【知识库】**
+
+## **变量应用逻辑升级 —** 知识召回更精准
+
+升级知识库变量应用逻辑，若在 Agent 中指定知识文件夹，系统将在该文件夹范围内执行选定的变量应用模式，替代原有指定知识范围即默认加权召回的逻辑，知识召回精准度显著提升。
+
+## **AI 自学习支持多轮对话 —自**学习更全面
+
+知识库 AI 自学习能力升级，针对缺知识或知识不相关转人工的工单，
+
+【以前】AI 只能学习转人工后人工的**第一轮对话内容**。
+
+【现在】AI 可以学习**后续多轮人工对话内容**并自动补充至知识库，拓展知识学习范围，让知识库更完善。
+
+# **【Helpdesk（灰度）】**
+
+## **全新成员管理模块上线 — 适配个性化管理需求**
+
+![image](https://cdn.shulex-voc.com/assets/1767931382296/helpdesk-member.gif)
+
+全新成员管理模块正式上线，支持编辑成员角色、自定义角色类型及配置成员权限，可精准匹配客户服务团队的管理需求，实现个性化团队管理。
+
+[使用指南](https://www.voc.ai/cn/docs/helpdesk/helpdesk_accountmanagement)
+
+## **工单详情自定义变量展示 — 信息呈现更全面**
+
+![image](https://cdn.shulex-voc.com/assets/1767944881584/ticket-variable.gif)
+
+支持在工单详情不同模块展示指定自定义变量，可根据业务需求灵活配置信息展示内容，让工单详情呈现更全面，精准满足个性化业务需求。
+
+例如：在E-Commerce模块展示“SN\_Number"变量。
+
+[使用指南](https://www.voc.ai/cn/docs/helpdesk/helpdesk_customvariables)
+
+## **亚马逊站内信支持人工回复AI质检**
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-01-09/9e81e1be-e9bf-4e14-9b07-23e38f0ad103.png)
+
+人工客服回复亚马逊站内信时，系统将通过自定义质检项进行AI质检，可实时发现回复内容问题，有效避免因错误回复引发消费者不满，保障服务质量。
+
+操作步骤：AI 质检 -> 自定义质检 -> 选择“客服回信” -> 选择“停止回复并转人工” ->完成其他配置
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-01-09/b867b38f-16be-4377-87a0-f85072fed3ed.png)
+
+## **其他提升**
+
+1.  **\- 工单筛选新增“无标签”选项：**可快速筛选未打标签的工单，提升工单管理效率。
+2.  **\- 转发邮件能力升级：**转发邮件保留原邮件引用内容，同时，支持不输入文字直接转发。
+3.  **\- Amazon 站内信新增展示原文的功能**，高效辅助客服回复。
+
+# **【Voice AI（灰度）】**
+
+## **语音Agent音色扩容，个性化语音表达更丰富**
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-01-09/b2bcf914-5228-4d9a-9855-2ac43f38a7d0.png)
+
+语音 Agent 新增 470+可选音色，同时支持对语速、音调、音量、情感进行精细化调节，丰富个性化语音表达。
+
+## 其他升级
+
+1.  \- 语音 Agent 新增根据 SKU 、产品型号查询产品知识的能力，开启该能力需要先联系语音团队技术人员。

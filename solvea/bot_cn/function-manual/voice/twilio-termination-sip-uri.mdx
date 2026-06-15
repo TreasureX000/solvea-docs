@@ -1,0 +1,63 @@
+---
+title: "附：twilio Termination SIP URI操作指南"
+description: "当你需要电话后续能自动转接到别的电话，则需要在twilio中配置Termination SIP URI,并将电话添加到SIP Trunk中。操作步骤① 主页搜索 SIP Trunk。②点击「创建新的SIP Trunk」，创建一个新的Trunk 并命名。③在「General 」配置中，开启「Call Transfer」并勾选「Enable PSTN Trans"
+legacyId: 33468
+legacySlug: "twilio-termination-sip-uri"
+taxonomy: "bot_cn"
+category: "📋 功能使用手册 / Solvea 语音能力"
+author: "Cassie Zhuang"
+date: "2025-12-11T10:03:32.000Z"
+sourceUrl: "https://www.voc.ai/cn/docs/bot/twilio-termination-sip-uri"
+---
+
+当你需要电话后续能自动转接到别的电话，则需要在twilio中配置Termination SIP URI,并将电话添加到SIP Trunk中。
+
+# **操作步骤**
+
+① 主页搜索 SIP Trunk。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/a8f86901-3abd-478c-b22d-52179062ccaa.png)
+
+②点击「创建新的SIP Trunk」，创建一个新的Trunk 并命名。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/7bad583a-5581-4daa-a3c5-8183008b6015.png)
+
+③在**「General 」**配置中，开启「Call Transfer」并勾选「Enable PSTN Transfer」，再点击保存。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/64258a79-048b-4ca1-a812-c7c5e40b7990.png)
+
+④ 配置**「Termination」**（用于呼出通话）
+
+输入Termination SIP URI，SIP URI至关重要会运用在后续步骤中。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/0f5a3aa9-1fbd-4801-9ece-a75a5240d2d0.png)
+
+⑤若需让你的Elastic SIP Trunk能够接收呼出请求，需将相关 IP 地址加入白名单。请将 Vapi 的 SIP 服务器静态 IP 添加至白名单，具体 IP 如下：
+
+44.229.228.186
+
+44.238.177.138
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/6d59bc0f-39da-4a03-9119-53456050db6e.png)
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/6994f1af-4481-4594-a438-316f5e59616d.png)
+
+⑥在**「Origination 」**配置中为配置的SIP URI设置权重，按图中所示Priority设置为10，Weight 设置为10。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/54a35962-fe2d-4bf5-bb10-6bf95c049d8a.png)
+
+⑦ 创建Elastic SIP Trunk后，需为该SIP Trunk配置号码，可选择两种方式：一是购买新号码，二是将已有的号码迁移至该中继。
+
+以下是添加已有号码的步骤：
+
+点击「Add a number」 添加一个电话。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/ea994bba-afbb-4500-969d-4184efb8b1e1.png)
+
+选择「Add an Existing Number」
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/1fb0ebe0-549e-4c64-9663-5e60e0ec1162.png)
+
+选择需要添加到SIP Trunk的电话号码。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/5883c1e7-7ff0-4cf9-8d15-7c2d8f282d4f.png)

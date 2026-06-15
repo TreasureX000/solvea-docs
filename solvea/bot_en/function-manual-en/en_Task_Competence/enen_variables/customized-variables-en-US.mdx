@@ -1,0 +1,49 @@
+---
+title: "How to create Custom variables"
+description: "By using the Custom variables , Solvea can help to handle customer issues more flexibly based on different situations.Operation StepsStep 1: Access the Variable Configuration PageE"
+legacyId: 33059
+legacySlug: "customized-variables-en-US"
+taxonomy: "bot_en"
+category: "Guide / Task Competence / Variables"
+author: "Cassie Zhuang"
+date: "2025-08-08T08:17:46.000Z"
+sourceUrl: "https://www.voc.ai/docs/bot/customized-variables-en-US"
+---
+
+By using the Custom variables , Solvea can help to handle customer issues more flexibly based on different situations.
+
+# **Operation Steps**
+
+## **Step 1: Access the Variable Configuration Page**
+
+Enter the 'Variables' from the left menu bar. Click on "Custom Variables".
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-07/a613f1e3-1618-41c3-b83c-1df8d3d9125c.png)
+
+## **Step 2: Add Variables**
+
+① Enter variable name
+
+② Choose whether to intelligently acquire this variable. Choose variable type, value, or list.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-07/32837161-f5a1-4b59-a4f4-4fb98da0c79c.png)
+
+**"Intelligent acquisition of this variable"**
+
+Select to enable "AI-powered variable extraction". When the system is unable to obtain the variable value through automatic synchronization or keyword extraction, the large model capability will be used to auto extract variables from user messages.
+
+💡 After turning on, you need to fill in the **"Prompts"** to describe the meaning of the variable, helping the model understand and identify it. ![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-07/0c1ecfce-7abf-4eab-8d82-991fb0567233.png)
+
+**"Variable types"** Variable types are divided into two:
+
+1.  **Value**: Variables correspond to only a single value
+2.  **List**: Variables correspond to multiple possible options
+
+When the type is "List", each value in the list needs to be defined.
+
+1.  If "Smart Retrieve" is turned off, the system will determine the hit value based on keyword matching.
+2.  If "Smart Retrieve" is turned on, each value in the list will be determined based on description after keyword matching.
+
+**⚠️Attention:** The system will match the values one by one according to the list order, and you can change the order of the values by dragging.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-07/7fcad085-21b5-4245-b424-e515486100fe.png)

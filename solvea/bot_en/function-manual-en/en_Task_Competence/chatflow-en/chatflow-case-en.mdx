@@ -1,0 +1,77 @@
+---
+title: "Chatflow Case Tutorial"
+description: "This chapter will take \"troubleshooting\" as a specific scenario to break down the complete Chatflow building steps.Designing the WorkflowBefore starting to build the Workflow, you "
+legacyId: 33405
+legacySlug: "chatflow-case-en"
+taxonomy: "bot_en"
+category: "Guide / Task Competence / Chatflow"
+author: "Cassie Zhuang"
+date: "2025-11-14T11:37:43.000Z"
+sourceUrl: "https://www.voc.ai/docs/bot/chatflow-case-en"
+---
+
+This chapter will take "troubleshooting" as a specific scenario to break down the complete Chatflow building steps.
+
+# **Designing the Workflow**
+
+Before starting to build the Workflow, you need to complete the Workflow design. At this step, you need to confirm the business handled by AI and draw a business process diagram.
+
+The following is a business process diagram for the "troubleshooting" scenario of a certain company.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-14/7182ec88-26bc-4ed1-9e42-efaf73e9ae03.png)
+
+Next, let's think about which nodes will be used?
+
+① Use the "Intent Classifier" node to judge which subdivided situation the customer's message belongs to under the "troubleshooting" scenario.
+
+② Use the "Knowledge Retrieval" node to perform troubleshooting operations for "software damage" using knowledge.
+
+③ Use the "Order Extractor" node and the "Order Inquiry" tool to obtain the order number and judge whether it is within the warranty period.
+
+④ Use the "Handoff" node to reply with a template and transfer to human.
+
+⑤ Use the "Agent Reply" node to politely reply to the customer.
+
+#
+
+# **Building the Workflow**
+
+After completing the Workflow creation, we can build the Workflow according to the SOP. The following is the completed Workflow.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-14/46236609-c14c-486b-a380-715975524553.png)
+
+## Recording
+
+<iframe class="ql-video" frameborder="0" allowfullscreen="true" src="https://cdn.shulex-voc.com/assets/1763541076523/chatflow.mp4"></iframe>
+
+## **Operation Steps:**
+
+① Add the "Intent Classifier" node and set two intents: "Physical Damage" and "Functional Damage".
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-14/df39b158-8b82-43ec-8aa4-c6e2c936e5d9.png)
+
+② Add the "Order Extractor" node and connect it to the "Physical Damage" intent and "Others" intent. Keep the preset questioning script for the order number.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-14/f4435414-cd47-4fdb-ad7b-09473a4f9c3c.png)
+
+③ Add the "Order Inquiry" tool, enable the next-step condition, and display the preset status mapping.
+
+💡 Enabling the next-step condition is equivalent to connecting another "IF/ELSE Node", making the tool more efficient to use.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-14/2ec8ac34-ec03-4079-981a-7a41c8d22ae0.png)
+
+④ Set the "Handoff" node for different situations, add templates, and then connect these nodes to the status of the "Tool" node.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-14/0903fdde-b352-42a2-91b4-8bbac0d654f4.png)
+
+⑤ Connect the "Knowledge Retrieval" node after the "Functional Damage" intent, enter the Prompt, and add the knowledge folder directory.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-14/4915bb4b-a3c8-4c7b-8114-471e4b601b90.png)
+
+⑥ After the problem-solving node, add the "Agent Reply" node to automatically generate a closing statement according to different situations.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-14/3d4b95d9-be32-4d6a-bbf4-1bef104bc86e.png)
+
+⑦ Finally, organize the node layout, check the node connections, and complete the publication.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-14/cbdbc53f-a1c1-4f9c-9083-43ccc658c6ca.png)

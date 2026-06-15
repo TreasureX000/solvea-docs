@@ -1,0 +1,79 @@
+---
+title: "Chatflow 案例教程"
+description: "本章节将以 “故障排除” 为具体场景，拆解 Chatflow 完整搭建步骤。设计 Workflow在开始搭建 Workflow 之前，需要完成 Workflow 设计。在这一步，用户需要确认AI处理的业务，并绘制业务流程图。下图是某公司“故障排除”场景的业务流程图接下来我们来思考一下要用到哪些节点？① 运用“意图识别”节点来判断顾客来信属于“故障排除”场景下"
+legacyId: 33387
+legacySlug: "chatflow-case"
+taxonomy: "bot_cn"
+category: "📋 功能使用手册 / Solvea 任务能力 / Chatflow"
+author: "Cassie Zhuang"
+date: "2025-11-13T10:32:03.000Z"
+sourceUrl: "https://www.voc.ai/cn/docs/bot/chatflow-case"
+---
+
+本章节将以 “故障排除” 为具体场景，拆解 Chatflow 完整搭建步骤。
+
+# **设计 Workflow**
+
+在开始搭建 Workflow 之前，需要完成 Workflow 设计。在这一步，用户需要确认AI处理的业务，并绘制**业务流程图**。
+
+下图是某公司“故障排除”场景的**业务流程图**
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-13/1bac3640-78ab-413c-b2d0-561a2e25f14f.png)
+
+接下来我们来思考一下要用到哪些节点？
+
+① 运用**“意图识别”节点**来判断顾客来信属于“故障排除”场景下的哪种细分情况
+
+② 运用**“知识回复”节点**来运用知识进行“软件损坏”情况下的故障排除操作
+
+③ 运用**“订单收集”节点**以及**“订单查询”工具**来判断获取订单号并判断是否处于保修期内
+
+④ 运用**“转人工”节点**回复模版并转人工。
+
+⑤ 运用**“Agent 回复”节点**礼貌回复顾客。
+
+#
+
+# **构建 Workflow**
+
+完成 Workflow 创建后，我们就可以根据 SOP 搭建 Workflow。以下是创建完成的 Workflow。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-13/ee0422a8-dfdb-4770-9dd4-25b94a0495cb.png)
+
+## 录频演示
+
+<iframe class="ql-video" frameborder="0" allowfullscreen="true" src="https://cdn.shulex-voc.com/assets/1763541076523/chatflow.mp4"></iframe>
+
+## **操作步骤**
+
+① 添加**“意图识别”节点**，并设置“物理损坏”和“软件损坏”两个意图。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-13/05dce139-3633-417f-a9d7-467a408fcfb4.png)
+
+② 添加“订单收集”节点，并与“物理损坏”意图和“其他”意图相连，订单号询问话术保持预设。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-13/3a350183-f462-47d4-a164-ebfd1c9bcd14.png)
+
+③ 添加“订单查询”工具，并开启下一步条件，展示预设的状态映射。
+
+💡开启下一步条件，等同于再连接一个“条件节点”，工具的运用更高效。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-13/aefaec0b-5244-475a-b283-6aeed4fd833c.png)
+
+④ 设置不同情况的“转人工”节点，添加模版，再将这些节点与“工具”节点的状态相连。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-13/cfd959f7-42b8-409f-9635-386bd322120f.png)
+
+⑤ 在“软件损坏”意图后连接**“知识回复”节点**，输入 Prompt 并添加知识文件夹目录。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-13/bb4c8453-3c18-4b9c-b8d2-59703a218098.png)
+
+⑥ 在解决问题节点后，添加**“Agent 回复”节点**，根据不同的情况自动生成一段结束语。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-13/3294049c-583f-45af-ad32-cfaedd5303ff.png)
+
+⑦ 最后整理一下节点排布，检查节点连接，完成发布。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-13/5081b090-f85d-4787-9998-59695e095558.png)
+
+🎵 Chatflow讲解视频：[https://www.voc.ai/cn/docs/academy/chatflow](https://www.voc.ai/cn/docs/academy/chatflow)

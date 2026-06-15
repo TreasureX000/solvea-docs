@@ -1,0 +1,102 @@
+---
+title: "【V2.15.0】LiveChat能力升级、知识召回新增「强制隔离」模式、商品知识召回能力升级、集成配置优化、工单回信抄送优化、列表查询速度优化"
+description: "🎉Version 2.15.0 版本升级🎉本期LiveChat 添新功能，知识召回模式可切换、准确性提升，集成与工单持续更新。Livechat 能力升级1 主页样式更新主页测试区域展示Livechat个性化样式，整体呈现统一品牌风格。2 品牌域名配置上线「以前」Livechat网页聊天室域名复杂没有辨识度。「现在」通过品牌域名配置，可以打造符合品牌调性的li"
+legacyId: 33215
+legacySlug: "V2.15.0"
+taxonomy: "log_cn"
+category: "Solvea"
+author: "Cassie Zhuang"
+date: "2025-09-25T17:11:54.000Z"
+sourceUrl: "https://www.voc.ai/cn/docs/log/V2.15.0"
+---
+
+# **🎉Version 2.15.0 版本升级🎉**
+
+本期LiveChat 添新功能，知识召回模式可切换、准确性提升，集成与工单持续更新。
+
+# **Livechat 能力升级**
+
+## **1 主页样式更新**
+
+主页测试区域展示Livechat个性化样式，整体呈现统一品牌风格。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-25/03037e24-dd0e-4809-b486-cf6ee391ef0d.png)
+
+## **2 品牌域名配置上线**
+
+「以前」Livechat网页聊天室域名复杂没有辨识度。
+
+「现在」通过品牌域名配置，可以打造符合品牌调性的livechat专属聊天室，还可以在Solvea主页直接点击进入Livechat网页聊天室，操作更加便捷。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-25/ee2fe779-08ee-40a2-bf9b-64a50bb4841b.png)
+
+👉 使用说明：[https://www.voc.ai/cn/docs/bot/domain](https://www.voc.ai/cn/docs/bot/domain)
+
+## **3 新增「主动商品营销」功能**
+
+通过「主动商品营销」配置，可以实现在**商品详情页**触发Livechat后自动弹出商品卡片并主动进行商品营销的效果，进一步提升Livechat售前转化率。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-26/dbbfb941-8ea5-49cb-9d31-655b95050956.png)
+
+👉 使用说明：[https://www.voc.ai/cn/docs/bot/trigger-configuration](https://www.voc.ai/cn/docs/bot/trigger-configuration)
+
+# **Solvea学习能力**
+
+## **1 变量应用于知识召回新增「强制隔离」模式**
+
+变量应用于知识文件夹支持切换为**「强制隔离」**模式，解决了型号或类目知识混淆、通用知识权重低等问题，保障知识调用的准确性。
+
+「强制隔离」模式知识**调用规则**如下：
+
+1.  只召回对应文件夹中的知识，避免无关知识干扰
+2.  若对应文件夹暂无相关知识，AI会调用同级文件夹中命名为 “general” 或 “通用” 的知识，确保通用知识的使用。
+3.  若同级通用文件夹仍无法生成回复，则向上层级递进召回上一层级通用文件夹中的知识。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-25/f4fcc6fa-c5c9-440b-bc54-2820c0ce6c6e.png)
+
+💡默认模式为「提升权重」，即对应变量文件夹中的知识加权提升知识召回概率，不作强制隔离处理。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-25/ede09fa8-333e-44fd-b684-9bce4fa41c92.png)
+
+👉 使用说明：[https://www.voc.ai/cn/docs/bot/variable\_in\_knowledge\_base](https://www.voc.ai/cn/docs/bot/variable_in_knowledge_base)
+
+## **2 商品知识召回能力升级**
+
+商品知识召回准确性提升，一举解决商品推荐场景中推荐错误站点 / 品牌 / 品类 / 平台的商品的问题。
+
+# **Solvea集成能力**
+
+Shopline跟eBay支持自定义修改店铺名称，让店铺管理更清晰。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-25/b4557dda-8009-468b-a577-e28addc7da6a.png)
+
+# **工单功能更新（灰度阶段）**
+
+1.抄送优化：客服回信后抄送给自己的客服邮箱，将不会重复同步到系统。
+
+2.列表查询速度优化：
+
+1.  视图切换的速度优化。
+2.  标签显示速度优化，已经打好的标签将会在切换工单时同步展示。
+
+3.自动分单功能重磅上线：支持按售后邮箱、渠道、平台等多维度自定义分单规则，可排序规则优先级；按 “待处理工单最少” 原则智能平均分配，搭配客服组管理功能，高效平衡团队负载。该功能仅管理员可操作。
+
+客服组设置入口：
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-10-10/f5795ab3-2d6f-4e99-995e-4eaaad7a6840.png)
+
+规则设置入口：
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-10-10/3adb4d99-164e-4582-9290-cb812177df84.png)
+
+👉 使用说明
+
+自动分单：[https://www.voc.ai/cn/docs/helpdesk/helpdesk\_auto](https://www.voc.ai/cn/docs/helpdesk/helpdesk_auto)
+
+添加客服组：[https://www.voc.ai/cn/docs/helpdesk/helpdesk\_accountmanage](https://www.voc.ai/cn/docs/helpdesk/helpdesk_accountmanage)
+
+4.电商信息模块焕新升级：重构为 “店铺→订单→包裹→商品” 层级结构，信息更清晰；亚马逊平台新增商品标题、图片、成交价等字段，支持 ASIN 跳转 Listing（其他平台后续上线）。同时，**售前场景也能调取到产品信息并进行展示。**（其他平台后续上线）。
+
+﻿![image](https://cdn.shulex-voc.com/shulex/upload/2025-10-10/72e3c754-efbd-4c17-8ffb-8d179a3c5ebe.png)
+
+👉 使用说明：[https://www.voc.ai/cn/docs/helpdesk/helpdesk\_ecommerceinfo](https://www.voc.ai/cn/docs/helpdesk/helpdesk_ecommerceinfo)

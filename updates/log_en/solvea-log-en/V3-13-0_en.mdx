@@ -1,0 +1,93 @@
+---
+title: "【V3.13.0】Productized Zendesk Integration, Helpdesk Efficiency Improvements, and ChatFlow Upgrades"
+description: "This release focuses on integration capabilities, helpdesk efficiency, and ChatFlow automation improvements. WhatsApp channel integration is now supported, Zendesk integration has "
+legacyId: 34189
+legacySlug: "V3.13.0_en"
+taxonomy: "log_en"
+category: "Solvea"
+author: "Jia Le Li"
+date: "2026-05-29T09:35:25.000Z"
+sourceUrl: "https://www.voc.ai/docs/log/V3.13.0_en"
+---
+
+This release focuses on integration capabilities, helpdesk efficiency, and ChatFlow automation improvements.
+
+WhatsApp channel integration is now supported, Zendesk integration has been productized, and custom ticketing systems can now connect to Solvea for AI-generated replies.
+
+Bulk sending, ticket tags, view filters, and eBay customer information have also been enhanced.
+
+ChatFlow now supports returning AI Field changes with execution results and allows Human-in-the-Loop outputs to be referenced by downstream nodes.
+
+# 【Integration】
+
+## **WhatsApp Channel Integration**
+
+WhatsApp channel integration is now supported. After authorization, messages sent by customers on WhatsApp can enter the ticket system, where agents can view and reply in one place without switching to the WhatsApp client.
+
+After integration, AI auto-replies, auto-tagging, and related capabilities can also cover WhatsApp messages, helping teams manage WhatsApp together with other support channels.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-05-29/6d4e90f2-e7b6-47f3-a8f6-ead98209e1fe.png)
+
+## **Productized LiveChat Message Routing into Tickets**
+
+LiveChat message routing into tickets has been upgraded from manual enablement to customer self-service activation. Customers can turn on the “Route LiveChat Messages into Tickets” switch from the VOC.AI Helpdesk integration detail page.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-05-29/974db8c0-aeb5-493e-9eed-a1427524d40e.png)
+
+**Productized Zendesk Integration**
+
+Zendesk integration has been productized with clearer configuration entry points and setup flows. Customers can configure Zendesk authorization, reply identity, Livechat / IM setup, Ticket processing scope, AI field backfill, historical ticket sync, and Help Center knowledge sync from the interface.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-05-29/91b809e1-8c8d-4aad-9450-6ff2337fadc1.png)
+
+For teams already using Zendesk to manage tickets, this upgrade makes it easier to connect and manage Solvea AI capabilities while keeping their existing Zendesk workflow, reducing both setup and maintenance effort.
+
+**AI Replies for Custom Ticketing Systems**
+
+Customers can connect their custom ticketing systems to Solvea. Ticket messages from the customer’s own system can be sent to Solvea, where AI generates replies based on the message content and returns the result to the customer’s system.
+
+This allows teams with existing custom support systems to use Solvea’s AI reply capabilities without migrating their current workflow, reducing integration cost and improving response efficiency.
+
+#  【Helpdesk】
+
+## **New “Content” Field for View Filters**
+
+View filters now support a new “Content” field with tokenized matching for message body text. When creating or editing a view, users can add the “Content” filter condition and combine it with “Subject”.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-05-29/087d690a-6505-48f9-9ed5-cc62790ee51c.png)
+
+## **Display eBay Buyer Username in Customer Information**
+
+The Customer Information module on the ticket detail page now displays eBay Username. For eBay message tickets, the buyer account is shown in customer information.
+
+## **Ticket Tags Support Remarks**
+
+Each ticket can use tags to record issue types, product information, or other business categories. Tags can be added automatically by AI based on intent and context, or manually selected by agents from the tag library.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-05-29/337740ad-6ba7-44a5-a89e-a20d09349888.png)
+
+Ticket tags now support remarks. Agents can add SKU, model, or additional issue details to existing tags. Saved remarks are displayed together with the tag and can be exported with tag data, making it easier for teams to analyze tickets by issue type, SKU, or product model.
+
+**Scheduled Sending for Bulk Send**
+
+Single-recipient ticket creation already supported scheduled sending. This release adds scheduled sending to bulk send as well, so users can set a specific send time when creating tickets for multiple recipients.
+
+## **Email Paste Optimization for Bulk Send**
+
+The bulk send recipient field now supports automatic splitting when users paste multiple email addresses from Excel, email, or documents. The system can split recipients by line breaks, spaces, tabs, commas, semicolons, and other common separators, and automatically deduplicate repeated email addresses. This greatly reduces manual entry and cleanup time, lowers duplicate-send risk, and improves recipient entry efficiency before bulk sending.
+
+# 【ChatFlow】
+
+## **AI Field Changes Can Be Returned with Execution Results**
+
+During ChatFlow execution, if variable processing or other nodes produce AI Field updates, the updated field values can now be returned to external systems together with the execution result.
+
+This allows external systems to receive the latest field results in time, reducing manual reconciliation and secondary sync work, and helping customers keep data consistent between Solvea and external systems.
+
+##
+
+## **Human-in-the-Loop Results Can Be Referenced by Downstream Nodes**
+
+Results filled in or selected by humans in Human-in-the-Loop nodes can now be referenced by downstream nodes. Review comments, supplementary notes, form selections, and other human-provided information can be used for subsequent branching, assignment, reply generation, or passed to Code nodes.
+
+Human-in-the-Loop is no longer only a way to provide additional context to AI. It can now act as structured input for the rest of the workflow, helping teams connect human judgment with automated processes more smoothly.

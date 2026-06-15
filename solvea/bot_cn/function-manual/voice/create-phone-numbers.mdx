@@ -1,0 +1,61 @@
+---
+title: "电话号码的创建与管理"
+description: "添加电话Solvea语音能力支持添加twilio电话号码，请在开始配置Solvea语音能力前先创建twilio账号与电话号码。操作步骤① 进入「电话号码」模块，点击「创建电话号码」，开始添加电话号码。② 输入电话号码的必填信息。- Twilio Phone Number：输入需要添加的电话号码。- Twilio Account SID：输入twilio账号的"
+legacyId: 33464
+legacySlug: "create-phone-numbers"
+taxonomy: "bot_cn"
+category: "📋 功能使用手册 / Solvea 语音能力"
+author: "Cassie Zhuang"
+date: "2025-12-11T09:37:44.000Z"
+sourceUrl: "https://www.voc.ai/cn/docs/bot/create-phone-numbers"
+---
+
+# **添加电话**
+
+Solvea语音能力支持添加**twilio电话号码**，请在开始配置Solvea语音能力前先创建twilio账号与电话号码。
+
+## **操作步骤**
+
+① 进入**「电话号码」**模块，点击「创建电话号码」，开始添加电话号码。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/befea72f-0be9-4e84-a0f4-5ad1f2b246d2.png)
+
+② 输入电话号码的必填信息。
+
+1.  \- Twilio Phone Number：输入需要添加的电话号码。
+2.  \- Twilio Account SID：输入twilio账号的SID，即账号安全标识符。
+3.  \- Twilio Auth Token：输入twilio 账号的Auth Token，即身份验证令牌。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/08f89e5e-e742-4351-9192-ba47419002a9.png)
+
+💡以上必填信息，都能在你的twilio账号信息中找到。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/bcc81dab-817b-42b2-aa04-26684cb49732.png)
+
+③当你需要将这个电话的**来电转接**到别的电话，就需要输入Termination SIP URI。
+
+👉 创建Termination SIP URI指南：[点击查看](https://www.voc.ai/cn/docs/bot/twilio-termination-sip-uri)
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/58e9a2c5-e68d-428d-a091-23270163cf52.png)
+
+④ 你也可以为这个电话号码设置名称，例如“Logistics Inquiry Assistant”，方便电话号码的管理。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/57a24eb7-fa6d-4f4c-bcc2-b029cc9c94d4.png)
+
+#
+
+# **电话号码管理**
+
+电话号码列表会展示所有绑定的电话号码，可以点击「电话号码」进行电话号码设置，也可以删除解绑电话号码。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/8b144334-9234-4359-abf5-afbeb697ac20.png)
+
+##
+
+# **呼叫配置**
+
+添加与该电话号码绑定的语音代理（Voice Agent）。完成配置后，当消费者拨打此号码时，Solvea 就能直接和消费者对话啦。
+
+💡 若还没有创建Voice Agent，请点击查看[指南](https://www.voc.ai/cn/docs/bot/voice-agent)并完成创建。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-11/926b0bf3-90c0-4fe3-bfd5-6c61e46f4a7d.png)

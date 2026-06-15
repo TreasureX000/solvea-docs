@@ -1,0 +1,87 @@
+---
+title: "Application of Variables"
+description: "Application in StrategiesYou can apply variable configuration conditions in the strategy, Solvea execution tasks will be more accurate.For example: If you need to set a rule - Amaz"
+legacyId: 33060
+legacySlug: "variable-application-en-US"
+taxonomy: "bot_en"
+category: "Guide / Task Competence / Variables"
+author: "Cassie Zhuang"
+date: "2025-08-08T08:47:27.000Z"
+sourceUrl: "https://www.voc.ai/docs/bot/variable-application-en-US"
+---
+
+# Application in Strategies
+
+You can apply variable configuration conditions in the strategy, Solvea execution tasks will be more accurate.
+
+For example: If you need to set a rule - Amazon orders handoff, you can refer to the variable "Platform" and select the Amazon platform when configuring conditions.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-14/a252948e-15ec-4994-a4af-9f7cd1fab443.png)
+
+#
+
+# Application **in Single Agent**
+
+You only need to add variable names in the prompt, Solvea can understand the variable meanings and get variable values.
+
+## **Operation steps:**
+
+Enter '/' to get the variable addition list
+
+Select variables to add variables to PE.
+
+🌰 For example: If you need to use the OrderNumber variable in PE, you don't need to explain what an order number is, just reference the variable name "OrderNumber," and Solvea will extract the order number.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-14/2ca7e936-f0d2-4ed2-94e9-cb1a3595ee48.png)
+
+#
+
+# **Knowledge Base Application**
+
+Variables can also be used in knowledge management. Matching variables to knowledge folders helps improve the priority of incoming correspondence related to the corresponding knowledge. This makes Solvea's knowledge recall more precise. You can consider matched variable values as tags automatically applied to knowledge folders.
+
+⚠️ Currently, the variables that can be applied in a folder include only **Category** and **custom variables**.
+
+**Matching principle:** When the folder name matches a value in Category or a custom variable, the variable is automatically matched.
+
+**Knowledge Management Tips:** It is recommended to manage knowledge through the dimensions of brand, category, and product model, and the names of knowledge folders should ideally be consistent with variable values.
+
+**Details:**   [https://www.voc.ai/cn/docs/bot/variable-application-examples](https://www.voc.ai/cn/docs/bot/variable-application-examples)
+
+🌰 For example: If the folder name is "Headphones," and there is a variable value "Headphones" in the Category, the folder will automatically be labeled "Headphones." When a customer mentions headphone issues in their letter, the system will prioritize retrieving the contents of that folder.
+
+##
+
+## **Operation Steps**
+
+**Update existing folders**
+
+Click on "Update Folder Variables" to start matching variables to existing folders.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-14/c3df1376-dc70-45e5-8763-c5d137c32394.png)![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-14/ca1262dd-9ea9-4768-a956-aa581873aec7.png)
+
+**Create new folder**
+
+When creating a new folder, it will automatically match the variables.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-14/a90f7c17-c4a8-4ae8-aeda-a1794a633dc8.png)
+
+**Final Effect**
+
+The folders that match the variables will be labeled, indicating that the knowledge in this folder can be accurately retrieved.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-14/27020558-300a-4cdc-baa7-015dba30c38c.png)
+
+# **Application in the template**
+
+You only need to add variable names in the template, Solvea will automatically replace them with the extracted variable values when replying.
+
+🌰 For example: If you want to replace the term "customer" with the customer's name, simply use the variable 'CustomerName' in the template. Solvea will automatically replace it with the extracted customer name in the actual response.
+
+**Operation Steps**
+
+Enter '/' to get the variable addition list.
+
+Select the desired variables, and add them to the template.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-14/23488f55-06e7-464f-b91d-7642adc19d3b.png)

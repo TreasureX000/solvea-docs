@@ -1,0 +1,66 @@
+---
+title: "【V3.6.0】 New Interface for Quality Inspection, Upgraded Custom Quality Inspection, New Alert Notification Feature, Livechat Scoring Dimension Upgrade, Language Recognition Logic Optimization, Helpdesk Integration Productization"
+description: "This core update focuses on the complete upgrade of the AI Quality Inspection module, introducing custom quality inspection and multi-channel alert notification features, making qu"
+legacyId: 33544
+legacySlug: "V3.6.0-en"
+taxonomy: "log_en"
+category: "Solvea"
+author: "Cassie Zhuang"
+date: "2025-12-26T15:00:16.000Z"
+sourceUrl: "https://www.voc.ai/docs/log/V3.6.0-en"
+---
+
+This core update focuses on the complete upgrade of the AI Quality Inspection module, introducing custom quality inspection and multi-channel alert notification features, making quality inspection results clearer and more visually presentable, broadening the inspection scope, and providing more timely anomaly alerts. At the same time, the Livechat and Helpdesk modules are iteratively optimized to continuously enhance the core capabilities and user experience of the product.
+
+# **AI Safeguards**
+
+**A brand new interface** for the Safeguards module is now live, presenting an intuitive overview of quality inspection data and trend changes on the homepage, making inspection results clear and easily understandable.
+
+📖 User Guide: [Data Overview](https://www.voc.ai/docs/bot/inspection-data-overview-en)
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-27/2fd1a039-c4ac-49d3-9ab0-b3117968ee6b.png)
+
+**The custom quality inspection feature has been upgraded** to support the selection of message types and application scopes. New ticket dimension inspection capabilities have been added, expanding the inspection range and improving accuracy.
+
+⚠️ **Important Notice:** If an inspection of the entire ticket is required, please contact our technical team in advance for configuration.
+
+📖 User Guide: [Custom quality inspection rules](https://www.voc.ai/docs/bot/custom-quality-inspection-en)
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-26/19edef32-5cd7-4e66-b670-289c4290bf57.png)
+
+**A new Alert Notification feature has been added**, covering multiple channels such as DingTalk groups, Feishu groups, and emails, to push abnormal information in real-time, assisting in quickly identifying problems and implementing solutions.
+
+📖 User Guide: [Alert Notification](https://www.voc.ai/docs/bot/alert-notification-en)
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-26/6a21b02b-f99c-4c71-9dcb-76219d96f37a.png)
+
+# **Livechat**
+
+**Optimized customer satisfaction collection feature**, with new optional scoring dimensions of **"two-point scale"** and **"three-point scale".** Scoring results can be exported through the Inbox, making it easier for users to assess Solvea's response quality.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-26/a7a18f61-e71f-4ed3-aaa9-eb7851eb01e5.png)
+
+**The language recognition logic for Livechat has been upgraded**, with a new browser language determination mechanism:
+
+1.  \- if the AI-recognized language does not match the browser language, users will be prompted to select a language, avoiding issues of language recognition errors and inability to switch.
+2.  \- If a user only sends an image, the response will prioritize the browser language.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-27/e20d6adb-7119-4653-954b-2ebdc1241528.png)
+
+# **Helpdesk**
+
+**Helpdesk integration has been productized**, allowing users to enable Helpdesk AI capabilities with one click, without needing to seek help from development.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-26/ee449ec7-d107-4b1d-bcf8-9dc5b3efa8e1.png)
+
+A new metric **"Proportion of Responses after 24 Hours"** has been added to the report. It clearly displays the instances of delayed responses from agents, providing a more comprehensive basis for service quality assessment.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-26/f87e1dc8-9719-401f-88bb-b829d2e3e480.png)
+
+# **Decommissioning Notice**
+
+1\. For tenants created after December 15, 2025, the MultiAgent creation entry will be discontinued.
+
+2\. Discontinue the default action of triggering **AI-reply** when **no strategy is configured**. Now, for all tenants without any strategy configuration, the default is **"No Action".** Please ensure that delivery teams add fallback strategy based on business needs.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-26/87517c17-e34a-4379-b272-73599a276251.png)

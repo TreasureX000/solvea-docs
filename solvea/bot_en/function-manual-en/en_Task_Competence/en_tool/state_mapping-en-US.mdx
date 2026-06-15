@@ -1,0 +1,109 @@
+---
+title: "Configure state mapping"
+description: "What is state mapping 'State Mapping' is the final result of the tool's output. The system will match preset judgment conditions based on the values of several key 'output paramete"
+legacyId: 33067
+legacySlug: "state_mapping-en-US"
+taxonomy: "bot_en"
+category: "Guide / Task Competence / Tool"
+author: "Cassie Zhuang"
+date: "2025-08-10T13:55:08.000Z"
+sourceUrl: "https://www.voc.ai/docs/bot/state_mapping-en-US"
+---
+
+# **What is state mapping**
+
+**'State Mapping'** is the final result of the tool's output. The system will match preset judgment conditions based on the values of several key **'output parameters'** returned by the interface. When these parameter values meet all conditions of a certain state, it is considered as 'hitting' that state mapping.
+
+📌 Simply put: multiple output values collectively determine a final state.
+
+# Create state mapping
+
+① Click on "Create Now" to start adding status mappings.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-05/ae38864c-dd7a-4104-b817-62a94e8605e6.png)
+
+② Click on "Name" to modify the name of the status.
+
+③ Configure the comparison conditions for the output parameters.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-05/e3884996-692b-4f67-b011-e82be38d8cbd.png)
+
+💡 Different parameter types correspond to different comparison operators.
+
+**String (String):**
+
+1.  `CONTAIN`: Contains
+2.  `NOT_CONTAIN`: Does not contain
+3.  `IS_EMPTY`: Is empty
+4.  `NOT_EMPTY`: Is not empty
+5.  `EQUAL`: Equals
+6.  `NOT_EQUAL`: Not equal
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-05/4f1f0e5d-52f1-41d6-8d22-96426174e836.png)
+
+**Number, Integer, Date, Array:**
+
+1.  `GREATER_THAN`: Greater than
+2.  `GREATER_THAN_OR_EQUAL`: Greater than or equal to
+3.  `LESS_THAN`: Less than
+4.  `LESS_THAN_OR_EQUAL`: Less than or equal to
+5.  `BETWEEN`: Between two values (inclusive)
+6.  `EQUAL`: Equal to
+7.  `NOT_EQUAL`: Not equal to
+8.  `IS_EMPTY`: Is empty
+9.  `NOT_EMPTY`: Not empty
+
+💡 Date calculations require the use of configuration operators Now to Date and Date to Now
+
+1.  Now to Date = Current time (Now) - Reference time (Date) (if the current time is after the reference time, the result is a positive value)
+2.  Date to Now = Reference time (Date) - Current time (Now) (if the current time is after the reference time, the result is a negative value)
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-05/20ddae18-034d-42f2-93b4-21545cf25420.png)
+
+**Boolean (Boolean Value)**
+
+1.  `EQUAL`: Equal to
+2.  `NOT_EQUAL`: Not equal to
+3.  `IS_EMPTY`: Is empty
+4.  `NOT_EMPTY`: Not empty
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-05/6d84b43d-2fef-40b4-8faa-8f97d0383680.png)
+
+④ Add the comparison conditions that need to be met simultaneously.👉 Corresponding logic is: **AND**
+
+⑤ Add other conditions that can also satisfy the state mapping.👉 Corresponding logic: **or (OR)**
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-05/c0563663-a33b-4e23-a20c-840adeceb58d.png)
+
+🌰 For example -- configure the conditions for "within warranty".
+
+**The conditions within the dashed box are in an "AND" relationship.**
+
+It is necessary to simultaneously meet all the conditions within the same dashed box in order to hit the corresponding sub-status. For example, to hit "Outside the European warranty period," all judgment conditions within that box must be met.
+
+**The dashed line frame represents an "or" relationship.**
+
+Any one of the sub-states that satisfies "within the non-European warranty period" and "within the European warranty period" can be determined as "within warranty" status within the warranty period.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-05/f27c0590-7925-441b-a3ac-aabcfe75b487.png)
+
+⑥ Click "Add" to create additional state mappings.
+
+⑦ Change the name of "Other States".
+
+💡: When the returned result does not meet the judgment criteria of any configured state, it will be automatically categorized as "Other States".
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-05/7ddc7a9e-6903-4c38-b706-625a550f2c75.png)
+
+# Other **operations**
+
+When the mouse hovers over a certain state, an action bar will appear in the upper right corner, where you can perform the following actions.
+
+1.  Move state up
+2.  Move state down
+3.  Add a new state below the current state
+4.  Delete that state
+
+⚠️ Attention: The system will sequentially determine whether a certain state is hit according to the order of the status list. Please ensure that the arrangement order of the states aligns with your business logic.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-05/8e68c3c6-6653-4970-ba5f-721f24d25210.png)

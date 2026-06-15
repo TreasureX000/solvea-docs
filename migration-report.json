@@ -1,0 +1,4122 @@
+{
+  "source": "https://blog.voc.ai",
+  "generatedAt": "2026-06-15T11:11:38.357Z",
+  "excludedTaxonomies": [
+    "voc_cn",
+    "voc_en"
+  ],
+  "taxonomies": {
+    "bot_cn": {
+      "publishedPosts": 104,
+      "skippedDrafts": 27,
+      "pages": [
+        {
+          "id": 32253,
+          "title": "前言：认识 Solvea",
+          "slug": "what_is_solvea",
+          "path": "solvea/bot_cn/function-manual/what_is_solvea",
+          "category": [
+            "📋 功能使用手册"
+          ]
+        },
+        {
+          "id": 32090,
+          "title": "知识库概述",
+          "slug": "knowledge_base_Overview",
+          "path": "solvea/bot_cn/function-manual/learning/kb/knowledge_base_Overview",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 学习能力",
+            "知识库"
+          ]
+        },
+        {
+          "id": 32091,
+          "title": "手动添加知识",
+          "slug": "Adding_Knowledge_Manually",
+          "path": "solvea/bot_cn/function-manual/learning/kb/Adding_Knowledge_Manually",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 学习能力",
+            "知识库"
+          ]
+        },
+        {
+          "id": 32092,
+          "title": "批量上传知识",
+          "slug": "knowledge_batch_Upload",
+          "path": "solvea/bot_cn/function-manual/learning/kb/knowledge_batch_Upload",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 学习能力",
+            "知识库"
+          ]
+        },
+        {
+          "id": 32094,
+          "title": "同步知识",
+          "slug": "knowledge_sync",
+          "path": "solvea/bot_cn/function-manual/learning/kb/knowledge_sync",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 学习能力",
+            "知识库"
+          ]
+        },
+        {
+          "id": 32140,
+          "title": "附：飞书知识的同步",
+          "slug": "sync_feishu",
+          "path": "solvea/bot_cn/function-manual/learning/kb/sync_feishu",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 学习能力",
+            "知识库"
+          ]
+        },
+        {
+          "id": 33143,
+          "title": "附：电商平台产品知识同步",
+          "slug": "shopify-product-sync",
+          "path": "solvea/bot_cn/function-manual/learning/kb/shopify-product-sync",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 学习能力",
+            "知识库"
+          ]
+        },
+        {
+          "id": 32096,
+          "title": "管理与更新",
+          "slug": "knowledgebase_management_update",
+          "path": "solvea/bot_cn/function-manual/learning/kb/knowledgebase_management_update",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 学习能力",
+            "知识库"
+          ]
+        },
+        {
+          "id": 33207,
+          "title": "变量在知识库的运用",
+          "slug": "variable_in_knowledge_base",
+          "path": "solvea/bot_cn/function-manual/learning/kb/variable_in_knowledge_base",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 学习能力",
+            "知识库"
+          ]
+        },
+        {
+          "id": 32105,
+          "title": "开启 客服历史记录 的自学习",
+          "slug": "ai_selflearning_Conversation_History",
+          "path": "solvea/bot_cn/function-manual/learning/AI_Selflearning/ai_selflearning_Conversation_History",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 学习能力",
+            "自学习"
+          ]
+        },
+        {
+          "id": 32104,
+          "title": "开启 缺知识对话 的自学习",
+          "slug": "AI_selflearning_Lack_of_Knowledge",
+          "path": "solvea/bot_cn/function-manual/learning/AI_Selflearning/AI_selflearning_Lack_of_Knowledge",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 学习能力",
+            "自学习"
+          ]
+        },
+        {
+          "id": 32068,
+          "title": "什么是 AI 自学习",
+          "slug": "ai_self_learning",
+          "path": "solvea/bot_cn/function-manual/learning/AI_Selflearning/ai_self_learning",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 学习能力",
+            "自学习"
+          ]
+        },
+        {
+          "id": 32097,
+          "title": "意图理解概述",
+          "slug": "intent_Overview",
+          "path": "solvea/bot_cn/function-manual/learning/intent/intent_Overview",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 学习能力",
+            "意图理解"
+          ]
+        },
+        {
+          "id": 32098,
+          "title": "预置意图",
+          "slug": "Preset_Intent",
+          "path": "solvea/bot_cn/function-manual/learning/intent/Preset_Intent",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 学习能力",
+            "意图理解"
+          ]
+        },
+        {
+          "id": 32100,
+          "title": "自定义意图",
+          "slug": "Custom_Intent",
+          "path": "solvea/bot_cn/function-manual/learning/intent/Custom_Intent",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 学习能力",
+            "意图理解"
+          ]
+        },
+        {
+          "id": 32137,
+          "title": "策略设置",
+          "slug": "Strategy_Settings",
+          "path": "solvea/bot_cn/function-manual/agents/Strategy_Settings",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力"
+          ]
+        },
+        {
+          "id": 34069,
+          "title": "构建Agent 流程和使用体验提升-更新说明",
+          "slug": "agent-strategy",
+          "path": "solvea/bot_cn/function-manual/agents/agent-strategy",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力"
+          ]
+        },
+        {
+          "id": 33937,
+          "title": "Human in Loop 人机协同",
+          "slug": "human-in-loop",
+          "path": "solvea/bot_cn/function-manual/agents/human-in-loop",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力"
+          ]
+        },
+        {
+          "id": 33963,
+          "title": "长期记忆",
+          "slug": "long-term-memory",
+          "path": "solvea/bot_cn/function-manual/agents/long-term-memory",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力"
+          ]
+        },
+        {
+          "id": 32101,
+          "title": "Agent 概述",
+          "slug": "Agent_Overview",
+          "path": "solvea/bot_cn/function-manual/agents/Agent/Agent_Overview",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "Agent"
+          ]
+        },
+        {
+          "id": 32107,
+          "title": "什么是 Agent",
+          "slug": "What_is_an_Agent",
+          "path": "solvea/bot_cn/function-manual/agents/Agent/What_is_an_Agent",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "Agent"
+          ]
+        },
+        {
+          "id": 32052,
+          "title": "搭建 Single Agent（手动）",
+          "slug": "build_single_agent",
+          "path": "solvea/bot_cn/function-manual/agents/Agent/build_single_agent",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "Agent"
+          ]
+        },
+        {
+          "id": 32078,
+          "title": "搭建 Single Agent （AI 自动）",
+          "slug": "single_agent_auto",
+          "path": "solvea/bot_cn/function-manual/agents/Agent/single_agent_auto",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "Agent"
+          ]
+        },
+        {
+          "id": 32081,
+          "title": "AI 智能优化 Agent 任务指令",
+          "slug": "inbox_messages",
+          "path": "solvea/bot_cn/function-manual/agents/Agent/inbox_messages",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "Agent"
+          ]
+        },
+        {
+          "id": 32340,
+          "title": "Multi Agent 历史版本",
+          "slug": "multi-agent-history-version",
+          "path": "solvea/bot_cn/function-manual/agents/Agent/multi-agent-history-version",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "Agent"
+          ]
+        },
+        {
+          "id": 33382,
+          "title": "Chatflow 概述",
+          "slug": "chatflow-overview",
+          "path": "solvea/bot_cn/function-manual/agents/chatflow/chatflow-overview",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "Chatflow"
+          ]
+        },
+        {
+          "id": 33383,
+          "title": "认识 Chatflow",
+          "slug": "chatflow-introduction",
+          "path": "solvea/bot_cn/function-manual/agents/chatflow/chatflow-introduction",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "Chatflow"
+          ]
+        },
+        {
+          "id": 33384,
+          "title": "认识Chatflow 编辑器",
+          "slug": "chatflow-editor",
+          "path": "solvea/bot_cn/function-manual/agents/chatflow/chatflow-editor",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "Chatflow"
+          ]
+        },
+        {
+          "id": 33385,
+          "title": "画布操作",
+          "slug": "chatflow-canvus",
+          "path": "solvea/bot_cn/function-manual/agents/chatflow/chatflow-canvus",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "Chatflow"
+          ]
+        },
+        {
+          "id": 33386,
+          "title": "节点全解析",
+          "slug": "chatflow-nodes",
+          "path": "solvea/bot_cn/function-manual/agents/chatflow/chatflow-nodes",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "Chatflow"
+          ]
+        },
+        {
+          "id": 33387,
+          "title": "Chatflow 案例教程",
+          "slug": "chatflow-case",
+          "path": "solvea/bot_cn/function-manual/agents/chatflow/chatflow-case",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "Chatflow"
+          ]
+        },
+        {
+          "id": 33462,
+          "title": "商品推荐",
+          "slug": "product-recommendation",
+          "path": "solvea/bot_cn/function-manual/agents/template_capabilities/product-recommendation",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "预装能力"
+          ]
+        },
+        {
+          "id": 33463,
+          "title": "智能体广场",
+          "slug": "agent-square",
+          "path": "solvea/bot_cn/function-manual/agents/template_capabilities/agent-square",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "预装能力"
+          ]
+        },
+        {
+          "id": 33049,
+          "title": "变量概述",
+          "slug": "variable-overview",
+          "path": "solvea/bot_cn/function-manual/agents/variables/variable-overview",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "变量"
+          ]
+        },
+        {
+          "id": 33046,
+          "title": "什么是变量",
+          "slug": "variable-definition",
+          "path": "solvea/bot_cn/function-manual/agents/variables/variable-definition",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "变量"
+          ]
+        },
+        {
+          "id": 33048,
+          "title": "系统预装变量",
+          "slug": "predefined-variables",
+          "path": "solvea/bot_cn/function-manual/agents/variables/predefined-variables",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "变量"
+          ]
+        },
+        {
+          "id": 33050,
+          "title": "如何创建自定义变量",
+          "slug": "customized-variables",
+          "path": "solvea/bot_cn/function-manual/agents/variables/customized-variables",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "变量"
+          ]
+        },
+        {
+          "id": 33051,
+          "title": "变量的应用",
+          "slug": "variable-application",
+          "path": "solvea/bot_cn/function-manual/agents/variables/variable-application",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "变量"
+          ]
+        },
+        {
+          "id": 33052,
+          "title": "变量使用最佳实践",
+          "slug": "variable-application-examples",
+          "path": "solvea/bot_cn/function-manual/agents/variables/variable-application-examples",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "变量"
+          ]
+        },
+        {
+          "id": 33076,
+          "title": "常见问题",
+          "slug": "variable-faq",
+          "path": "solvea/bot_cn/function-manual/agents/variables/variable-faq",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "变量"
+          ]
+        },
+        {
+          "id": 33032,
+          "title": "工具概述",
+          "slug": "overview_tool",
+          "path": "solvea/bot_cn/function-manual/agents/too/overview_tool",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "工具"
+          ]
+        },
+        {
+          "id": 32131,
+          "title": "什么是工具",
+          "slug": "what_is_tool",
+          "path": "solvea/bot_cn/function-manual/agents/too/what_is_tool",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "工具"
+          ]
+        },
+        {
+          "id": 32132,
+          "title": "工具模板",
+          "slug": "template_of_tool",
+          "path": "solvea/bot_cn/function-manual/agents/too/template_of_tool",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "工具"
+          ]
+        },
+        {
+          "id": 33140,
+          "title": "附：优惠券工具使用",
+          "slug": "coupon-code",
+          "path": "solvea/bot_cn/function-manual/agents/too/coupon-code",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "工具"
+          ]
+        },
+        {
+          "id": 33312,
+          "title": "附：ShipmentTracking工具使用指南",
+          "slug": "shipment-tracking",
+          "path": "solvea/bot_cn/function-manual/agents/too/shipment-tracking",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "工具"
+          ]
+        },
+        {
+          "id": 33029,
+          "title": "自定义工具",
+          "slug": "customized_tool_new",
+          "path": "solvea/bot_cn/function-manual/agents/too/customized_tool_new",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "工具"
+          ]
+        },
+        {
+          "id": 33030,
+          "title": "出参配置",
+          "slug": "output_parameter",
+          "path": "solvea/bot_cn/function-manual/agents/too/output_parameter",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "工具"
+          ]
+        },
+        {
+          "id": 33031,
+          "title": "状态映射配置",
+          "slug": "state_mapping",
+          "path": "solvea/bot_cn/function-manual/agents/too/state_mapping",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "工具"
+          ]
+        },
+        {
+          "id": 32136,
+          "title": "回复模板（包含图片）",
+          "slug": "template_of_template",
+          "path": "solvea/bot_cn/function-manual/agents/more_about_task/template_of_template",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "更多任务设置"
+          ]
+        },
+        {
+          "id": 32138,
+          "title": "转人工设置",
+          "slug": "Escalate",
+          "path": "solvea/bot_cn/function-manual/agents/more_about_task/Escalate",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "更多任务设置"
+          ]
+        },
+        {
+          "id": 33156,
+          "title": "集成概述",
+          "slug": "integration_intro",
+          "path": "solvea/bot_cn/function-manual/agents/intergrate/integration_intro",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "集成"
+          ]
+        },
+        {
+          "id": 33157,
+          "title": "集成的渠道",
+          "slug": "integration_channel",
+          "path": "solvea/bot_cn/function-manual/agents/intergrate/integration_channel",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "集成"
+          ]
+        },
+        {
+          "id": 33159,
+          "title": "操作说明",
+          "slug": "integration_using",
+          "path": "solvea/bot_cn/function-manual/agents/intergrate/integration_function/integration_using",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "集成",
+            "集成的操作说明"
+          ]
+        },
+        {
+          "id": 33161,
+          "title": "Email 集成",
+          "slug": "integration_Email",
+          "path": "solvea/bot_cn/function-manual/agents/intergrate/integration_function/integration_emailsum/integration_Email",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "集成",
+            "集成的操作说明",
+            "Email集成"
+          ]
+        },
+        {
+          "id": 33187,
+          "title": "邮箱转发设置",
+          "slug": "integration_email_resent",
+          "path": "solvea/bot_cn/function-manual/agents/intergrate/integration_function/integration_emailsum/integration_email_resent",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "集成",
+            "集成的操作说明",
+            "Email集成"
+          ]
+        },
+        {
+          "id": 33188,
+          "title": "IMAP/SMTP 授权",
+          "slug": "integration_email_imap_smtp",
+          "path": "solvea/bot_cn/function-manual/agents/intergrate/integration_function/integration_emailsum/integration_email_imap_smtp",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "集成",
+            "集成的操作说明",
+            "Email集成"
+          ]
+        },
+        {
+          "id": 33621,
+          "title": "Gmail的IMAP/SMTP配置",
+          "slug": "integration_gmailsmtp",
+          "path": "solvea/bot_cn/function-manual/agents/intergrate/integration_function/integration_emailsum/integration_gmailsmtp",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "集成",
+            "集成的操作说明",
+            "Email集成"
+          ]
+        },
+        {
+          "id": 33163,
+          "title": "Amazon集成",
+          "slug": "integartion_Amazon",
+          "path": "solvea/bot_cn/function-manual/agents/intergrate/integration_function/helpdesk_ecommerce/integartion_Amazon",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "集成",
+            "集成的操作说明",
+            "电商集成"
+          ]
+        },
+        {
+          "id": 33165,
+          "title": "Shopify集成",
+          "slug": "integration_Shopify",
+          "path": "solvea/bot_cn/function-manual/agents/intergrate/integration_function/helpdesk_ecommerce/integration_Shopify",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "集成",
+            "集成的操作说明",
+            "电商集成"
+          ]
+        },
+        {
+          "id": 33166,
+          "title": "Shopline集成",
+          "slug": "integration_Shopline",
+          "path": "solvea/bot_cn/function-manual/agents/intergrate/integration_function/helpdesk_ecommerce/integration_Shopline",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "集成",
+            "集成的操作说明",
+            "电商集成"
+          ]
+        },
+        {
+          "id": 33411,
+          "title": "Walmart集成",
+          "slug": "integration_walmart",
+          "path": "solvea/bot_cn/function-manual/agents/intergrate/integration_function/helpdesk_ecommerce/integration_walmart",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "集成",
+            "集成的操作说明",
+            "电商集成"
+          ]
+        },
+        {
+          "id": 33167,
+          "title": "eBay集成",
+          "slug": "integration_eBay",
+          "path": "solvea/bot_cn/function-manual/agents/intergrate/integration_function/helpdesk_ecommerce/integration_eBay",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "集成",
+            "集成的操作说明",
+            "电商集成"
+          ]
+        },
+        {
+          "id": 33957,
+          "title": "Tik Tok 集成",
+          "slug": "tiktok-integration",
+          "path": "solvea/bot_cn/function-manual/agents/intergrate/integration_function/helpdesk_ecommerce/tiktok-integration",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "集成",
+            "集成的操作说明",
+            "电商集成"
+          ]
+        },
+        {
+          "id": 33823,
+          "title": "Line 集成",
+          "slug": "integration_line",
+          "path": "solvea/bot_cn/function-manual/agents/intergrate/integration_function/integration_chatsunm/integration_line",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "集成",
+            "集成的操作说明",
+            "聊天软件集成"
+          ]
+        },
+        {
+          "id": 34054,
+          "title": "WhatsAPP集成",
+          "slug": "integration_whatsapp",
+          "path": "solvea/bot_cn/function-manual/agents/intergrate/integration_function/integration_chatsunm/integration_whatsapp",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "集成",
+            "集成的操作说明",
+            "聊天软件集成"
+          ]
+        },
+        {
+          "id": 34187,
+          "title": "Zendesk集成",
+          "slug": "integration_zendesk",
+          "path": "solvea/bot_cn/function-manual/agents/intergrate/integration_function/integration_otherticketsum/integration_zendesk",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "集成",
+            "集成的操作说明",
+            "工单系统集成"
+          ]
+        },
+        {
+          "id": 33213,
+          "title": "品牌域名配置",
+          "slug": "domain",
+          "path": "solvea/bot_cn/function-manual/agents/intergrate/livechat/domain",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "集成",
+            "Livechat"
+          ]
+        },
+        {
+          "id": 33996,
+          "title": "添加 LiveChat",
+          "slug": "integration_chatconnect",
+          "path": "solvea/bot_cn/function-manual/agents/intergrate/livechat/integration_chatconnect",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "集成",
+            "Livechat"
+          ]
+        },
+        {
+          "id": 33997,
+          "title": "安装Livechat",
+          "slug": "integration_livechatinstall",
+          "path": "solvea/bot_cn/function-manual/agents/intergrate/livechat/livechat_config/integration_livechatinstall",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "集成",
+            "Livechat",
+            "Livechat的配置"
+          ]
+        },
+        {
+          "id": 33138,
+          "title": "外观与个性化配置",
+          "slug": "appearanc-and-personalization",
+          "path": "solvea/bot_cn/function-manual/agents/intergrate/livechat/livechat_config/appearanc-and-personalization",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "集成",
+            "Livechat",
+            "Livechat的配置"
+          ]
+        },
+        {
+          "id": 33139,
+          "title": "触发器配置",
+          "slug": "trigger-configuration",
+          "path": "solvea/bot_cn/function-manual/agents/intergrate/livechat/livechat_config/trigger-configuration",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "集成",
+            "Livechat",
+            "Livechat的配置"
+          ]
+        },
+        {
+          "id": 32129,
+          "title": "测试 AI Tags",
+          "slug": "Test_AI_Tags",
+          "path": "solvea/bot_cn/function-manual/agents/AI_Tags/Test_AI_Tags",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "AI Tags"
+          ]
+        },
+        {
+          "id": 32127,
+          "title": "批量添加标签",
+          "slug": "Bulk_add_AI_Tags",
+          "path": "solvea/bot_cn/function-manual/agents/AI_Tags/Bulk_add_AI_Tags",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "AI Tags"
+          ]
+        },
+        {
+          "id": 32125,
+          "title": "什么是 AI Tags",
+          "slug": "what_is_AI_Tags",
+          "path": "solvea/bot_cn/function-manual/agents/AI_Tags/what_is_AI_Tags",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "AI Tags"
+          ]
+        },
+        {
+          "id": 32126,
+          "title": "手动添加标签",
+          "slug": "Manually_add_AI_Tags",
+          "path": "solvea/bot_cn/function-manual/agents/AI_Tags/Manually_add_AI_Tags",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "AI Tags"
+          ]
+        },
+        {
+          "id": 32128,
+          "title": "预置标签",
+          "slug": "Preset_AI_Tags",
+          "path": "solvea/bot_cn/function-manual/agents/AI_Tags/Preset_AI_Tags",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "AI Tags"
+          ]
+        },
+        {
+          "id": 32122,
+          "title": "AI Tags 概述",
+          "slug": "AI_Tags_Overview",
+          "path": "solvea/bot_cn/function-manual/agents/AI_Tags/AI_Tags_Overview",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 任务能力",
+            "AI Tags"
+          ]
+        },
+        {
+          "id": 32142,
+          "title": "收件箱",
+          "slug": "cn_inbox",
+          "path": "solvea/bot_cn/function-manual/performance/cn_inbox",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 表现"
+          ]
+        },
+        {
+          "id": 32053,
+          "title": "Solvea Profile",
+          "slug": "solvea_profile",
+          "path": "solvea/bot_cn/function-manual/performance/solvea_profile",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 表现"
+          ]
+        },
+        {
+          "id": 32121,
+          "title": "标签数据分析",
+          "slug": "ai_tags_analysis",
+          "path": "solvea/bot_cn/function-manual/performance/report/ai_tags_analysis",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 表现",
+            "数据分析"
+          ]
+        },
+        {
+          "id": 32115,
+          "title": "来信意图分析",
+          "slug": "Intent_Analysis",
+          "path": "solvea/bot_cn/function-manual/performance/report/Intent_Analysis",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 表现",
+            "数据分析"
+          ]
+        },
+        {
+          "id": 32110,
+          "title": "数据分析概述",
+          "slug": "report_Overview",
+          "path": "solvea/bot_cn/function-manual/performance/report/report_Overview",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 表现",
+            "数据分析"
+          ]
+        },
+        {
+          "id": 32117,
+          "title": "用户满意度分析",
+          "slug": "CSAT_Analysis",
+          "path": "solvea/bot_cn/function-manual/performance/report/CSAT_Analysis",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 表现",
+            "数据分析"
+          ]
+        },
+        {
+          "id": 32217,
+          "title": "知识使用分析",
+          "slug": "Knowledge_Use_Analysis",
+          "path": "solvea/bot_cn/function-manual/performance/report/Knowledge_Use_Analysis",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 表现",
+            "数据分析"
+          ]
+        },
+        {
+          "id": 32112,
+          "title": "转人工原因分析",
+          "slug": "Escalation_Analysis",
+          "path": "solvea/bot_cn/function-manual/performance/report/Escalation_Analysis",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 表现",
+            "数据分析"
+          ]
+        },
+        {
+          "id": 32114,
+          "title": "Agent 效果分析",
+          "slug": "Agent_Performance_Analysis",
+          "path": "solvea/bot_cn/function-manual/performance/report/Agent_Performance_Analysis",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 表现",
+            "数据分析"
+          ]
+        },
+        {
+          "id": 32113,
+          "title": "AI 安全分析",
+          "slug": "Safeguards_Analysis",
+          "path": "solvea/bot_cn/function-manual/performance/report/Safeguards_Analysis",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 表现",
+            "数据分析"
+          ]
+        },
+        {
+          "id": 32111,
+          "title": "AI 回复洞察分析",
+          "slug": "AI_Reply_Insight_Analysis",
+          "path": "solvea/bot_cn/function-manual/performance/report/AI_Reply_Insight_Analysis",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 表现",
+            "数据分析"
+          ]
+        },
+        {
+          "id": 32218,
+          "title": "AI 自学习表现",
+          "slug": "Analysis_of_selflearning_perfomance_",
+          "path": "solvea/bot_cn/function-manual/performance/report/Analysis_of_selflearning_perfomance_",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 表现",
+            "数据分析"
+          ]
+        },
+        {
+          "id": 33142,
+          "title": "LiveChat 售前转化分析",
+          "slug": "livechat-pre-sales-conversion",
+          "path": "solvea/bot_cn/function-manual/performance/report/livechat-pre-sales-conversion",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 表现",
+            "数据分析"
+          ]
+        },
+        {
+          "id": 33469,
+          "title": "Solvea 语音能力简介",
+          "slug": "voice-intro",
+          "path": "solvea/bot_cn/function-manual/voice/voice-intro",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 语音能力"
+          ]
+        },
+        {
+          "id": 33464,
+          "title": "电话号码的创建与管理",
+          "slug": "create-phone-numbers",
+          "path": "solvea/bot_cn/function-manual/voice/create-phone-numbers",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 语音能力"
+          ]
+        },
+        {
+          "id": 33465,
+          "title": "创建语音智能体",
+          "slug": "voice-agent",
+          "path": "solvea/bot_cn/function-manual/voice/voice-agent",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 语音能力"
+          ]
+        },
+        {
+          "id": 33466,
+          "title": "通话记录",
+          "slug": "voice-inbox",
+          "path": "solvea/bot_cn/function-manual/voice/voice-inbox",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 语音能力"
+          ]
+        },
+        {
+          "id": 33467,
+          "title": "数据报表",
+          "slug": "voice-report",
+          "path": "solvea/bot_cn/function-manual/voice/voice-report",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 语音能力"
+          ]
+        },
+        {
+          "id": 33468,
+          "title": "附：twilio Termination SIP URI操作指南",
+          "slug": "twilio-termination-sip-uri",
+          "path": "solvea/bot_cn/function-manual/voice/twilio-termination-sip-uri",
+          "category": [
+            "📋 功能使用手册",
+            "Solvea 语音能力"
+          ]
+        },
+        {
+          "id": 32075,
+          "title": "章节概述",
+          "slug": "Chapter_Overview",
+          "path": "solvea/bot_cn/function-manual/ai_Safeguard/Chapter_Overview",
+          "category": [
+            "📋 功能使用手册",
+            "AI 安全"
+          ]
+        },
+        {
+          "id": 33534,
+          "title": "数据概览",
+          "slug": "inspection-data-overview",
+          "path": "solvea/bot_cn/function-manual/ai_Safeguard/inspection-data-overview",
+          "category": [
+            "📋 功能使用手册",
+            "AI 安全"
+          ]
+        },
+        {
+          "id": 32076,
+          "title": "服务质量检查",
+          "slug": "Service_Inspection",
+          "path": "solvea/bot_cn/function-manual/ai_Safeguard/Service_Inspection",
+          "category": [
+            "📋 功能使用手册",
+            "AI 安全"
+          ]
+        },
+        {
+          "id": 32157,
+          "title": "平台规则检查",
+          "slug": "Platform_Rules_Inspection",
+          "path": "solvea/bot_cn/function-manual/ai_Safeguard/Platform_Rules_Inspection",
+          "category": [
+            "📋 功能使用手册",
+            "AI 安全"
+          ]
+        },
+        {
+          "id": 32158,
+          "title": "风险预警",
+          "slug": "Risk_warning",
+          "path": "solvea/bot_cn/function-manual/ai_Safeguard/Risk_warning",
+          "category": [
+            "📋 功能使用手册",
+            "AI 安全"
+          ]
+        },
+        {
+          "id": 33500,
+          "title": "自定义质检规则",
+          "slug": "custom-quality-check",
+          "path": "solvea/bot_cn/function-manual/ai_Safeguard/custom-quality-check",
+          "category": [
+            "📋 功能使用手册",
+            "AI 安全"
+          ]
+        },
+        {
+          "id": 33533,
+          "title": "告警通知",
+          "slug": "alert-notification",
+          "path": "solvea/bot_cn/function-manual/ai_Safeguard/alert-notification",
+          "category": [
+            "📋 功能使用手册",
+            "AI 安全"
+          ]
+        },
+        {
+          "id": 33037,
+          "title": "访问官网速度慢该怎么办？",
+          "slug": "slow-website-access-issues-guide",
+          "path": "solvea/bot_cn/function-manual/faq/slow-website-access-issues-guide",
+          "category": [
+            "📋 功能使用手册",
+            "常见问题"
+          ]
+        }
+      ]
+    },
+    "log_cn": {
+      "publishedPosts": 30,
+      "skippedDrafts": 0,
+      "pages": [
+        {
+          "id": 34188,
+          "title": "【V3.13.0】Zendesk 集成产品化、工单处理效率与 ChatFlow 能力升级",
+          "slug": "V3.13.0",
+          "path": "updates/log_cn/log/V3-13-0",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33998,
+          "title": "【V3.12.0】LiveChat 集成优化、工单全新设置页、新增满意度调查、多轮对话打标优化",
+          "slug": "V3.12.0",
+          "path": "updates/log_cn/log/V3-12-0",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33919,
+          "title": "【V3.11.0】LINE集成、TikTok美区店铺集成、Livechat语言识别更精准、工单AI翻译能力增强、工单交互优化",
+          "slug": "V3.11.0",
+          "path": "updates/log_cn/log/V3-11-0",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33785,
+          "title": "【V3.10.0】知识库自动同步升级、商品知识分类优化、AI质检策略优化、Helpdesk 筛选与交互体验全面提升",
+          "slug": "V3.10.0",
+          "path": "updates/log_cn/log/V3-10-0",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33749,
+          "title": "【V3.9.0】AI质检新增质检项、知识库自动同步能力升级、新建工单能力提升、工单自动打标能力升级、工单交互体验升级",
+          "slug": "V3.9.0",
+          "path": "updates/log_cn/log/V3-9-0",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33589,
+          "title": "【V3.7.0】Livechat报表、历史消息、自定义图标、Chatflow知识问答节点、批量多轮测试、全局prompt配置、自学习多轮、变量应用知识库升级、全新成员管理、工单自定义变量展示、亚马逊工单AI质检",
+          "slug": "V3.7.0",
+          "path": "updates/log_cn/log/V3-7-0",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33538,
+          "title": "【V3.6.0】质检全新界面、自定义质检升级、新增告警通知功能、Livechat评分维度升级、语言识别逻辑优化、Helpdesk集成产品化",
+          "slug": "V3.6.0",
+          "path": "updates/log_cn/log/V3-6-0",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33518,
+          "title": "【V3.5.0】自定义质检、乐天集成、商品推荐升级、Chatflow功能优化、Helpdesk能力提升",
+          "slug": "V3.5.0",
+          "path": "updates/log_cn/log/V3-5-0",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33474,
+          "title": "【V3.4.0】Livechat商品推荐上线、Agent Square全新升级、Chatflow持续优化、智能服务台能力提升",
+          "slug": "V3.4.0",
+          "path": "updates/log_cn/log/V3-4-0",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33454,
+          "title": "【V3.3.0】Chatflow持续升级、知识库新增内部搜索、Livechat 回复提速、策略关键词匹配升级、邮箱集成能力升级、智能服务台功能更新",
+          "slug": "V3.3.0",
+          "path": "updates/log_cn/log/V3-3-0",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33414,
+          "title": "【V3.2.0】Chatflow 节点能力升级、智能服务台多维数据报表重磅上新、Walmart集成上新，全链路效能再提升",
+          "slug": "V3.2.0",
+          "path": "updates/log_cn/log/V3-2-0",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33388,
+          "title": "【V3.1.0】Chatflow 重磅上线、工具支持导入导出、Livechat支持语言选择、智能服务台升级",
+          "slug": "V3.1.0",
+          "path": "updates/log_cn/log/V3-1-0",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33336,
+          "title": "【V2.17.0】智能服务台升级：新增手动标记为通知、支持编辑通知&广告规则、筛选交互优化、推荐回复功能升级",
+          "slug": "V2.17.0",
+          "path": "updates/log_cn/log/V2-17-0",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33309,
+          "title": "【V2.16.0】「ShipmentTracking」工具上线、智能服务台升级：效率 & 体验双提升",
+          "slug": "V2.16.0",
+          "path": "updates/log_cn/log/V2-16-0",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33215,
+          "title": "【V2.15.0】LiveChat能力升级、知识召回新增「强制隔离」模式、商品知识召回能力升级、集成配置优化、工单回信抄送优化、列表查询速度优化",
+          "slug": "V2.15.0",
+          "path": "updates/log_cn/log/V2-15-0",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33199,
+          "title": "【V2.14.0】集成能力升级、语言识别能力升级、PDF识别能力上线、图片读取能力升级、Amazon商品知识同步能力升级、工单全新视图升级、新增邮件Snoozed功能、工单报表优化",
+          "slug": "V2.14.0",
+          "path": "updates/log_cn/log/V2-14-0",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33168,
+          "title": "【V2.13.0】 集成中心的功能更新上线",
+          "slug": "V2.13.0",
+          "path": "updates/log_cn/log/V2-13-0",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33144,
+          "title": "【V2.12.0】Livechat能力升级、Shopify产品知识同步能力升级",
+          "slug": "V2.12.0",
+          "path": "updates/log_cn/log/V2-12-0",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33077,
+          "title": "【V2.11.0】Multi Agent 历史版本功能上线",
+          "slug": "V2.11.0",
+          "path": "updates/log_cn/log/V2-11-0",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33053,
+          "title": "【V2.10.0】升级版变量重磅上线！",
+          "slug": "V2.10.0",
+          "path": "updates/log_cn/log/V2-10-0",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33033,
+          "title": "【V2.9.0】工具配置模块全新升级",
+          "slug": "V2.9.0",
+          "path": "updates/log_cn/log/V2-9-0",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33020,
+          "title": "【V2.8.0】知识中心全新升级",
+          "slug": "V2.8.0",
+          "path": "updates/log_cn/log/V2-8-0",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 32307,
+          "title": "【V2.7.0】MultiAgent支持回复轮数设置、AI Fields应用升级、策略设置升级、图片识别能力升级、AI自学习能力升级、Agent 报错提示优化",
+          "slug": "V2.7.0",
+          "path": "updates/log_cn/log/V2-7-0",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 32077,
+          "title": "【V2.6.1】AI 自动创建 Single Agent（第一期）上线、AI 智能优化 Agent 任务指令 、知识中心表格知识升级",
+          "slug": "V2.6.1",
+          "path": "updates/log_cn/log/V2-6-1",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 32050,
+          "title": "【V2.6.0】Solvea 拟人化升级、Single Agent 能力升级、Livechat 配置升级、新增变量 AI Fields、知识新建优化、AI 自学习体验优化、新增 Agent 行业模板",
+          "slug": "v2.6.0",
+          "path": "updates/log_cn/log/v2-6-0",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 31919,
+          "title": "【V2.5.0】 Solvea 能力升级| 新增行业智能体模板、LiveChat 转人工时机设置、展示流量明细",
+          "slug": "version2.5.0",
+          "path": "updates/log_cn/log/version2-5-0",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 31912,
+          "title": "【V2.4.0】AI自学习自动化、Agent报表、知识更新升级、回复反馈功能、工单知识绑定多ebay店铺及其他优化",
+          "slug": "version2.4.0",
+          "path": "updates/log_cn/log/version2-4-0",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 31906,
+          "title": "【V2.3.0】智能搜索上线！网页知识更新！智能体广场上线！智能预警模块升级！",
+          "slug": "version2.3.0",
+          "path": "updates/log_cn/log/version2-3-0",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 31898,
+          "title": "【V2.2.0】AI自学习上线！Solvea Agent 提升智能体调用工具稳定性！全新知识报表上线！AI回复准确度大幅提升！",
+          "slug": "version2.2.0",
+          "path": "updates/log_cn/log/version2-2-0",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 31855,
+          "title": "【V2.0.0】Shulex 知识中心全新升级，开启智能知识管理新时代",
+          "slug": "version2.0.0",
+          "path": "updates/log_cn/log/version2-0-0",
+          "category": [
+            "Solvea"
+          ]
+        }
+      ]
+    },
+    "log_en": {
+      "publishedPosts": 22,
+      "skippedDrafts": 0,
+      "pages": [
+        {
+          "id": 34189,
+          "title": "【V3.13.0】Productized Zendesk Integration, Helpdesk Efficiency Improvements, and ChatFlow Upgrades",
+          "slug": "V3.13.0_en",
+          "path": "updates/log_en/solvea-log-en/V3-13-0_en",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33999,
+          "title": "【V3.12.0】LiveChat Integration Upgrade, Satisfaction Survey, New Settings Page, Multi-turn Conversation Tagging",
+          "slug": "V3.12.0_en",
+          "path": "updates/log_en/solvea-log-en/V3-12-0_en",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33592,
+          "title": "【V3.7.0】Livechat Analytics, Chat History, and Custom Icons；Knowledge Q&A Nodes, Batch Multi-Turn Testing, and Global Prompt Configuration；Multi-Turn AI Self-Learning, Knowledge Base Variable Logic Upgrade；New Member Management，Custom Variable Display in Tickets；AI Quality Inspection for Amazon Tickets",
+          "slug": "V3.7.0-en",
+          "path": "updates/log_en/solvea-log-en/V3-7-0-en",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33544,
+          "title": "【V3.6.0】 New Interface for Quality Inspection, Upgraded Custom Quality Inspection, New Alert Notification Feature, Livechat Scoring Dimension Upgrade, Language Recognition Logic Optimization, Helpdesk Integration Productization",
+          "slug": "V3.6.0-en",
+          "path": "updates/log_en/solvea-log-en/V3-6-0-en",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33519,
+          "title": "【V3.5.0】Custom Quality Inspection、Rakuten Integration、Product Recommendation Upgrade、Chatflow Function Optimization、Helpdesk Capability Enhancement",
+          "slug": "V3.5.0-en",
+          "path": "updates/log_en/solvea-log-en/V3-5-0-en",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33481,
+          "title": "【V3.4.0】Livechat Product Recommendation Launched, Agent Square Fully Upgraded, Chatflow Continuously Optimized, Intelligent Service Desk Enhanced",
+          "slug": "V3.4.0-en-US",
+          "path": "updates/log_en/solvea-log-en/V3-4-0-en-US",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33455,
+          "title": "【V3.3.0】Chatflow Upgrades, New Search Module for Knowledge Base, Faster Livechat Responses, Enhanced Strategy Keyword Matching, Improved Email Integration, and Helpdesk Updates",
+          "slug": "V3.3.0-en-US",
+          "path": "updates/log_en/solvea-log-en/V3-3-0-en-US",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33415,
+          "title": "【V3.2.0】Helpdesk Multi-Dimensional Data Report Launch & Walmart Integration – Comprehensive Efficiency Enhancement",
+          "slug": "V3.2.0-en-US",
+          "path": "updates/log_en/solvea-log-en/V3-2-0-en-US",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33400,
+          "title": "【V3.1.0】Chatflow Launch, Tool Import/Export, Livechat Language Selection & Helpdesk Upgrades",
+          "slug": "V3.1.0-en-US",
+          "path": "updates/log_en/solvea-log-en/V3-1-0-en-US",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33372,
+          "title": "【V2.17.0】Helpdesk Upgrade: New Manual Notification Tagging, Support for Editing Notification & Ad Rules, Optimized Filter Interaction, and Enhanced Recommended Replies",
+          "slug": "V2.17.0-en-US",
+          "path": "updates/log_en/solvea-log-en/V2-17-0-en-US",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33314,
+          "title": "【V2.16.0】Launch of \"ShipmentTracking\" Tool & Upgrade of Helpdesk: Improvements in Efficiency & Experience",
+          "slug": "V2.16.0-en-US",
+          "path": "updates/log_en/solvea-log-en/V2-16-0-en-US",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33251,
+          "title": "【V2.15.0】LiveChat Capability Upgrade; New \"Strict Isolation\" Mode for Knowledge Recall; Enhanced Product Knowledge Recall Capability; Integration Configuration Optimization; Optimized CC for Ticket Replies; List Query Speed Optimization",
+          "slug": "V2.15.0-en-US",
+          "path": "updates/log_en/solvea-log-en/V2-15-0-en-US",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33200,
+          "title": "【V2.14.0】Integration Capability Upgrade、Language Recognition Enhancement、PDF Recognition Feature Launched、Image Reading Optimization、Amazon Product Knowledge Sync Enhancement、New Ticket View Upgrade、New Email Snoozed Feature、Ticket Report Optimization",
+          "slug": "V2.14.0-en-US",
+          "path": "updates/log_en/solvea-log-en/V2-14-0-en-US",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33169,
+          "title": "【V2.13.0】 The function updates of the Integration Center",
+          "slug": "V2.13.0-en-US",
+          "path": "updates/log_en/solvea-log-en/V2-13-0-en-US",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33145,
+          "title": "【V2.12.0】New Features in LiveChat, Upgraded Shopify Product Knowledge Sync Capability",
+          "slug": "V2.12.0-en-US",
+          "path": "updates/log_en/solvea-log-en/V2-12-0-en-US",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33079,
+          "title": "【V 2.11.0】The Versions History function of Multi Agent is launched.",
+          "slug": "V2.11.0-en-US",
+          "path": "updates/log_en/solvea-log-en/V2-11-0-en-US",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33078,
+          "title": "【V2.10.0】The upgraded version of Variables is launched!",
+          "slug": "V2.10.0-en-US",
+          "path": "updates/log_en/solvea-log-en/V2-10-0-en-US",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33034,
+          "title": "【V2.9.0】Tool Configuration Module has been completely upgraded",
+          "slug": "V2.9.0-en-US",
+          "path": "updates/log_en/solvea-log-en/V2-9-0-en-US",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 33025,
+          "title": "【V2.8.0】Knowledge Base Complete Upgrade",
+          "slug": "en-V2.8.0",
+          "path": "updates/log_en/solvea-log-en/en-V2-8-0",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 32080,
+          "title": "【V2.6.1】AI Single Agent Auto-Creation, AI-Driven Prompt Refinement, and Knowledge Center Table Upgrades",
+          "slug": "en_v2.6.1",
+          "path": "updates/log_en/solvea-log-en/en_v2-6-1",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 32056,
+          "title": "【V2.6.0】Personified Upgrade, Single Agent Upgrade, New Feature - AI Fields, LiveChat Upgrade, Knowledge Updates, AI Self-Learning Updates, New Additions - Agent Industry Templates",
+          "slug": "en_v2.6.0",
+          "path": "updates/log_en/solvea-log-en/en_v2-6-0",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 31913,
+          "title": "【V2.4.0】AI Self-Learning Automation, Agent Reports, Knowledge Updates, Feedback Features, Multi-eBay Store Binding for Tickets, and Other Optimizations",
+          "slug": "version2.4.0_en",
+          "path": "updates/log_en/solvea-log-en/version2-4-0_en",
+          "category": [
+            "Solvea"
+          ]
+        }
+      ]
+    },
+    "announcement_cn": {
+      "publishedPosts": 0,
+      "skippedDrafts": 0,
+      "pages": []
+    },
+    "announcement_en": {
+      "publishedPosts": 0,
+      "skippedDrafts": 0,
+      "pages": []
+    },
+    "notice_cn": {
+      "publishedPosts": 1,
+      "skippedDrafts": 0,
+      "pages": [
+        {
+          "id": 32042,
+          "title": "「设置与调试」功能下线，各功能处理规则说明",
+          "slug": "notice_2.6.0",
+          "path": "announcements/notice_cn/solvea_notice_cn/notice_2-6-0",
+          "category": [
+            "Solvea"
+          ]
+        }
+      ]
+    },
+    "notice_en": {
+      "publishedPosts": 1,
+      "skippedDrafts": 0,
+      "pages": [
+        {
+          "id": 32046,
+          "title": "Feature Removal and Migration of Settings",
+          "slug": "notice_en_v2.6.0",
+          "path": "announcements/notice_en/solvea_notice_en/notice_en_v2-6-0",
+          "category": [
+            "Solvea"
+          ]
+        }
+      ]
+    },
+    "notice_jp": {
+      "publishedPosts": 1,
+      "skippedDrafts": 0,
+      "pages": [
+        {
+          "id": 32045,
+          "title": "『設定とテスト』ページの変更 ：影響を受けた各機能についての説明",
+          "slug": "notice_v2.6.0",
+          "path": "announcements/notice_jp/solvea_notice_jp/notice_v2-6-0",
+          "category": [
+            "Solvea"
+          ]
+        }
+      ]
+    },
+    "log_jp": {
+      "publishedPosts": 2,
+      "skippedDrafts": 0,
+      "pages": [
+        {
+          "id": 32079,
+          "title": "【V2.6.1】AIによるシングルエージェント自動作成（第一期）リリース、AIによるエージェントタスク指示のインテリジェント最適化、知識センター - エクセル形式の知識の機能強化",
+          "slug": "jp_V2.6.1",
+          "path": "updates/log_jp/solvea_log_jp/jp_V2-6-1",
+          "category": [
+            "Solvea"
+          ]
+        },
+        {
+          "id": 32057,
+          "title": "【V2.6.0】Solvea 擬人化アップグレード、Single Agent のアップグレード、新機能 AI Fields 、LiveChatのアップグレード、知識ベースのアップデート、AI 自己学習のアップデート",
+          "slug": "jp_v2.6.0",
+          "path": "updates/log_jp/solvea_log_jp/jp_v2-6-0",
+          "category": [
+            "Solvea"
+          ]
+        }
+      ]
+    },
+    "bot_jp": {
+      "publishedPosts": 45,
+      "skippedDrafts": 0,
+      "pages": [
+        {
+          "id": 32150,
+          "title": "手動で知識を追加",
+          "slug": "jp_Manually_Add_Knowledge",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_Learning_Ability/jp_knowledge_base/jp_Manually_Add_Knowledge",
+          "category": [
+            "Solvea",
+            "学習能力",
+            "知識ベース"
+          ]
+        },
+        {
+          "id": 32152,
+          "title": "知識の一括アップロード",
+          "slug": "jp_Batch_Uploading_Knowledge",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_Learning_Ability/jp_knowledge_base/jp_Batch_Uploading_Knowledge",
+          "category": [
+            "Solvea",
+            "学習能力",
+            "知識ベース"
+          ]
+        },
+        {
+          "id": 32233,
+          "title": "ナレッジ同期",
+          "slug": "jp_Knowledge_Synchronization",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_Learning_Ability/jp_knowledge_base/jp_Knowledge_Synchronization",
+          "category": [
+            "Solvea",
+            "学習能力",
+            "知識ベース"
+          ]
+        },
+        {
+          "id": 32148,
+          "title": "ナレッジベースの概要",
+          "slug": "JP_Knowledge_base_Overview",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_Learning_Ability/jp_knowledge_base/JP_Knowledge_base_Overview",
+          "category": [
+            "Solvea",
+            "学習能力",
+            "知識ベース"
+          ]
+        },
+        {
+          "id": 32234,
+          "title": "ナレッジベースの管理と更新",
+          "slug": "jp_Managing_and_Updating_Your_Knowledge_Base",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_Learning_Ability/jp_knowledge_base/jp_Managing_and_Updating_Your_Knowledge_Base",
+          "category": [
+            "Solvea",
+            "学習能力",
+            "知識ベース"
+          ]
+        },
+        {
+          "id": 32146,
+          "title": "「過去のカスタマーサービス記録」から自己学習",
+          "slug": "jp_Selflearning_from_Conversation_History",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_Learning_Ability/jp_Safeguarding_Ability/jp_Selflearning_from_Conversation_History",
+          "category": [
+            "Solvea",
+            "学習能力",
+            " セルフラーニング"
+          ]
+        },
+        {
+          "id": 32145,
+          "title": "「ナレッジ不足の対話」から自己学習",
+          "slug": "jp_Selflearning_from_lack_of_knowledge",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_Learning_Ability/jp_Safeguarding_Ability/jp_Selflearning_from_lack_of_knowledge",
+          "category": [
+            "Solvea",
+            "学習能力",
+            " セルフラーニング"
+          ]
+        },
+        {
+          "id": 32071,
+          "title": "セルフラーニング",
+          "slug": "jp_knowledge_gap",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_Learning_Ability/jp_Safeguarding_Ability/jp_knowledge_gap",
+          "category": [
+            "Solvea",
+            "学習能力",
+            " セルフラーニング"
+          ]
+        },
+        {
+          "id": 32163,
+          "title": "カスタムインテント",
+          "slug": "jp_custom_intent",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_Learning_Ability/jp_intent/jp_custom_intent",
+          "category": [
+            "Solvea",
+            "学習能力",
+            "インテント"
+          ]
+        },
+        {
+          "id": 32160,
+          "title": "プリセットインテント",
+          "slug": "jp_Predefined_Intents",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_Learning_Ability/jp_intent/jp_Predefined_Intents",
+          "category": [
+            "Solvea",
+            "学習能力",
+            "インテント"
+          ]
+        },
+        {
+          "id": 32191,
+          "title": "運営戦略（ストラテジー設定）",
+          "slug": "jp_Strategy",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_Strategy",
+          "category": [
+            "Solvea",
+            "タスク能力"
+          ]
+        },
+        {
+          "id": 32165,
+          "title": "Agentとは",
+          "slug": "jp_what_is_a_agent",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_agent/jp_what_is_a_agent",
+          "category": [
+            "Solvea",
+            "タスク能力",
+            "Agent"
+          ]
+        },
+        {
+          "id": 32059,
+          "title": "Agentの作成・編集ガイド",
+          "slug": "jp_build_single_agent",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_agent/jp_build_single_agent",
+          "category": [
+            "Solvea",
+            "タスク能力",
+            "Agent"
+          ]
+        },
+        {
+          "id": 32087,
+          "title": "AIによるAgentタスク指示のインテリジェント最適化",
+          "slug": "jp_AI_Intelligent_Optimization_for_Agent_Prompt",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_agent/jp_AI_Intelligent_Optimization_for_Agent_Prompt",
+          "category": [
+            "Solvea",
+            "タスク能力",
+            "Agent"
+          ]
+        },
+        {
+          "id": 32088,
+          "title": "AIによるSingle Agent自動作成",
+          "slug": "jp_AI_AutoCreation_for_Single_Agent",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_agent/jp_AI_AutoCreation_for_Single_Agent",
+          "category": [
+            "Solvea",
+            "タスク能力",
+            "Agent"
+          ]
+        },
+        {
+          "id": 32063,
+          "title": "变数",
+          "slug": "jp_ai_fields",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_AI_Fields/jp_ai_fields",
+          "category": [
+            "Solvea",
+            "タスク能力",
+            "变数"
+          ]
+        },
+        {
+          "id": 32230,
+          "title": "变数（AI Fields） とは",
+          "slug": "jp_What_are_AI_Fields",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_AI_Fields/jp_What_are_AI_Fields",
+          "category": [
+            "Solvea",
+            "タスク能力",
+            "变数"
+          ]
+        },
+        {
+          "id": 32231,
+          "title": "变数（AI Fields） の主な業務シーン",
+          "slug": "jp_Common_Scenarios_for_AI_Fields",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_AI_Fields/jp_Common_Scenarios_for_AI_Fields",
+          "category": [
+            "Solvea",
+            "タスク能力",
+            "变数"
+          ]
+        },
+        {
+          "id": 32232,
+          "title": "AI Fields の使用方法",
+          "slug": "jp_How_to_Use_AI_Fields",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_AI_Fields/jp_How_to_Use_AI_Fields",
+          "category": [
+            "Solvea",
+            "タスク能力",
+            "变数"
+          ]
+        },
+        {
+          "id": 32170,
+          "title": "カスタムツール",
+          "slug": "jp_custom_tool",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_tool/jp_custom_tool",
+          "category": [
+            "Solvea",
+            "タスク能力",
+            "ツール"
+          ]
+        },
+        {
+          "id": 32169,
+          "title": "ツールテンプレート",
+          "slug": "jp_Tool_Templates",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_tool/jp_Tool_Templates",
+          "category": [
+            "Solvea",
+            "タスク能力",
+            "ツール"
+          ]
+        },
+        {
+          "id": 32167,
+          "title": "ツールとは何か",
+          "slug": "jp_what_is_a_tool",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_tool/jp_what_is_a_tool",
+          "category": [
+            "Solvea",
+            "タスク能力",
+            "ツール"
+          ]
+        },
+        {
+          "id": 32174,
+          "title": "エスカレーション（人間のエージェントに転送）設定",
+          "slug": "jp_Escalate_Settings",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_more_task_settings/jp_Escalate_Settings",
+          "category": [
+            "Solvea",
+            "タスク能力",
+            "その他のタスク設定"
+          ]
+        },
+        {
+          "id": 32173,
+          "title": "応答テンプレート",
+          "slug": "jp_reply_template",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_more_task_settings/jp_reply_template",
+          "category": [
+            "Solvea",
+            "タスク能力",
+            "その他のタスク設定"
+          ]
+        },
+        {
+          "id": 32181,
+          "title": "手動でのラベル追加",
+          "slug": "jp_Manually_Adding_Tags",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_AI_Tags/jp_Manually_Adding_Tags",
+          "category": [
+            "Solvea",
+            "タスク能力",
+            "AI  Tags"
+          ]
+        },
+        {
+          "id": 32179,
+          "title": "AI Tagsとは",
+          "slug": "jp_what_are_AI_Tags",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_AI_Tags/jp_what_are_AI_Tags",
+          "category": [
+            "Solvea",
+            "タスク能力",
+            "AI  Tags"
+          ]
+        },
+        {
+          "id": 32185,
+          "title": "AIタグの一括追加",
+          "slug": "jp_Batch_Uploading_Tags",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_AI_Tags/jp_Batch_Uploading_Tags",
+          "category": [
+            "Solvea",
+            "タスク能力",
+            "AI  Tags"
+          ]
+        },
+        {
+          "id": 32187,
+          "title": "AIタグのテスト",
+          "slug": "jp_AI_Testing_of_AI_Tags",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_AI_Tags/jp_AI_Testing_of_AI_Tags",
+          "category": [
+            "Solvea",
+            "タスク能力",
+            "AI  Tags"
+          ]
+        },
+        {
+          "id": 32186,
+          "title": "プリセットAIタグ",
+          "slug": "jp_Predefined_Tags",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_AI_Tags/jp_Predefined_Tags",
+          "category": [
+            "Solvea",
+            "タスク能力",
+            "AI  Tags"
+          ]
+        },
+        {
+          "id": 32222,
+          "title": "対応連携チャネル",
+          "slug": "jp_Supported_Integration_Channels",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_integration/jp_Supported_Integration_Channels",
+          "category": [
+            "Solvea",
+            "タスク能力",
+            "システム連携"
+          ]
+        },
+        {
+          "id": 32065,
+          "title": "LiveChat",
+          "slug": "jp_livechat",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_integration/jp_livechat",
+          "category": [
+            "Solvea",
+            "タスク能力",
+            "システム連携"
+          ]
+        },
+        {
+          "id": 32221,
+          "title": "システム連携",
+          "slug": "jp_integration",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_integration/jp_integration",
+          "category": [
+            "Solvea",
+            "タスク能力",
+            "システム連携"
+          ]
+        },
+        {
+          "id": 32193,
+          "title": "サービス品質点検",
+          "slug": "jp_Service_Inspection",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_AI_Security/jp_Service_Inspection",
+          "category": [
+            "Solvea",
+            "AIセキュリティ"
+          ]
+        },
+        {
+          "id": 32196,
+          "title": "プラットフォームのルール検査",
+          "slug": "jp_Platform_Rules_Inspection",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_AI_Security/jp_Platform_Rules_Inspection",
+          "category": [
+            "Solvea",
+            "AIセキュリティ"
+          ]
+        },
+        {
+          "id": 32197,
+          "title": "リスク予報（リスクアラート）",
+          "slug": "jp_Risk_Warning",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_AI_Security/jp_Risk_Warning",
+          "category": [
+            "Solvea",
+            "AIセキュリティ"
+          ]
+        },
+        {
+          "id": 32061,
+          "title": "Solvea プロフィール",
+          "slug": "jp_solvea_profile",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_My_Performance/jp_solvea_profile",
+          "category": [
+            "Solvea",
+            "マイパフォーマンス"
+          ]
+        },
+        {
+          "id": 32226,
+          "title": "受信トレイ",
+          "slug": "jp_Inbox",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_My_Performance/jp_Inbox",
+          "category": [
+            "Solvea",
+            "マイパフォーマンス"
+          ]
+        },
+        {
+          "id": 32210,
+          "title": "受信メッセージの意図分析",
+          "slug": "jp_Incoming_Message_Intent_Analysis",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_My_Performance/jp_report/jp_Incoming_Message_Intent_Analysis",
+          "category": [
+            "Solvea",
+            "マイパフォーマンス",
+            "レポート"
+          ]
+        },
+        {
+          "id": 32207,
+          "title": "AI応答インサイト分析",
+          "slug": "jp_AI_Response_Insight_Analysis",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_My_Performance/jp_report/jp_AI_Response_Insight_Analysis",
+          "category": [
+            "Solvea",
+            "マイパフォーマンス",
+            "レポート"
+          ]
+        },
+        {
+          "id": 32225,
+          "title": "AI自己学習パフォーマンス",
+          "slug": "jp_AI_SelfLearning_Performance",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_My_Performance/jp_report/jp_AI_SelfLearning_Performance",
+          "category": [
+            "Solvea",
+            "マイパフォーマンス",
+            "レポート"
+          ]
+        },
+        {
+          "id": 32208,
+          "title": "オペレーター転送分析（人間のエージェントに転送した理由）",
+          "slug": "jp_Analysis_of_Escalation",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_My_Performance/jp_report/jp_Analysis_of_Escalation",
+          "category": [
+            "Solvea",
+            "マイパフォーマンス",
+            "レポート"
+          ]
+        },
+        {
+          "id": 32209,
+          "title": "セキュリティ分析",
+          "slug": "jp_AI_Security_Analysis",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_My_Performance/jp_report/jp_AI_Security_Analysis",
+          "category": [
+            "Solvea",
+            "マイパフォーマンス",
+            "レポート"
+          ]
+        },
+        {
+          "id": 32223,
+          "title": "タグデータ分析",
+          "slug": "jp_Tag_Data_Analysis",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_My_Performance/jp_report/jp_Tag_Data_Analysis",
+          "category": [
+            "Solvea",
+            "マイパフォーマンス",
+            "レポート"
+          ]
+        },
+        {
+          "id": 32224,
+          "title": "ナレッジ利用分析",
+          "slug": "jp_Knowledge_Usage_Analysis",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_My_Performance/jp_report/jp_Knowledge_Usage_Analysis",
+          "category": [
+            "Solvea",
+            "マイパフォーマンス",
+            "レポート"
+          ]
+        },
+        {
+          "id": 32211,
+          "title": "ユーザー満足度分析",
+          "slug": "jp_User_Satisfaction_Analysis",
+          "path": "solvea/bot_jp/solvea_bot_jp/jp_My_Performance/jp_report/jp_User_Satisfaction_Analysis",
+          "category": [
+            "Solvea",
+            "マイパフォーマンス",
+            "レポート"
+          ]
+        }
+      ]
+    },
+    "bot_en": {
+      "publishedPosts": 83,
+      "skippedDrafts": 10,
+      "pages": [
+        {
+          "id": 32147,
+          "title": "Knowledge Base Overview",
+          "slug": "en_Knowledge_base_Overview",
+          "path": "solvea/bot_en/function-manual-en/Learning_Ability/Knowledge_Base/en_Knowledge_base_Overview",
+          "category": [
+            "Guide",
+            "Learning Ability",
+            "Knowledge Base"
+          ]
+        },
+        {
+          "id": 32149,
+          "title": "Manually Add Knowledge",
+          "slug": "en_Manually_Add_Knowledge",
+          "path": "solvea/bot_en/function-manual-en/Learning_Ability/Knowledge_Base/en_Manually_Add_Knowledge",
+          "category": [
+            "Guide",
+            "Learning Ability",
+            "Knowledge Base"
+          ]
+        },
+        {
+          "id": 32151,
+          "title": "Batch Uploading Knowledge",
+          "slug": "en_Batch_Uploading_Knowledge",
+          "path": "solvea/bot_en/function-manual-en/Learning_Ability/Knowledge_Base/en_Batch_Uploading_Knowledge",
+          "category": [
+            "Guide",
+            "Learning Ability",
+            "Knowledge Base"
+          ]
+        },
+        {
+          "id": 32153,
+          "title": "Knowledge Synchronization",
+          "slug": "Knowledge_Synchronization",
+          "path": "solvea/bot_en/function-manual-en/Learning_Ability/Knowledge_Base/Knowledge_Synchronization",
+          "category": [
+            "Guide",
+            "Learning Ability",
+            "Knowledge Base"
+          ]
+        },
+        {
+          "id": 33164,
+          "title": "E-Commerce Platform product knowledge synchronization",
+          "slug": "shopify-product-sync-en-US",
+          "path": "solvea/bot_en/function-manual-en/Learning_Ability/Knowledge_Base/shopify-product-sync-en-US",
+          "category": [
+            "Guide",
+            "Learning Ability",
+            "Knowledge Base"
+          ]
+        },
+        {
+          "id": 32154,
+          "title": "Management and Update",
+          "slug": "Managing_and_Updating_Your_Knowledge_Base",
+          "path": "solvea/bot_en/function-manual-en/Learning_Ability/Knowledge_Base/Managing_and_Updating_Your_Knowledge_Base",
+          "category": [
+            "Guide",
+            "Learning Ability",
+            "Knowledge Base"
+          ]
+        },
+        {
+          "id": 33252,
+          "title": "Variables application in Knowledge Base",
+          "slug": "variable_in_knowledge_base-en-US",
+          "path": "solvea/bot_en/function-manual-en/Learning_Ability/Knowledge_Base/variable_in_knowledge_base-en-US",
+          "category": [
+            "Guide",
+            "Learning Ability",
+            "Knowledge Base"
+          ]
+        },
+        {
+          "id": 32144,
+          "title": "Get Start from \"Conversation History\"",
+          "slug": "Selflearning_from_Conversation_History",
+          "path": "solvea/bot_en/function-manual-en/Learning_Ability/en_en_Knowledge_Gap/Selflearning_from_Conversation_History",
+          "category": [
+            "Guide",
+            "Learning Ability",
+            "Knowledge Gap"
+          ]
+        },
+        {
+          "id": 32143,
+          "title": "Get Start from \"Lack of Knowledge\"",
+          "slug": "Get_Start_from_LackofKnowledge",
+          "path": "solvea/bot_en/function-manual-en/Learning_Ability/en_en_Knowledge_Gap/Get_Start_from_LackofKnowledge",
+          "category": [
+            "Guide",
+            "Learning Ability",
+            "Knowledge Gap"
+          ]
+        },
+        {
+          "id": 32070,
+          "title": "Knowledge Gap",
+          "slug": "en_knowledge_gap",
+          "path": "solvea/bot_en/function-manual-en/Learning_Ability/en_en_Knowledge_Gap/en_knowledge_gap",
+          "category": [
+            "Guide",
+            "Learning Ability",
+            "Knowledge Gap"
+          ]
+        },
+        {
+          "id": 32141,
+          "title": "What is Knowledge Gap",
+          "slug": "What_is_Knowledge_Gap",
+          "path": "solvea/bot_en/function-manual-en/Learning_Ability/en_en_Knowledge_Gap/What_is_Knowledge_Gap",
+          "category": [
+            "Guide",
+            "Learning Ability",
+            "Knowledge Gap"
+          ]
+        },
+        {
+          "id": 32162,
+          "title": "Custom Intents",
+          "slug": "en_Custom_Intents",
+          "path": "solvea/bot_en/function-manual-en/Learning_Ability/en_intent/en_Custom_Intents",
+          "category": [
+            "Guide",
+            "Learning Ability",
+            "Intent"
+          ]
+        },
+        {
+          "id": 32159,
+          "title": "Intent Overview",
+          "slug": "enen_Intent_Overview",
+          "path": "solvea/bot_en/function-manual-en/Learning_Ability/en_intent/enen_Intent_Overview",
+          "category": [
+            "Guide",
+            "Learning Ability",
+            "Intent"
+          ]
+        },
+        {
+          "id": 32161,
+          "title": "Predefined Intents（from template）",
+          "slug": "en_Predefined_Intents",
+          "path": "solvea/bot_en/function-manual-en/Learning_Ability/en_intent/en_Predefined_Intents",
+          "category": [
+            "Guide",
+            "Learning Ability",
+            "Intent"
+          ]
+        },
+        {
+          "id": 34070,
+          "title": "Agent Construction Process & User Experience Optimization - Update Notes",
+          "slug": "agent-strategy-en-US",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/agent-strategy-en-US",
+          "category": [
+            "Guide",
+            "Task Competence"
+          ]
+        },
+        {
+          "id": 32189,
+          "title": "Strategy",
+          "slug": "en_Strategy",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_Strategy",
+          "category": [
+            "Guide",
+            "Task Competence"
+          ]
+        },
+        {
+          "id": 32085,
+          "title": "AI Single Agent Auto-Creation",
+          "slug": "en_AI_Single_Agent_AutoCreation",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_agent/en_AI_Single_Agent_AutoCreation",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Agent"
+          ]
+        },
+        {
+          "id": 32086,
+          "title": "AI-Driven Prompt Refinement",
+          "slug": "en_AI_Driven_Prompt_Refinement",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_agent/en_AI_Driven_Prompt_Refinement",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Agent"
+          ]
+        },
+        {
+          "id": 32058,
+          "title": "Manual Single Agent Creation",
+          "slug": "en_build_single_agent",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_agent/en_build_single_agent",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Agent"
+          ]
+        },
+        {
+          "id": 32164,
+          "title": "What is an Agent",
+          "slug": "en_What_is_an_Agent",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_agent/en_What_is_an_Agent",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Agent"
+          ]
+        },
+        {
+          "id": 33081,
+          "title": "History Versions of Multi Agent",
+          "slug": "multi-agent-history-version-en",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_agent/multi-agent-history-version-en",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Agent"
+          ]
+        },
+        {
+          "id": 33406,
+          "title": "Chatflow Overview",
+          "slug": "chatflow-overview-en",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/chatflow-en/chatflow-overview-en",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Chatflow"
+          ]
+        },
+        {
+          "id": 33401,
+          "title": "Get to know Chatflow",
+          "slug": "chatflow-introduction-en",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/chatflow-en/chatflow-introduction-en",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Chatflow"
+          ]
+        },
+        {
+          "id": 33402,
+          "title": "Navigate the Chatflow Editor",
+          "slug": "chatflow-editor-en",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/chatflow-en/chatflow-editor-en",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Chatflow"
+          ]
+        },
+        {
+          "id": 33403,
+          "title": "Canvas Operations",
+          "slug": "chatflow-canvus-en",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/chatflow-en/chatflow-canvus-en",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Chatflow"
+          ]
+        },
+        {
+          "id": 33404,
+          "title": "Nodes Explanation",
+          "slug": "chatflow-node-en",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/chatflow-en/chatflow-node-en",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Chatflow"
+          ]
+        },
+        {
+          "id": 33405,
+          "title": "Chatflow Case Tutorial",
+          "slug": "chatflow-case-en",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/chatflow-en/chatflow-case-en",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Chatflow"
+          ]
+        },
+        {
+          "id": 33479,
+          "title": "Agent Square",
+          "slug": "agent-square-en",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_template_capabilities/agent-square-en",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Template Capabilities"
+          ]
+        },
+        {
+          "id": 33480,
+          "title": "Product Recommendation",
+          "slug": "product-recommendation-en",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_template_capabilities/product-recommendation-en",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Template Capabilities"
+          ]
+        },
+        {
+          "id": 33057,
+          "title": "Variable overview",
+          "slug": "variable-overview-en-US",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/enen_variables/variable-overview-en-US",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Variables"
+          ]
+        },
+        {
+          "id": 33064,
+          "title": "What is a variable",
+          "slug": "variable-definition-en-US",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/enen_variables/variable-definition-en-US",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Variables"
+          ]
+        },
+        {
+          "id": 33058,
+          "title": "Predefined variables",
+          "slug": "predefined-variables-en-US",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/enen_variables/predefined-variables-en-US",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Variables"
+          ]
+        },
+        {
+          "id": 33059,
+          "title": "How to create Custom variables",
+          "slug": "customized-variables-en-US",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/enen_variables/customized-variables-en-US",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Variables"
+          ]
+        },
+        {
+          "id": 33060,
+          "title": "Application of Variables",
+          "slug": "variable-application-en-US",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/enen_variables/variable-application-en-US",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Variables"
+          ]
+        },
+        {
+          "id": 33061,
+          "title": "Practices for Variable application",
+          "slug": "variable-application-examples-en-US",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/enen_variables/variable-application-examples-en-US",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Variables"
+          ]
+        },
+        {
+          "id": 33068,
+          "title": "Tool overview",
+          "slug": "overview_tool-en-US",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_tool/overview_tool-en-US",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Tool"
+          ]
+        },
+        {
+          "id": 32166,
+          "title": "What is a Tool",
+          "slug": "en_What_is_a_Tool",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_tool/en_What_is_a_Tool",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Tool"
+          ]
+        },
+        {
+          "id": 32168,
+          "title": "Tool Templates",
+          "slug": "en_Tool_Templates",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_tool/en_Tool_Templates",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Tool"
+          ]
+        },
+        {
+          "id": 33162,
+          "title": "How to use Coupon Tool",
+          "slug": "coupon-code-en-US",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_tool/coupon-code-en-US",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Tool"
+          ]
+        },
+        {
+          "id": 33313,
+          "title": "Attachment: ShipmentTracking Tool User Guide",
+          "slug": "shipment-tracking-en-US",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_tool/shipment-tracking-en-US",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Tool"
+          ]
+        },
+        {
+          "id": 33065,
+          "title": "Custom Tools",
+          "slug": "customized_tool_new-en-US",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_tool/customized_tool_new-en-US",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Tool"
+          ]
+        },
+        {
+          "id": 33066,
+          "title": "Configure the output parameters",
+          "slug": "output_parameter-en-US",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_tool/output_parameter-en-US",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Tool"
+          ]
+        },
+        {
+          "id": 33067,
+          "title": "Configure state mapping",
+          "slug": "state_mapping-en-US",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_tool/state_mapping-en-US",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Tool"
+          ]
+        },
+        {
+          "id": 32176,
+          "title": "Escalation (Transfer to Human Agent ) Settings",
+          "slug": "en_Escalation_Settings",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/e_nMore_Task_Settings/en_Escalation_Settings",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "More Task Settings"
+          ]
+        },
+        {
+          "id": 32175,
+          "title": "Reply Templates",
+          "slug": "en_Reply_Templates",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/e_nMore_Task_Settings/en_Reply_Templates",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "More Task Settings"
+          ]
+        },
+        {
+          "id": 32182,
+          "title": "Batch Uploading Tags",
+          "slug": "en_Batch_Uploading_Tags",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_AI_Tags/en_Batch_Uploading_Tags",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "AI Tags"
+          ]
+        },
+        {
+          "id": 32180,
+          "title": "Manually Adding Tags",
+          "slug": "en_Manually_Adding_Tags_1",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_AI_Tags/en_Manually_Adding_Tags_1",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "AI Tags"
+          ]
+        },
+        {
+          "id": 32183,
+          "title": "Predefined Tags",
+          "slug": "en_Predefined_Tags",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_AI_Tags/en_Predefined_Tags",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "AI Tags"
+          ]
+        },
+        {
+          "id": 32184,
+          "title": "Testing AI Tags",
+          "slug": "en_Testing_AI_Tags",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_AI_Tags/en_Testing_AI_Tags",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "AI Tags"
+          ]
+        },
+        {
+          "id": 32177,
+          "title": "What are AI Tags",
+          "slug": "en_What_are_AI_Tags",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_AI_Tags/en_What_are_AI_Tags",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "AI Tags"
+          ]
+        },
+        {
+          "id": 33179,
+          "title": "What is integration",
+          "slug": "integration_intro-en-US",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_integrations/integration_intro-en-US",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Integrations"
+          ]
+        },
+        {
+          "id": 33178,
+          "title": "Supported Integration Channels",
+          "slug": "integration_channels",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_integrations/integration_channels",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Integrations"
+          ]
+        },
+        {
+          "id": 33174,
+          "title": "Overall Operation Instructions",
+          "slug": "integration_using-US",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_integrations/integration_function_en/integration_using-US",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Integrations",
+            "Integration Operation Instructions"
+          ]
+        },
+        {
+          "id": 33173,
+          "title": "Email Integration",
+          "slug": "integration_Email-en-US",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_integrations/integration_function_en/integration_Email-en-US",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Integrations",
+            "Integration Operation Instructions"
+          ]
+        },
+        {
+          "id": 33172,
+          "title": "Amazon Integration",
+          "slug": "integartion_Amazon-en-US",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_integrations/integration_function_en/integartion_Amazon-en-US",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Integrations",
+            "Integration Operation Instructions"
+          ]
+        },
+        {
+          "id": 33175,
+          "title": "Shopify Integration",
+          "slug": "integration_Shopify-en-US",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_integrations/integration_function_en/integration_Shopify-en-US",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Integrations",
+            "Integration Operation Instructions"
+          ]
+        },
+        {
+          "id": 33176,
+          "title": "Shopline Integration",
+          "slug": "integration_Shopline-en-US",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_integrations/integration_function_en/integration_Shopline-en-US",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Integrations",
+            "Integration Operation Instructions"
+          ]
+        },
+        {
+          "id": 33177,
+          "title": "eBay Integration",
+          "slug": "integration_eBay-en-US",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_integrations/integration_function_en/integration_eBay-en-US",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Integrations",
+            "Integration Operation Instructions"
+          ]
+        },
+        {
+          "id": 33829,
+          "title": "Line Integration",
+          "slug": "integration_line-en-US",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_integrations/integration_function_en/integration_line-en-US",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Integrations",
+            "Integration Operation Instructions"
+          ]
+        },
+        {
+          "id": 33412,
+          "title": "Walmart Integration",
+          "slug": "integration_walmart-en-US",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_integrations/integration_function_en/integration_walmart-en-US",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Integrations",
+            "Integration Operation Instructions"
+          ]
+        },
+        {
+          "id": 33190,
+          "title": "Supplementary: Email Forwarding Settings",
+          "slug": "integration_email_resent-en-US",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_integrations/integration_function_en/integration_email_resent-en-US",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Integrations",
+            "Integration Operation Instructions"
+          ]
+        },
+        {
+          "id": 33958,
+          "title": "TikTok Integration",
+          "slug": "tiktok-integration-en-US",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_integrations/integration_function_en/tiktok-integration-en-US",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Integrations",
+            "Integration Operation Instructions"
+          ]
+        },
+        {
+          "id": 33191,
+          "title": "Supplementary: IMAP/SMTP Authorization",
+          "slug": "integration_email_imap_smtp_en",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_integrations/integration_function_en/integration_email_imap_smtp_en",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Integrations",
+            "Integration Operation Instructions"
+          ]
+        },
+        {
+          "id": 33147,
+          "title": "Appearance and Personalization Configuration",
+          "slug": "appearanc-and-personalization-en-US",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_integrations/livechat-en/appearanc-and-personalization-en-US",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Integrations",
+            "Livechat"
+          ]
+        },
+        {
+          "id": 33146,
+          "title": "Trigger Configuration",
+          "slug": "trigger-configuration-en-US",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_integrations/livechat-en/trigger-configuration-en-US",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Integrations",
+            "Livechat"
+          ]
+        },
+        {
+          "id": 33214,
+          "title": "Brand Domain configuration",
+          "slug": "domain-en-US",
+          "path": "solvea/bot_en/function-manual-en/en_Task_Competence/en_integrations/livechat-en/domain-en-US",
+          "category": [
+            "Guide",
+            "Task Competence",
+            "Integrations",
+            "Livechat"
+          ]
+        },
+        {
+          "id": 33535,
+          "title": "Data Overview",
+          "slug": "inspection-data-overview-en",
+          "path": "solvea/bot_en/function-manual-en/en_Safeguarding_Ability/inspection-data-overview-en",
+          "category": [
+            "Guide",
+            "Safeguarding Ability"
+          ]
+        },
+        {
+          "id": 32192,
+          "title": "Service Inspection",
+          "slug": "en_Service_Inspection",
+          "path": "solvea/bot_en/function-manual-en/en_Safeguarding_Ability/en_Service_Inspection",
+          "category": [
+            "Guide",
+            "Safeguarding Ability"
+          ]
+        },
+        {
+          "id": 32194,
+          "title": "Platform Rules Inspection",
+          "slug": "en_Platform_Rules_Inspection",
+          "path": "solvea/bot_en/function-manual-en/en_Safeguarding_Ability/en_Platform_Rules_Inspection",
+          "category": [
+            "Guide",
+            "Safeguarding Ability"
+          ]
+        },
+        {
+          "id": 32195,
+          "title": "Risk Warning",
+          "slug": "en_Risk_Warning",
+          "path": "solvea/bot_en/function-manual-en/en_Safeguarding_Ability/en_Risk_Warning",
+          "category": [
+            "Guide",
+            "Safeguarding Ability"
+          ]
+        },
+        {
+          "id": 33501,
+          "title": "Custom quality inspection rules",
+          "slug": "custom-quality-inspection-en",
+          "path": "solvea/bot_en/function-manual-en/en_Safeguarding_Ability/custom-quality-inspection-en",
+          "category": [
+            "Guide",
+            "Safeguarding Ability"
+          ]
+        },
+        {
+          "id": 33536,
+          "title": "Alert Notification",
+          "slug": "alert-notification-en",
+          "path": "solvea/bot_en/function-manual-en/en_Safeguarding_Ability/alert-notification-en",
+          "category": [
+            "Guide",
+            "Safeguarding Ability"
+          ]
+        },
+        {
+          "id": 32206,
+          "title": "Inbox",
+          "slug": "en_Inbox",
+          "path": "solvea/bot_en/function-manual-en/en_My_Performance/en_Inbox",
+          "category": [
+            "Guide",
+            "My Performance"
+          ]
+        },
+        {
+          "id": 32060,
+          "title": "Solvea Profile",
+          "slug": "en_solvea_profile",
+          "path": "solvea/bot_en/function-manual-en/en_My_Performance/en_solvea_profile",
+          "category": [
+            "Guide",
+            "My Performance"
+          ]
+        },
+        {
+          "id": 32203,
+          "title": "Agent Performance Analysis",
+          "slug": "Agent Performance Analysis",
+          "path": "solvea/bot_en/function-manual-en/en_My_Performance/en_Report/Agent-Performance-Analysis",
+          "category": [
+            "Guide",
+            "My Performance",
+            "Report"
+          ]
+        },
+        {
+          "id": 32198,
+          "title": "AI Response Insight Analysis",
+          "slug": "en_AI_Response_Insight_Analysis",
+          "path": "solvea/bot_en/function-manual-en/en_My_Performance/en_Report/en_AI_Response_Insight_Analysis",
+          "category": [
+            "Guide",
+            "My Performance",
+            "Report"
+          ]
+        },
+        {
+          "id": 32202,
+          "title": "AI Security Analysis",
+          "slug": "AI_Security_Analysis",
+          "path": "solvea/bot_en/function-manual-en/en_My_Performance/en_Report/AI_Security_Analysis",
+          "category": [
+            "Guide",
+            "My Performance",
+            "Report"
+          ]
+        },
+        {
+          "id": 32220,
+          "title": "AI Self-Learning Performance",
+          "slug": "AI_SelfLearning_Performance",
+          "path": "solvea/bot_en/function-manual-en/en_My_Performance/en_Report/AI_SelfLearning_Performance",
+          "category": [
+            "Guide",
+            "My Performance",
+            "Report"
+          ]
+        },
+        {
+          "id": 32199,
+          "title": "Analysis of Escalation",
+          "slug": "Analysis_of_Escalation",
+          "path": "solvea/bot_en/function-manual-en/en_My_Performance/en_Report/Analysis_of_Escalation",
+          "category": [
+            "Guide",
+            "My Performance",
+            "Report"
+          ]
+        },
+        {
+          "id": 32204,
+          "title": "Incoming Message Intent Analysis",
+          "slug": "en_Incoming_Message_Intent_Analysis",
+          "path": "solvea/bot_en/function-manual-en/en_My_Performance/en_Report/en_Incoming_Message_Intent_Analysis",
+          "category": [
+            "Guide",
+            "My Performance",
+            "Report"
+          ]
+        },
+        {
+          "id": 32219,
+          "title": "Knowledge Usage Analysis",
+          "slug": "en_Knowledge_Usage_Analysis",
+          "path": "solvea/bot_en/function-manual-en/en_My_Performance/en_Report/en_Knowledge_Usage_Analysis",
+          "category": [
+            "Guide",
+            "My Performance",
+            "Report"
+          ]
+        },
+        {
+          "id": 32216,
+          "title": "Tag Data Analysis",
+          "slug": "en_Tag_Data_Analysis",
+          "path": "solvea/bot_en/function-manual-en/en_My_Performance/en_Report/en_Tag_Data_Analysis",
+          "category": [
+            "Guide",
+            "My Performance",
+            "Report"
+          ]
+        },
+        {
+          "id": 32205,
+          "title": "User Satisfaction Analysis",
+          "slug": "en_User_Satisfaction_Analysis",
+          "path": "solvea/bot_en/function-manual-en/en_My_Performance/en_Report/en_User_Satisfaction_Analysis",
+          "category": [
+            "Guide",
+            "My Performance",
+            "Report"
+          ]
+        }
+      ]
+    },
+    "training_cn": {
+      "publishedPosts": 12,
+      "skippedDrafts": 1,
+      "pages": [
+        {
+          "id": 32252,
+          "title": "第 1 节：产品构成",
+          "slug": "product",
+          "path": "academy/training_cn/aiTrainingCn/what_is_solvea/product",
+          "category": [
+            "AI 训练师",
+            "第一章节：认识 Solvea"
+          ]
+        },
+        {
+          "id": 32254,
+          "title": "第 2 课：基础能力",
+          "slug": "features",
+          "path": "academy/training_cn/aiTrainingCn/what_is_solvea/features",
+          "category": [
+            "AI 训练师",
+            "第一章节：认识 Solvea"
+          ]
+        },
+        {
+          "id": 32255,
+          "title": "第 3 节：如何使用 Agent",
+          "slug": "how_to_create_an_agent",
+          "path": "academy/training_cn/aiTrainingCn/what_is_solvea/how_to_create_an_agent",
+          "category": [
+            "AI 训练师",
+            "第一章节：认识 Solvea"
+          ]
+        },
+        {
+          "id": 32258,
+          "title": "第 1 课：购买咨询",
+          "slug": "Purchasing",
+          "path": "academy/training_cn/aiTrainingCn/get_start/Purchasing",
+          "category": [
+            "AI 训练师",
+            "第二章节：让 Solvea 开始工作"
+          ]
+        },
+        {
+          "id": 32259,
+          "title": "第 2 课：产品使用",
+          "slug": "product_usage",
+          "path": "academy/training_cn/aiTrainingCn/get_start/product_usage",
+          "category": [
+            "AI 训练师",
+            "第二章节：让 Solvea 开始工作"
+          ]
+        },
+        {
+          "id": 32260,
+          "title": "第 3 课：故障排除",
+          "slug": "trouble_shooting",
+          "path": "academy/training_cn/aiTrainingCn/get_start/trouble_shooting",
+          "category": [
+            "AI 训练师",
+            "第二章节：让 Solvea 开始工作"
+          ]
+        },
+        {
+          "id": 32261,
+          "title": "第 4 课：开发票",
+          "slug": "invoice",
+          "path": "academy/training_cn/aiTrainingCn/get_start/invoice",
+          "category": [
+            "AI 训练师",
+            "第二章节：让 Solvea 开始工作"
+          ]
+        },
+        {
+          "id": 32262,
+          "title": "第 5 课：物流查询",
+          "slug": "Logistics_Inquiry",
+          "path": "academy/training_cn/aiTrainingCn/get_start/Logistics_Inquiry",
+          "category": [
+            "AI 训练师",
+            "第二章节：让 Solvea 开始工作"
+          ]
+        },
+        {
+          "id": 32263,
+          "title": "第 6 课：取消订单",
+          "slug": "order_cancle",
+          "path": "academy/training_cn/aiTrainingCn/get_start/order_cancle",
+          "category": [
+            "AI 训练师",
+            "第二章节：让 Solvea 开始工作"
+          ]
+        },
+        {
+          "id": 32264,
+          "title": "第 7 课：退换货",
+          "slug": "return",
+          "path": "academy/training_cn/aiTrainingCn/get_start/return",
+          "category": [
+            "AI 训练师",
+            "第二章节：让 Solvea 开始工作"
+          ]
+        },
+        {
+          "id": 32256,
+          "title": "课前预备 1：知识整理",
+          "slug": "knowledge_management",
+          "path": "academy/training_cn/aiTrainingCn/get_start/knowledge_management",
+          "category": [
+            "AI 训练师",
+            "第二章节：让 Solvea 开始工作"
+          ]
+        },
+        {
+          "id": 32257,
+          "title": "课前预备 2：SOP 整理",
+          "slug": "SOP",
+          "path": "academy/training_cn/aiTrainingCn/get_start/SOP",
+          "category": [
+            "AI 训练师",
+            "第二章节：让 Solvea 开始工作"
+          ]
+        }
+      ]
+    },
+    "training_en": {
+      "publishedPosts": 0,
+      "skippedDrafts": 0,
+      "pages": []
+    },
+    "academy_cn": {
+      "publishedPosts": 2,
+      "skippedDrafts": 0,
+      "pages": [
+        {
+          "id": 33152,
+          "title": "如何搭建标准的知识库？",
+          "slug": "standard-knowledge-base-courses",
+          "path": "academy/academy_cn/academyCn/standard-knowledge-base-courses",
+          "category": [
+            "培训教程"
+          ]
+        },
+        {
+          "id": 33424,
+          "title": "解锁全新Chatflow",
+          "slug": "chatflow",
+          "path": "academy/academy_cn/academyCn/chatflow",
+          "category": [
+            "培训教程"
+          ]
+        }
+      ]
+    },
+    "academy_en": {
+      "publishedPosts": 1,
+      "skippedDrafts": 0,
+      "pages": [
+        {
+          "id": 33182,
+          "title": "How to build a standard knowledge base？",
+          "slug": "standard-knowledge-base-courses-en-US",
+          "path": "academy/academy_en/academyEn/standard-knowledge-base-courses-en-US",
+          "category": [
+            "Academy"
+          ]
+        }
+      ]
+    },
+    "helpdesk_cn": {
+      "publishedPosts": 48,
+      "skippedDrafts": 1,
+      "pages": [
+        {
+          "id": 33228,
+          "title": "智能服务台的初始化配置",
+          "slug": "helpdesk_integration",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_integration",
+          "category": [
+            "智能服务台"
+          ]
+        },
+        {
+          "id": 33413,
+          "title": "多维数据报表",
+          "slug": "helpdesk_analytics",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_analytics",
+          "category": [
+            "智能服务台"
+          ]
+        },
+        {
+          "id": 33340,
+          "title": "Livechat使用说明",
+          "slug": "helpdesk_livechatusage",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_livechatusage",
+          "category": [
+            "智能服务台"
+          ]
+        },
+        {
+          "id": 33250,
+          "title": "Q&A",
+          "slug": "helpdesk_qanda",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_qanda",
+          "category": [
+            "智能服务台"
+          ]
+        },
+        {
+          "id": 33218,
+          "title": "智能服务台的概述及字段说明",
+          "slug": "helpdesk_sum",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_intro/helpdesk_sum",
+          "category": [
+            "智能服务台",
+            "什么是智能服务台"
+          ]
+        },
+        {
+          "id": 33219,
+          "title": "智能服务台框架说明",
+          "slug": "helpdesk_frame",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_intro/helpdesk_frame",
+          "category": [
+            "智能服务台",
+            "什么是智能服务台"
+          ]
+        },
+        {
+          "id": 33220,
+          "title": "工单的生成与同步",
+          "slug": "helpdesk_ticketsrule",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_intro/helpdesk_ticketsrule",
+          "category": [
+            "智能服务台",
+            "什么是智能服务台"
+          ]
+        },
+        {
+          "id": 33221,
+          "title": "工单视图",
+          "slug": "helpdesk_ticketsviews",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_usingguide/helpdesk_ticketsviews",
+          "category": [
+            "智能服务台",
+            "智能服务台页面介绍"
+          ]
+        },
+        {
+          "id": 33223,
+          "title": "工单状态",
+          "slug": "helpdesk_situation",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_usingguide/helpdesk_situation",
+          "category": [
+            "智能服务台",
+            "智能服务台页面介绍"
+          ]
+        },
+        {
+          "id": 33224,
+          "title": "工单卡片",
+          "slug": "helpdesk_ticketscard",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_usingguide/helpdesk_ticketscard",
+          "category": [
+            "智能服务台",
+            "智能服务台页面介绍"
+          ]
+        },
+        {
+          "id": 33226,
+          "title": "工单列表",
+          "slug": "helpdesk_ticketslist",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_usingguide/helpdesk_ticketslist",
+          "category": [
+            "智能服务台",
+            "智能服务台页面介绍"
+          ]
+        },
+        {
+          "id": 33227,
+          "title": "查询工单",
+          "slug": "helpdesk_ticketsquery",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_usingguide/helpdesk_ticketsquery",
+          "category": [
+            "智能服务台",
+            "智能服务台页面介绍"
+          ]
+        },
+        {
+          "id": 33230,
+          "title": "手动转人工",
+          "slug": "helpdesk_transfertoagent",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_functionforkp/helpdesk_transfertoagent",
+          "category": [
+            "智能服务台",
+            "智能服务台的基础功能"
+          ]
+        },
+        {
+          "id": 33231,
+          "title": "「分配」处理人",
+          "slug": "helpdesk_assign",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_functionforkp/helpdesk_assign",
+          "category": [
+            "智能服务台",
+            "智能服务台的基础功能"
+          ]
+        },
+        {
+          "id": 33232,
+          "title": "什么是「已解决」",
+          "slug": "helpdesk_ticketssolved",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_functionforkp/helpdesk_ticketssolved",
+          "category": [
+            "智能服务台",
+            "智能服务台的基础功能"
+          ]
+        },
+        {
+          "id": 33233,
+          "title": "如何「重新打开」工单",
+          "slug": "helpdesk_ticketsreopen",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_functionforkp/helpdesk_ticketsreopen",
+          "category": [
+            "智能服务台",
+            "智能服务台的基础功能"
+          ]
+        },
+        {
+          "id": 33234,
+          "title": "工单导出功能",
+          "slug": "helpdesk_ticketsexport",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_functionforkp/helpdesk_ticketsexport",
+          "category": [
+            "智能服务台",
+            "智能服务台的基础功能"
+          ]
+        },
+        {
+          "id": 33235,
+          "title": "邮件签名配置功能",
+          "slug": "helpdesk_emailsignature",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_functionforkp/helpdesk_emailsignature",
+          "category": [
+            "智能服务台",
+            "智能服务台的基础功能"
+          ]
+        },
+        {
+          "id": 33236,
+          "title": "新建工单",
+          "slug": "helpdesk_creatnewticket",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_functionforagnet/helpdesk_creatnewticket",
+          "category": [
+            "智能服务台",
+            "智能服务台的使用说明"
+          ]
+        },
+        {
+          "id": 34185,
+          "title": "批量发送",
+          "slug": "helpdesk_bulksend",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_functionforagnet/helpdesk_bulksend",
+          "category": [
+            "智能服务台",
+            "智能服务台的使用说明"
+          ]
+        },
+        {
+          "id": 33237,
+          "title": "回复工单",
+          "slug": "helpdesk_replytickets",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_functionforagnet/helpdesk_replytickets",
+          "category": [
+            "智能服务台",
+            "智能服务台的使用说明"
+          ]
+        },
+        {
+          "id": 33238,
+          "title": "工单备注功能",
+          "slug": "helpdesk_ticketsnote",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_functionforagnet/helpdesk_ticketsnote",
+          "category": [
+            "智能服务台",
+            "智能服务台的使用说明"
+          ]
+        },
+        {
+          "id": 33239,
+          "title": "回复模版功能",
+          "slug": "helpdesk_replytemplate",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_functionforagnet/helpdesk_replytemplate",
+          "category": [
+            "智能服务台",
+            "智能服务台的使用说明"
+          ]
+        },
+        {
+          "id": 33240,
+          "title": "邮件消息撤回功能",
+          "slug": "helpdesk_ticketsrecall",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_functionforagnet/helpdesk_ticketsrecall",
+          "category": [
+            "智能服务台",
+            "智能服务台的使用说明"
+          ]
+        },
+        {
+          "id": 33242,
+          "title": "Snoozed功能",
+          "slug": "helpdesk_snoozed",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_functionforagnet/helpdesk_snoozed",
+          "category": [
+            "智能服务台",
+            "智能服务台的使用说明"
+          ]
+        },
+        {
+          "id": 33243,
+          "title": "邮件转发功能",
+          "slug": "helpdesk_emailforward",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_functionforagnet/helpdesk_emailforward",
+          "category": [
+            "智能服务台",
+            "智能服务台的使用说明"
+          ]
+        },
+        {
+          "id": 33244,
+          "title": "广告邮件处理功能",
+          "slug": "helpdesk_adsdelete",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_functionforagnet/helpdesk_adsdelete",
+          "category": [
+            "智能服务台",
+            "智能服务台的使用说明"
+          ]
+        },
+        {
+          "id": 33326,
+          "title": "通知邮件处理功能",
+          "slug": "helpdesk_markasnotifications",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_functionforagnet/helpdesk_markasnotifications",
+          "category": [
+            "智能服务台",
+            "智能服务台的使用说明"
+          ]
+        },
+        {
+          "id": 33342,
+          "title": "广告 / 通知邮件规则编辑",
+          "slug": "helpdesk_notis_ads_edit",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_functionforagnet/helpdesk_notis_ads_edit",
+          "category": [
+            "智能服务台",
+            "智能服务台的使用说明"
+          ]
+        },
+        {
+          "id": 33362,
+          "title": "定时发送功能",
+          "slug": "helpdesk_schedulesend",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_functionforagnet/helpdesk_schedulesend",
+          "category": [
+            "智能服务台",
+            "智能服务台的使用说明"
+          ]
+        },
+        {
+          "id": 33245,
+          "title": "客户信息与关联工单展示",
+          "slug": "helpdesk_cutomerinfo",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_toolbar/helpdesk_cutomerinfo",
+          "category": [
+            "智能服务台",
+            "工具栏的使用"
+          ]
+        },
+        {
+          "id": 33246,
+          "title": "工单信息",
+          "slug": "helpdesk_ticketsinfo",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_toolbar/helpdesk_ticketsinfo",
+          "category": [
+            "智能服务台",
+            "工具栏的使用"
+          ]
+        },
+        {
+          "id": 34186,
+          "title": "工单标签",
+          "slug": "helpdesk_tickettag",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_toolbar/helpdesk_tickettag",
+          "category": [
+            "智能服务台",
+            "工具栏的使用"
+          ]
+        },
+        {
+          "id": 33247,
+          "title": "电商信息",
+          "slug": "helpdesk_ecommerceinfo",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_toolbar/helpdesk_ecommerceinfo",
+          "category": [
+            "智能服务台",
+            "工具栏的使用"
+          ]
+        },
+        {
+          "id": 33248,
+          "title": "操作记录",
+          "slug": "helpdesk_ticketshistory",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_toolbar/helpdesk_ticketshistory",
+          "category": [
+            "智能服务台",
+            "工具栏的使用"
+          ]
+        },
+        {
+          "id": 33992,
+          "title": "概述",
+          "slug": "settings_intro",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_settings/settings_intro",
+          "category": [
+            "智能服务台",
+            "设置"
+          ]
+        },
+        {
+          "id": 33301,
+          "title": "自动分单",
+          "slug": "helpdesk_auto",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_settings/helpdesk-automation/helpdesk_auto",
+          "category": [
+            "智能服务台",
+            "设置",
+            "自动化规则"
+          ]
+        },
+        {
+          "id": 33503,
+          "title": "自动关单",
+          "slug": "helpdesk_ticketsautoclosure",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_settings/helpdesk-automation/helpdesk_ticketsautoclosure",
+          "category": [
+            "智能服务台",
+            "设置",
+            "自动化规则"
+          ]
+        },
+        {
+          "id": 33993,
+          "title": "自动合并",
+          "slug": "settings_merge",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_settings/helpdesk-automation/settings_merge",
+          "category": [
+            "智能服务台",
+            "设置",
+            "自动化规则"
+          ]
+        },
+        {
+          "id": 33578,
+          "title": "自定义变量",
+          "slug": "helpdesk_customvariables",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_settings/helpdesk_ticketsettings/helpdesk_customvariables",
+          "category": [
+            "智能服务台",
+            "设置",
+            "工单处理"
+          ]
+        },
+        {
+          "id": 33994,
+          "title": "满意度调查",
+          "slug": "settings_survey",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_settings/helpdesk_ticketsettings/settings_survey",
+          "category": [
+            "智能服务台",
+            "设置",
+            "工单处理"
+          ]
+        },
+        {
+          "id": 33574,
+          "title": "成员管理",
+          "slug": "helpdesk_accountmanagement",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_settings/helpdesk_account/helpdesk_accountmanagement",
+          "category": [
+            "智能服务台",
+            "设置",
+            "成员与角色权限管理"
+          ]
+        },
+        {
+          "id": 33575,
+          "title": "成员管理功能",
+          "slug": "helpdesk_accountability",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_settings/helpdesk_account/helpdesk_accountability",
+          "category": [
+            "智能服务台",
+            "设置",
+            "成员与角色权限管理"
+          ]
+        },
+        {
+          "id": 33576,
+          "title": "角色权限管理",
+          "slug": "helpdesk_rolemanage",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_settings/helpdesk_account/helpdesk_rolemanage",
+          "category": [
+            "智能服务台",
+            "设置",
+            "成员与角色权限管理"
+          ]
+        },
+        {
+          "id": 33577,
+          "title": "自定义角色",
+          "slug": "helpdesk_customrole",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_settings/helpdesk_account/helpdesk_customrole",
+          "category": [
+            "智能服务台",
+            "设置",
+            "成员与角色权限管理"
+          ]
+        },
+        {
+          "id": 33337,
+          "title": "AI总结",
+          "slug": "helpdesk_aisummary",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_AI_usage/helpdesk_aisummary",
+          "category": [
+            "智能服务台",
+            "AI在智能服务台中的应用"
+          ]
+        },
+        {
+          "id": 33338,
+          "title": "AI翻译",
+          "slug": "helpdesk_aitranslate",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_AI_usage/helpdesk_aitranslate",
+          "category": [
+            "智能服务台",
+            "AI在智能服务台中的应用"
+          ]
+        },
+        {
+          "id": 33339,
+          "title": "AI推荐回复",
+          "slug": "helpdesk_airecommendedreply",
+          "path": "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_AI_usage/helpdesk_airecommendedreply",
+          "category": [
+            "智能服务台",
+            "AI在智能服务台中的应用"
+          ]
+        }
+      ]
+    },
+    "helpdesk_en": {
+      "publishedPosts": 30,
+      "skippedDrafts": 0,
+      "pages": [
+        {
+          "id": 33262,
+          "title": "Initial Configuration of the Helpdesk",
+          "slug": "helpdesk_integration-en-US",
+          "path": "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_integration-en-US",
+          "category": [
+            "Helpdesk"
+          ]
+        },
+        {
+          "id": 33261,
+          "title": "Application of AI in the Helpdesk",
+          "slug": "helpdesk_aiusing-en-US",
+          "path": "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_aiusing-en-US",
+          "category": [
+            "Helpdesk"
+          ]
+        },
+        {
+          "id": 33263,
+          "title": "Q&A",
+          "slug": "helpdesk_qanda-en-US",
+          "path": "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_qanda-en-US",
+          "category": [
+            "Helpdesk"
+          ]
+        },
+        {
+          "id": 33259,
+          "title": "Overview and Field Description of the Helpdesk",
+          "slug": "helpdesk_sum-en-US",
+          "path": "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_introen/helpdesk_sum-en-US",
+          "category": [
+            "Helpdesk",
+            "What is Helpdesk"
+          ]
+        },
+        {
+          "id": 33258,
+          "title": "Framework of the Helpdesk",
+          "slug": "helpdesk_frame-en-US",
+          "path": "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_introen/helpdesk_frame-en-US",
+          "category": [
+            "Helpdesk",
+            "What is Helpdesk"
+          ]
+        },
+        {
+          "id": 33260,
+          "title": "Ticket Creation and Synchronization",
+          "slug": "helpdesk_ticketsrule-en-US",
+          "path": "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_introen/helpdesk_ticketsrule-en-US",
+          "category": [
+            "Helpdesk",
+            "What is Helpdesk"
+          ]
+        },
+        {
+          "id": 33264,
+          "title": "Ticket Views",
+          "slug": "helpdesk_ticketsviews-en-US",
+          "path": "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_usingguideen/helpdesk_ticketsviews-en-US",
+          "category": [
+            "Helpdesk",
+            "Helpdesk Page Introduction"
+          ]
+        },
+        {
+          "id": 33266,
+          "title": "Ticket Statuses",
+          "slug": "helpdesk_situation-en-US",
+          "path": "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_usingguideen/helpdesk_situation-en-US",
+          "category": [
+            "Helpdesk",
+            "Helpdesk Page Introduction"
+          ]
+        },
+        {
+          "id": 33265,
+          "title": "Ticket Card",
+          "slug": "helpdesk_ticketscard-en-US",
+          "path": "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_usingguideen/helpdesk_ticketscard-en-US",
+          "category": [
+            "Helpdesk",
+            "Helpdesk Page Introduction"
+          ]
+        },
+        {
+          "id": 33268,
+          "title": "Ticket List",
+          "slug": "helpdesk_ticketslist-en-US",
+          "path": "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_usingguideen/helpdesk_ticketslist-en-US",
+          "category": [
+            "Helpdesk",
+            "Helpdesk Page Introduction"
+          ]
+        },
+        {
+          "id": 33267,
+          "title": "Ticket Query",
+          "slug": "helpdesk_ticketsquery-en-US",
+          "path": "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_usingguideen/helpdesk_ticketsquery-en-US",
+          "category": [
+            "Helpdesk",
+            "Helpdesk Page Introduction"
+          ]
+        },
+        {
+          "id": 33270,
+          "title": "Account Management",
+          "slug": "helpdesk_accountmanage-en-US",
+          "path": "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_functionforkpen/helpdesk_accountmanage-en-US",
+          "category": [
+            "Helpdesk",
+            "Basic Functions of the Helpdesk"
+          ]
+        },
+        {
+          "id": 33269,
+          "title": "Transfer to Agent",
+          "slug": "helpdesk_transfertoagent-en-US",
+          "path": "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_functionforkpen/helpdesk_transfertoagent-en-US",
+          "category": [
+            "Helpdesk",
+            "Basic Functions of the Helpdesk"
+          ]
+        },
+        {
+          "id": 33271,
+          "title": "Assign Handler",
+          "slug": "helpdesk_assign-en-US",
+          "path": "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_functionforkpen/helpdesk_assign-en-US",
+          "category": [
+            "Helpdesk",
+            "Basic Functions of the Helpdesk"
+          ]
+        },
+        {
+          "id": 33272,
+          "title": "What is \"Solved\"?",
+          "slug": "helpdesk_ticketssolved-en-US",
+          "path": "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_functionforkpen/helpdesk_ticketssolved-en-US",
+          "category": [
+            "Helpdesk",
+            "Basic Functions of the Helpdesk"
+          ]
+        },
+        {
+          "id": 33274,
+          "title": "How to \"Reopen\" a Ticket",
+          "slug": "helpdesk_ticketsreopen-en-US",
+          "path": "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_functionforkpen/helpdesk_ticketsreopen-en-US",
+          "category": [
+            "Helpdesk",
+            "Basic Functions of the Helpdesk"
+          ]
+        },
+        {
+          "id": 33273,
+          "title": "Ticket Export Function",
+          "slug": "helpdesk_ticketsexport-en-US",
+          "path": "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_functionforkpen/helpdesk_ticketsexport-en-US",
+          "category": [
+            "Helpdesk",
+            "Basic Functions of the Helpdesk"
+          ]
+        },
+        {
+          "id": 33275,
+          "title": "Email Signature Configuration Function",
+          "slug": "helpdesk_emailsignature-en-US",
+          "path": "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_functionforkpen/helpdesk_emailsignature-en-US",
+          "category": [
+            "Helpdesk",
+            "Basic Functions of the Helpdesk"
+          ]
+        },
+        {
+          "id": 33277,
+          "title": "Creating a New Ticket",
+          "slug": "helpdesk_creatnewticket-en-US",
+          "path": "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_functionforagneten/helpdesk_creatnewticket-en-US",
+          "category": [
+            "Helpdesk",
+            "User Guide for the Helpdesk"
+          ]
+        },
+        {
+          "id": 33276,
+          "title": "Replying to Tickets",
+          "slug": "helpdesk_replytickets-en-US",
+          "path": "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_functionforagneten/helpdesk_replytickets-en-US",
+          "category": [
+            "Helpdesk",
+            "User Guide for the Helpdesk"
+          ]
+        },
+        {
+          "id": 33278,
+          "title": "Ticket Note Function",
+          "slug": "helpdesk_ticketsnote-en-US",
+          "path": "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_functionforagneten/helpdesk_ticketsnote-en-US",
+          "category": [
+            "Helpdesk",
+            "User Guide for the Helpdesk"
+          ]
+        },
+        {
+          "id": 33280,
+          "title": "Reply Template Function",
+          "slug": "helpdesk_replytemplate-en-US",
+          "path": "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_functionforagneten/helpdesk_replytemplate-en-US",
+          "category": [
+            "Helpdesk",
+            "User Guide for the Helpdesk"
+          ]
+        },
+        {
+          "id": 33279,
+          "title": "Email Message Recall Function",
+          "slug": "helpdesk_ticketsrecall-en-US",
+          "path": "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_functionforagneten/helpdesk_ticketsrecall-en-US",
+          "category": [
+            "Helpdesk",
+            "User Guide for the Helpdesk"
+          ]
+        },
+        {
+          "id": 33282,
+          "title": "\"Snoozed\" Function",
+          "slug": "helpdesk_snoozed-en-US",
+          "path": "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_functionforagneten/helpdesk_snoozed-en-US",
+          "category": [
+            "Helpdesk",
+            "User Guide for the Helpdesk"
+          ]
+        },
+        {
+          "id": 33281,
+          "title": "Email Forwarding Function",
+          "slug": "helpdesk_emailforward-en-US",
+          "path": "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_functionforagneten/helpdesk_emailforward-en-US",
+          "category": [
+            "Helpdesk",
+            "User Guide for the Helpdesk"
+          ]
+        },
+        {
+          "id": 33284,
+          "title": "Advertising Email Handling Function",
+          "slug": "helpdesk_adsdelete-en-US",
+          "path": "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_functionforagneten/helpdesk_adsdelete-en-US",
+          "category": [
+            "Helpdesk",
+            "User Guide for the Helpdesk"
+          ]
+        },
+        {
+          "id": 33286,
+          "title": "Customer Information and Associated Tickets Display",
+          "slug": "helpdesk_cutomerinfo-en-US",
+          "path": "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_toolbaren/helpdesk_cutomerinfo-en-US",
+          "category": [
+            "Helpdesk",
+            "Usage of the Toolbar"
+          ]
+        },
+        {
+          "id": 33288,
+          "title": "Ticket Information",
+          "slug": "helpdesk_ticketsinfo-en-US",
+          "path": "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_toolbaren/helpdesk_ticketsinfo-en-US",
+          "category": [
+            "Helpdesk",
+            "Usage of the Toolbar"
+          ]
+        },
+        {
+          "id": 33285,
+          "title": "E-commerce Information",
+          "slug": "helpdesk_ecommerceinfo-en-US",
+          "path": "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_toolbaren/helpdesk_ecommerceinfo-en-US",
+          "category": [
+            "Helpdesk",
+            "Usage of the Toolbar"
+          ]
+        },
+        {
+          "id": 33287,
+          "title": "Operation Records",
+          "slug": "helpdesk_ticketshistory-en-US",
+          "path": "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_toolbaren/helpdesk_ticketshistory-en-US",
+          "category": [
+            "Helpdesk",
+            "Usage of the Toolbar"
+          ]
+        }
+      ]
+    }
+  },
+  "totals": {
+    "taxonomies": 17,
+    "publishedPosts": 382,
+    "generatedPages": 382,
+    "skippedDrafts": 39,
+    "errors": 0
+  },
+  "errors": []
+}

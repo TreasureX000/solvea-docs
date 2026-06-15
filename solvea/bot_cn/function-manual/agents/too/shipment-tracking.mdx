@@ -1,0 +1,71 @@
+---
+title: "附：ShipmentTracking工具使用指南"
+description: "新上线的物流查询工具「ShipmentTracking」可以快速返回物流结果，一举解决旧版物流查询工具「Logistics_Inquiry」超时、查询不回结果的问题。✅ 支持单个运单号查询✅ 支持多个运单号批量查询✅ 返回结果快速准确「Logistics_Inquiry」工具查不到物流详情，核心原因是大量运输商的运单号为纯数字，导致 17Track 难以获取"
+legacyId: 33312
+legacySlug: "shipment-tracking"
+taxonomy: "bot_cn"
+category: "📋 功能使用手册 / Solvea 任务能力 / 工具"
+author: "Cassie Zhuang"
+date: "2025-10-17T08:57:25.000Z"
+sourceUrl: "https://www.voc.ai/cn/docs/bot/shipment-tracking"
+---
+
+新上线的物流查询工具**「ShipmentTracking」**可以快速返回物流结果，一举解决旧版物流查询工具**「Logistics\_Inquiry」**超时、查询不回结果的问题。
+
+✅ 支持单个运单号查询
+
+✅ 支持多个运单号批量查询
+
+✅ 返回结果快速准确
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-10-17/fd4cd204-6612-4b84-9963-47ff1d528037.png)
+
+**「Logistics\_Inquiry」工具**查不到物流详情，核心原因是大量运输商的运单号为纯数字，导致 17Track 难以获取数据。
+
+**「ShipmentTracking」工具**通过指定物流运输商，在明确的范围里搜索，大幅提升了 17Track 查询结果的成功率。
+
+# 操作步骤
+
+① 确认所有物流运输商。
+
+例如：物流运输商为-FedEx, UPS。
+
+② 在**17 Track 运输商编号列表**中搜索，获取所有**Carrier ID**。
+
+👉点击查看： [17Track运输商编号列表](https://docs.dingtalk.com/i/nodes/dpYLaezmVN4kAr50Fgovx2PX8rMqPxX6?iframeQuery=entrance%3Ddata%26sheetId%3DhERWDMS%26viewId%3DqvGDAH2) 或 [17Track 官方发布的运输商查询](https://res.17track.net/asset/carrier/info/apicarrier.all.json)
+
+⚠️ 并不是所有的物流运输商都需要获取ID,运单号是纯数字的运输商必须获取ID。
+
+例如：FedEx与UPS的运单号都是纯数字，因此都需要获取Carrier ID。FedEx: 100003；UPS: 100002
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-10-17/33987528-00a1-4735-b35f-7446af030d72.png)
+
+③ 在工具的入参配置中填入所有**Carrier ID，**多个ID之间用**逗号","**分隔。
+
+例如：在输入框内输入“100003，100002”。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-10-17/2556dcd8-9f3f-4065-be36-d46a3b96738d.png)
+
+④ 完成状态映射配置，并保存。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-10-17/b4064963-cc62-4ee3-a01d-b02dac4917c3.png)
+
+# **FAQ**
+
+**Q1: 我之前用的是****「Logistics\_Inquiry」物流查询工具，想要换成「****ShipmentTracking」工具，可以直接把原来的状态映射搬过来吗？**
+
+A1: 请注意两个工具的出参并不相同，需要重新配置状态映射。
+
+**Q2: 我有20多个物流运输商，每一个Carrier ID都要添加到入参中吗？**
+
+A2：不一定需要全部添加。
+
+\-全部添加只是最保险的方法，并不是强制要求。
+
+\-只需针对 “物流查询存在问题” 的运输商，添加其对应的 Carrier ID即可。
+
+\-若运输商运单号是纯数字，用 17 Track 查询易出问题，这类 Carrier ID 建议必须添加。
+
+**Q3: 为什么用****「****ShipmentTracking」工具还是查不出结果？**
+
+A3：单次物流查询每秒有20次的请求上限。若填入了许多CarrierID，同时又一次查询多个运单号的物流详情，则可能会出现超出限制而查不出结果的情况。

@@ -1,0 +1,101 @@
+---
+title: "自定义工具"
+description: "Solvea 除了预装的工具模版，还支持用户自定义创建工具。操作步骤第一步：创建工具① 点击工具列表右上角的「创建工具」。② 输入「工具名称」和「工具描述」并点击「创建」，完成自定义工具的创建。工具名称：请用英文为工具命名，例如「warranty_check」。工具描述：请用英文详细并准确地描述工具的作用，例如「The tool can check warr"
+legacyId: 33029
+legacySlug: "customized_tool_new"
+taxonomy: "bot_cn"
+category: "📋 功能使用手册 / Solvea 任务能力 / 工具"
+author: "Cassie Zhuang"
+date: "2025-08-05T02:33:54.000Z"
+sourceUrl: "https://www.voc.ai/cn/docs/bot/customized_tool_new"
+---
+
+Solvea 除了预装的工具模版，还支持用户自定义创建工具。
+
+# **操作步骤**
+
+## **第一步：创建工具**
+
+① 点击工具列表右上角的「创建工具」。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-05/5121e808-d677-4239-8b14-53c88b2abbf2.png)
+
+② 输入「工具名称」和「工具描述」并点击「创建」，完成自定义工具的创建。
+
+工具名称：请用英文为工具命名，例如「warranty\_check」。
+
+工具描述：请用英文详细并准确地描述工具的作用，例如「The tool can check warranty status according to order number.」。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-05/4f9fd2d4-216b-4ff2-a5ce-3053e66fe105.png)
+
+## 第二步：**输入设置**
+
+### **1\. 选择工具构建方式**
+
+**「通过API构建」**
+
+① 填写API 接口地址，并选择请求方式（GET或POST）。
+
+② 在「请求头」中填写对应的Key和Value参数。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-05/71001719-516b-4d55-84fa-c222c11e7cea.png)
+
+**「通过数据表构建」**
+
+① 点击「下载模版」，获取上传文件的标准格式。
+
+② 按照模板要求填写数据表内容。
+
+③ 点击「上传文件」，完成接口配置。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-05/6ba898e3-423b-4069-a9ec-2d1938bc2a7d.png)
+
+### **2\. 填写「输入参数」**
+
+填写输入参数的必要信息，完成后点击「下一步」。
+
+参数名称\*：填写该参数在元数据里的字段名称。
+
+参数描述：简要说明该字段的含义和用途。
+
+参数类型\*： 定义该参数的字段类型。
+
+参数来源\*：选择该参数的获取方式。
+
+⋆⋅⋅⋅⋅⋅⋅⋅⋅⋅⋅⋅⋅⋅⋅⋅⋆
+
+**💡 Tip:**
+
+目前参数类型支持：
+
+• String/ Number/ Integer/ Boolean/ Object/ Array/ Date
+
+目前参数来源支持：
+
+• 大模型获取：通过 LLM 从用户来信中识别并提取
+
+• 接口获取：直接通过接口数据里获取
+
+• 自定义：直接通过接口数据里获取，可以设置别名
+
+⋆⋅⋅⋅⋅⋅⋅⋅⋅⋅⋅⋅⋅⋅⋅⋅⋆
+
+##
+
+## **第三步：输出设置**
+
+### **1.出参配置**
+
+[https://www.voc.ai/cn/docs/bot/output\_parameter](https://www.voc.ai/cn/docs/bot/output_parameter)
+
+### **2.状态映射**
+
+[https://www.voc.ai/cn/docs/bot/state\_mapping](https://www.voc.ai/cn/docs/bot/state_mapping)
+
+##
+
+## 第四步：**保存与测试**
+
+完成以上步骤的配置，即可点击**「保存」**，并开始**「测试」**。
+
+⚠️ 注意事项：状态映射的修改需在保存后才会在测试中生效，其余配置可实时测试。

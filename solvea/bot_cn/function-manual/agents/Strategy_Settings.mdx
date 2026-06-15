@@ -1,0 +1,135 @@
+---
+title: "策略设置"
+description: "为了让 Solvea 更精细化地执行任务，可以在策略设置中对用户消息与 Solvea 的处理流程进行分配。操作步骤进入「策略设置」，点击「创建规则」，开始配置策略。Step1: 输入「规则名称」为该条规则进行命名Step2: 设置「触发条件」为规则设置一个或多个触发条件，满足对应条件时，规则将会起效。① 选择判读条件的字段系统预装变量：支持配置的系统预装变量"
+legacyId: 32137
+legacySlug: "Strategy_Settings"
+taxonomy: "bot_cn"
+category: "📋 功能使用手册 / Solvea 任务能力"
+author: "LiYi"
+date: "2025-06-17T09:04:56.000Z"
+sourceUrl: "https://www.voc.ai/cn/docs/bot/Strategy_Settings"
+---
+
+为了让 Solvea 更精细化地执行任务，可以在策略设置中对用户消息与 Solvea 的处理流程进行分配。
+
+# 操作步骤
+
+进入「策略设置」，点击「创建规则」，开始配置策略。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-06-17/29fc94e2-5031-494b-84ef-c8b3e23ceaa9.png)
+
+##
+
+## Step1: 输入**「规则名称」**
+
+为该条规则进行命名
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-06-17/5f864c90-3033-4439-bf28-c821e0d653c6.png)
+
+## **Step2:** 设置**「触发条件」**
+
+为规则设置一个或多个触发条件，满足对应条件时，规则将会起效。
+
+**① 选择判读条件的字段**
+
+系统预装变量：支持配置的系统预装变量（CustomerEmail, Subject, Attachments, SupportEmail, Brand, Platform, Category）
+
+自定义变量：策略条件支持配置所有自定义变量。
+
+StoreName：指用户来信的
+
+Country：
+
+Channel：指用户消息从哪个渠道来的。比如livechat、邮件等。
+
+Intent：指用户消息命中到了哪个意图。比如购买咨询、取消订单等。
+
+IncomingEmail：原“来信邮箱”字段，现在优先推荐使用系统预装变量- CustomerEmail。
+
+Keyword 关键字: 当用户消息匹配到您设置的关键字时，规则将被触发。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-26/75df1140-d9f5-40a8-8e2f-875390fc1555.png)
+
+**② 选择条件判断运算符**
+
+是：字段值与其中一个比较值完全一致。
+
+不是：字段值与所有比较值都不一致。
+
+包含：字段值包含一种一个比较值。
+
+不包含：字段值不包含所有比较值。
+
+为空：字段值为空。
+
+不为空： 字段值不为空。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-26/c1524709-8b99-44ed-87c8-37e1a5242e87.png)
+
+**③ 输入比较值。**
+
+💡 比较值可以输入多个，用“回车键”来分隔每个比较值。
+
+⚠️比较规则说明
+
+a. 不区分大小写。
+
+举例：设置条件「型号」「是」「m9 pro」。则型号为“M9 PRO""M9 pro"也会命中这个条件。
+
+b.区分空格。
+
+举例：设置条件「型号」「是」「m9 pro」。则型号为 "m9pro" 不会命中这个条件。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-26/9ca2a9d8-dd92-47bd-8d98-fce13688c6a2.png)
+
+④ 选择条件之间的关系。
+
+满足所有：条件之间是“与”的关系。
+
+满足任一：条件之间是“或”的关系。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-26/ac5a7a5c-860f-4feb-843c-56cbd7b094e1.png)
+
+## Step3: 设置**「动作」**
+
+选择命中策略以后，AI 的处理方式。
+
+客服技能： 选择对应的 Agent 进行处理。
+
+模板回复： 使用模板回复。
+
+不处理：Solvea 不做任何动作。
+
+转人工客服：Solvea 转交至人工客服。
+
+模板回复并转接至客服：先回复模板再转交至人工客服。
+
+不处理并转接至客服：Solvea 不做任何动作并转交至人工客服。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-26/9b55553b-84e1-48d4-9cfa-c0f2973869cd.png)
+
+#
+
+# 常见问题
+
+Q1:**「关键字」**条件设置中，运算符“是is”“包含contain”“精准匹配exact contains”的逻辑有什么区别。
+
+A1:
+
+运算符为“是”：当消费者来信与任一关键字完全一致时，才会命中条件（区分空格、不区分大小写）。
+
+🌰举例：例如配置了条件：「关键字」「是」「lock，phone，wifi router」。
+
+那么消费者来信就只有"lock","phone","wifi router"中任一一个词，就会命中这个条件。“lock it” 就不会命中这个条件。
+
+运算符为“精准匹配”：仅当消费者来信中存在与任一关键字完全一致的独立词汇时，才会命中条件（区分空格、不区分大小写）。
+
+🌰举例：例如配置了条件：「关键字」「精准匹配」「lock，phone，wifi router」。
+
+那么消费者来信中有"lock","phone","wifi router"任一一个词，就会命中这个条件。“lock it”会命中这个条件。
+
+运算符为“包含”：则消费者来信中只要包含其中一个关键字的字符串，就会命中条件。
+
+🌰举例：例如配置了条件：「关键字」「包含」「lock，camera，phone，light」。
+
+那么消费者来信中有"block","telephone","meshwifi router"，也会命中这个条件。

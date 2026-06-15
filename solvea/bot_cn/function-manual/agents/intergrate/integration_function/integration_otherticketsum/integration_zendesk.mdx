@@ -1,0 +1,185 @@
+---
+title: "Zendesk集成"
+description: "Zendesk 集成适用于已经使用 Zendesk 处理客服工单的团队。完成集成后，Solvea 可以在 Zendesk 工单中自动生成 AI 回复、追加标签、同步会话信息，并支持部分渠道的自动化处理。开始前请先确认： ① 拥有 Zendesk 管理员权限 ② Solvea 中已经创建可用的 AI Agent ③ Zendesk 账号允许 OAuth 授权、"
+legacyId: 34187
+legacySlug: "integration_zendesk"
+taxonomy: "bot_cn"
+category: "📋 功能使用手册 / Solvea 任务能力 / 集成 / 集成的操作说明 / 工单系统集成"
+author: "Jia Le Li"
+date: "2026-05-29T08:41:17.000Z"
+sourceUrl: "https://www.voc.ai/cn/docs/bot/integration_zendesk"
+---
+
+Zendesk 集成适用于已经使用 Zendesk 处理客服工单的团队。完成集成后，Solvea 可以在 Zendesk 工单中自动生成 AI 回复、追加标签、同步会话信息，并支持部分渠道的自动化处理。
+
+# 开始前
+
+请先确认：
+
+ ① 拥有 Zendesk 管理员权限
+
+ ② Solvea 中已经创建可用的 AI Agent
+
+ ③ Zendesk 账号允许 OAuth 授权、Webhook 和 Trigger 配置
+
+ ④ 如需使用 Livechat 或 IM，Zendesk Sunshine Conversations 已开通
+
+ ⑤ 如需同步电话工单，Solvea Voice 已开通
+
+# 授权 Zendesk
+
+ ① 进入 Zendesk 集成页面
+
+ ② 输入 Zendesk 子域名
+
+比如你的域名是：yourcompany.zendesk.com，则填写yourcompany.zendesk.com 或者 yourcompany
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-05-29/c3e9957d-6ccc-423d-8123-98b9cf7e7c7c.png)
+
+③ 点击「授权」
+
+④ 页面跳转到 Zendesk 授权页后，使用 Zendesk 管理员账号确认授权，授权完成后，系统会返回 Solvea
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-05-29/23eb79fd-4134-4bbf-91d7-e031530f274e.png)
+
+ ⑤ 选择 Solvea 使用哪个客服身份进行回复
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-05-29/18341645-554b-42d6-8a05-d7c3da57b8e1.png)
+
+📒 该客服身份用于非 Livechat、非 IM 渠道的消息回复。
+
+# 将实时聊天集成到Zendesk
+
+ 如果需要使用 Solvea Livechat，但希望将工单统一放在 Zendesk 中管理，需要完成 Livechat 授权配置。
+
+ ① 从 Zendesk 获取 Sunshine Conversations API 凭证
+
+ ② 在 Solvea 的 Zendesk Livechat 授权模块中填写 App ID、Key ID、Secret key
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-05-29/0f881f60-db6f-46e0-a689-f3e45a48b989.png)
+
+💡 Key的配置参考本文后段
+
+ ③ 完成授权
+
+ ④ 选择 Solvea 使用哪个客服身份回复 Livechat 渠道消息
+
+# 集成 Zendesk IM
+
+如果需要 AI 回复 Zendesk 中 LINE、WhatsApp、Instagram、Facebook Messenger、TikTok 等渠道的消息，需要集成 Zendesk IM。
+
+ ① 从 Zendesk 获取 Sunshine Conversations API 凭证
+
+ ② 在 Zendesk IM 配置中填写 App ID、Key ID、Secret key
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-05-29/a035d3c4-a7c4-4e40-ae82-ef4c0abbeb27.png)
+
+ ③ 选择需要启用的 IM 渠道
+
+ ④ 保存配置
+
+📒 如果已经配置过 Livechat，Sunshine Conversations API 凭证通常可以复用。
+
+# 选择由 Solvea 处理的 Ticket 范围
+
+连接成功后，可在 Zendesk 设置页配置 AI 要处理哪些工单。
+
+ ① 进入 Zendesk 设置页
+
+ ② 选择由 Solvea 处理的 Ticket 范围
+
+ ③ 保存配置
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-05-29/8bfdfca1-084a-43f8-9e8e-16e7f9ad1117.png)
+
+ 💡 首次上线建议选择较小范围，例如指定 View 或指定收件地址，验证稳定后再扩大范围。
+
+# 配置 AI 字段回填
+
+ 如果希望将 AI 识别出的字段写回 Zendesk 工单字段，可以配置字段映射。
+
+ ① 进入字段回填配置
+
+ ② 选择 Zendesk 工单字段
+
+ ③ 配置 AI 识别字段与 Zendesk 字段的映射关系
+
+ ④ 保存配置
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-05-29/5ee1d972-02f5-46cd-a49a-7445801cdb53.png)
+
+ 💡 字段列表会从 Zendesk Ticket Fields 中读取。配置前建议先在 Zendesk 中确认目标字段已经创建并启用。
+
+# 同步 Zendesk 历史工单
+
+ 如果需要让 Agent 学习历史回复，可以从 Zendesk 历史工单中同步问答内容。
+
+ ① 进入历史工单同步配置
+
+ ② 点击「立即同步」
+
+ ③ 系统将同步过去 90 天的工单数据
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-05-29/9bc5b46d-23d6-4c7b-98c7-e4fdf8a87050.png)
+
+# 从帮助中心同步知识
+
+ 如果需要让 Agent 学习 Zendesk 帮助中心的知识，可以同步帮助中心内容。
+
+ ① 进入帮助中心知识同步配置
+
+ ② 点击「立即同步」
+
+ ③ 系统将同步 Zendesk 帮助中心知识
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-05-29/08ad56c7-2812-48d0-ab21-eb282e5c9bb0.png)
+
+# 获取 Zendesk 的 APP ID、Key ID、Secret key
+
+ ① 登录 Zendesk 管理页面
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-05-29/ab230be3-e297-41cb-87cc-3548bff463e1.png)
+
+ ② 新建 Conversation API 授权
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-05-29/783ee5e8-487e-4d67-a6ca-cd563d054972.png)
+
+ ③ 复制 App ID、Key ID、Secret key
+
+ ④ 将授权信息填写到 Solvea 的 Zendesk Livechat 或 Zendesk IM 授权模块中
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2026-05-29/ec7ce1af-6a7b-4caf-a19e-9ff79b9fc626.png)
+
+# 常见问题
+
+### ①  **授权时提示账号已绑定**
+
+该 Zendesk 子域名已经绑定到其他 Solvea 租户。请确认是否需要解绑，或联系 Solvea 支持团队处理。
+
+### ②  **Zendesk 工单没有 AI 回复**
+
+优先检查 Zendesk 授权是否有效、工单是否命中当前处理范围、AI Agent 是否可用，以及 Zendesk Webhook / Trigger 是否仍然存在。
+
+### ③ **IM 消息没有自动回复**
+
+优先检查 Sunshine 授权是否完成、IM AI Reply 是否开启、当前渠道是否已勾选，以及该 IM 渠道是否已经在 Zendesk 中接入。
+
+### ④ **Livechat 结束后没有同步标签**
+
+优先检查 Livechat 是否已成功绑定 Zendesk 工单、Sunshine Conversations API 凭证是否有效，以及标签配置是否开启。
+
+### ⑤ **Voice 没有同步成 Zendesk 工单**
+
+优先检查 Zendesk 授权是否有效、Voice Sync 是否开启、电话号码是否已绑定，以及通话是否已生成转写。
+
+# 上线建议
+
+① 先使用一个 Zendesk View 进行灰度测试
+
+② 先验证 AI 回复，再开启字段回填、Voice、IM 等扩展能力
+
+③ 对复杂问题配置转人工标签
+
+④ IM 渠道建议一次只开启一个渠道验证
+
+⑤ 字段回填建议先从 1-2 个低风险字段开始

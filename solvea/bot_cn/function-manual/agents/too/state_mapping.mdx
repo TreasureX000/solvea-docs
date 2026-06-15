@@ -1,0 +1,109 @@
+---
+title: "状态映射配置"
+description: "什么是状态映射「状态映射」是工具输出的最终结果。系统会根据接口返回的几个关键「输出参数」的值，来匹配预设的判断条件。当这些参数值满足某个状态的全部条件时，即视为“命中”该状态映射。📌 简单理解：多个出参值共同决定一个最终状态。创建状态映射① 点击「立即创建」开始添加状态映射。② 点击「Name」修改状态的名字。③ 配置出参的比较条件。💡不同的参数类型会对应不"
+legacyId: 33031
+legacySlug: "state_mapping"
+taxonomy: "bot_cn"
+category: "📋 功能使用手册 / Solvea 任务能力 / 工具"
+author: "Cassie Zhuang"
+date: "2025-08-05T02:50:01.000Z"
+sourceUrl: "https://www.voc.ai/cn/docs/bot/state_mapping"
+---
+
+# **什么是状态映射**
+
+**「状态映射」**是工具输出的最终结果。系统会根据接口返回的几个关键**「输出参数」**的值，来匹配预设的判断条件。当这些参数值满足某个状态的全部条件时，即视为“命中”该状态映射。
+
+📌 简单理解：多个出参值共同决定一个最终状态。
+
+# **创建状态映射**
+
+① 点击**「立即创建」**开始添加状态映射。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-05/ae38864c-dd7a-4104-b817-62a94e8605e6.png)
+
+② 点击「Name」修改状态的名字。
+
+③ 配置出参的比较条件。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-05/e3884996-692b-4f67-b011-e82be38d8cbd.png)
+
+💡不同的参数类型会对应不同的比较运算符。
+
+**String（字符串）：**
+
+1.  `CONTAIN`：包含
+2.  `NOT_CONTAIN`：不包含
+3.  `IS_EMPTY`：为空
+4.  `NOT_EMPTY`：不为空
+5.  `EQUAL`：等于
+6.  `NOT_EQUAL`：不等于
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-05/4f1f0e5d-52f1-41d6-8d22-96426174e836.png)
+
+**Number（数字）、Integer（整数）、Date（日期）、Array（数组）：**
+
+1.  `GREATER_THAN`：大于
+2.  `GREATER_THAN_OR_EQUAL`：大于等于
+3.  `LESS_THAN`：小于
+4.  `LESS_THAN_OR_EQUAL`：小于等于
+5.  `BETWEEN`：介于两个值之间（闭区间）
+6.  `EQUAL`：等于
+7.  `NOT_EQUAL`：不等于
+8.  `IS_EMPTY`：为空
+9.  `NOT_EMPTY`：不为空
+
+💡 Date（日期）的运算需要用到配置运算符 Now to Date 和 Date to Now
+
+1.  Now to Date = 当前时间（Now) - 引用时间（Date) （若当前时间在引用时间以后，计算结果为正值）
+2.  Date to Now = 引用时间（Date) - 当前时间（Now) （若当前时间在引用时间以后，计算结果为负值）
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-05/20ddae18-034d-42f2-93b4-21545cf25420.png)
+
+**Boolean （布尔值）**
+
+1.  `EQUAL`：等于
+2.  `NOT_EQUAL`：不等于
+3.  `IS_EMPTY`：为空
+4.  `NOT_EMPTY`：不为空
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-05/6d84b43d-2fef-40b4-8faa-8f97d0383680.png)
+
+④ 添加需要同时满足的比较条件。👉 对应逻辑为：**与（AND）**
+
+⑤ 添加其他也可以满足状态映射的条件。👉 对应逻辑为：**或（OR）**
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-05/c0563663-a33b-4e23-a20c-840adeceb58d.png)
+
+🌰 举例 -- 配置「within warranty」（在保修期内）的条件
+
+**虚线框内的条件是“与”关系**
+
+1.  需要同时满足同一个虚线框中的所有条件，才可命中对应的子状态。例如，要命中「非欧洲地区保修期内」，必须满足该框内所有判断条件。
+
+**虚线框之间是“或”关系**
+
+1.  任意满足“非欧洲地区保修期内”和“欧洲地区保修期内”中其中一个子状态，即可判定为「within warranty」在保修期内状态。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-05/f27c0590-7925-441b-a3ac-aabcfe75b487.png)
+
+⑥ 点击「添加」，创建其他状态映射。
+
+⑦ 修改「其他状态」的名称。
+
+💡：当返回结果不符合任何已配置状态的判断条件时，将默认归入「其他状态」。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-05/7ddc7a9e-6903-4c38-b706-625a550f2c75.png)
+
+# 其他**操作**
+
+当鼠标悬停在某个状态上方，右上角会出现操作条，可执行以下操作。
+
+1.  上移状态
+2.  下移状态
+3.  在当前状态**下方**添加新状态
+4.  删除该状态
+
+⚠️注意事项：系统会按照状态列表的顺序依次判断是否命中某个状态，请确保状态的排列顺序符合你的业务逻辑。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-05/8e68c3c6-6653-4970-ba5f-721f24d25210.png)

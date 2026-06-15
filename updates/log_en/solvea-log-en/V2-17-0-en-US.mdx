@@ -1,0 +1,75 @@
+---
+title: "【V2.17.0】Helpdesk Upgrade: New Manual Notification Tagging, Support for Editing Notification & Ad Rules, Optimized Filter Interaction, and Enhanced Recommended Replies"
+description: "🎉 Version 2.17.0 🎉This release upgrades the email classification capability of the Intelligent Helpdesk, reducing invalid operations and improving processing efficiency. The optimi"
+legacyId: 33372
+legacySlug: "V2.17.0-en-US"
+taxonomy: "log_en"
+category: "Solvea"
+author: "Jia Le Li"
+date: "2025-11-10T09:09:04.000Z"
+sourceUrl: "https://www.voc.ai/docs/log/V2.17.0-en-US"
+---
+
+**🎉 Version 2.17.0 🎉**
+
+This release upgrades the email classification capability of the Intelligent Helpdesk, reducing invalid operations and improving processing efficiency. The optimized filter interaction enables quick location of target tickets, significantly shortening search time. Recommended replies are enhanced to provide more scenario-specific response suggestions based on the knowledge base, helping complete ticket responses efficiently.
+
+**【Enhanced Email Classification Capability】**
+
+**① Manual Notification Tagging**
+
+After clicking to manually tag a ticket as "Notification", the ticket will be moved to the Notification View and its status will be automatically updated to "Resolved". Subsequent incoming messages related to this ticket will be defaulted as notifications and will not enter the normal ticket status workflow.
+
+**② Custom Rules for Notifications and Ads**
+
+Support for editing rules for 「Notification」 and 「Advertisement」 emails. After setting the corresponding rules, tickets that do not require processing will be automatically filtered out.
+
+STEP 1: Click "Edit Notification / Advertisement Rules" next to the corresponding view to enter the rule editing interface (only visible to administrators).
+
+STEP 2: Support adding filter conditions for the "Subject" and "Customer Email" fields. Each condition can be selected only once, with support for custom input.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-10-30/99e05664-e5ea-4bbb-91ec-7f91ccc4da6d.png)
+
+STEP 3: Option to apply the rule to existing AI Processing tickets and Open tickets.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-10/25ea52aa-ab40-46a3-92cf-917ef6884b86.png)
+
+STEP 4: The rule will take effect immediately after clicking "Confirm".
+
+💡 When setting rules, avoid duplicate settings for the same email or subject. In case of conflicts between ad rules and notification rules, the system will prioritize notification rules.
+
+**【Optimized AI Recommended Replies】**
+
+① Through three steps—**「Identifying Customer Needs + Retrieving Knowledge Base Content + Matching Compliant Scripts**」, AI recommended replies are more scenario-specific and polite, generating usable content in one step without irrelevant responses.
+
+② **Dual Advantages of Efficiency and Cost Savings:** AI replaces manual knowledge retrieval and script organization, reducing customer service operation time. Meanwhile, unified rules ensure consistent and compliant replies, accelerating response speed and reducing customer complaints.
+
+③ **Compliance Risk Mitigation:** Strictly adheres to the principle of "no misinformation, no refund/compensation commitments". For refund or compensation-related requests, the system prioritizes generating compliant replies from the knowledge base, converting "high-risk customer requests" into "standardized and controllable service processes".
+
+④ **Configuration Process:** Use the "AI Recommended Replies" agent in the Agent Marketplace → Configure Policy → Select \[Channel\] and \[Recommend\] → Enable the policy.
+
+**【Optimized Filter Interaction】**
+
+① The new filter supports custom pinning of frequently used filter conditions.
+
+② More accurate search functionality: Supports keyword search by different types, with a preview of the top 3 relevant search results.
+
+**【Added Chat ID Field】**
+
+① Added the "Chat ID" field to LiveChat ticket information.
+
+② Supports filtering by Chat Name in both Card View and List View.
+
+③ Added "Chat Name" as a filter option when creating or editing views.
+
+**【Optimized Ticket Merging Rules】**
+
+① Based on the original merging logic, added automatic merging of incoming messages from the same after-sales email or customer email within 7 days.
+
+② After 7 days, a new ticket will be generated if the original ticket status is "Resolved"; if the status is "Pending" or "In Progress", the new message will be merged into the original ticket.
+
+**【Other Optimizations】**
+
+① Added operation logs for status transitions: "Send & Resolve" and "Open to Pending".
+
+② Tickets not processed by AI in the policy will be automatically marked as "Resolved".

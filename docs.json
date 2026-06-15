@@ -1,0 +1,903 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Solvea",
+  "colors": {
+    "primary": "#246BFE",
+    "light": "#EAF1FF",
+    "dark": "#1F2A44"
+  },
+  "favicon": "/favicon.svg",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Solvea",
+        "pages": [
+          "index",
+          {
+            "group": "Solvea 中文",
+            "pages": [
+              {
+                "group": "📋 功能使用手册",
+                "pages": [
+                  "solvea/bot_cn/function-manual/what_is_solvea",
+                  {
+                    "group": "Solvea 学习能力",
+                    "pages": [
+                      {
+                        "group": "意图理解",
+                        "pages": [
+                          "solvea/bot_cn/function-manual/learning/intent/intent_Overview",
+                          "solvea/bot_cn/function-manual/learning/intent/Preset_Intent",
+                          "solvea/bot_cn/function-manual/learning/intent/Custom_Intent"
+                        ]
+                      },
+                      {
+                        "group": "知识库",
+                        "pages": [
+                          "solvea/bot_cn/function-manual/learning/kb/knowledge_base_Overview",
+                          "solvea/bot_cn/function-manual/learning/kb/Adding_Knowledge_Manually",
+                          "solvea/bot_cn/function-manual/learning/kb/knowledge_batch_Upload",
+                          "solvea/bot_cn/function-manual/learning/kb/knowledge_sync",
+                          "solvea/bot_cn/function-manual/learning/kb/sync_feishu",
+                          "solvea/bot_cn/function-manual/learning/kb/shopify-product-sync",
+                          "solvea/bot_cn/function-manual/learning/kb/knowledgebase_management_update",
+                          "solvea/bot_cn/function-manual/learning/kb/variable_in_knowledge_base"
+                        ]
+                      },
+                      {
+                        "group": "自学习",
+                        "pages": [
+                          "solvea/bot_cn/function-manual/learning/AI_Selflearning/ai_selflearning_Conversation_History",
+                          "solvea/bot_cn/function-manual/learning/AI_Selflearning/AI_selflearning_Lack_of_Knowledge",
+                          "solvea/bot_cn/function-manual/learning/AI_Selflearning/ai_self_learning"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "group": "Solvea 任务能力",
+                    "pages": [
+                      "solvea/bot_cn/function-manual/agents/Strategy_Settings",
+                      "solvea/bot_cn/function-manual/agents/agent-strategy",
+                      "solvea/bot_cn/function-manual/agents/human-in-loop",
+                      "solvea/bot_cn/function-manual/agents/long-term-memory",
+                      {
+                        "group": "Agent",
+                        "pages": [
+                          "solvea/bot_cn/function-manual/agents/Agent/Agent_Overview",
+                          "solvea/bot_cn/function-manual/agents/Agent/What_is_an_Agent",
+                          "solvea/bot_cn/function-manual/agents/Agent/build_single_agent",
+                          "solvea/bot_cn/function-manual/agents/Agent/single_agent_auto",
+                          "solvea/bot_cn/function-manual/agents/Agent/inbox_messages",
+                          "solvea/bot_cn/function-manual/agents/Agent/multi-agent-history-version"
+                        ]
+                      },
+                      {
+                        "group": "Chatflow",
+                        "pages": [
+                          "solvea/bot_cn/function-manual/agents/chatflow/chatflow-overview",
+                          "solvea/bot_cn/function-manual/agents/chatflow/chatflow-introduction",
+                          "solvea/bot_cn/function-manual/agents/chatflow/chatflow-editor",
+                          "solvea/bot_cn/function-manual/agents/chatflow/chatflow-canvus",
+                          "solvea/bot_cn/function-manual/agents/chatflow/chatflow-nodes",
+                          "solvea/bot_cn/function-manual/agents/chatflow/chatflow-case"
+                        ]
+                      },
+                      {
+                        "group": "预装能力",
+                        "pages": [
+                          "solvea/bot_cn/function-manual/agents/template_capabilities/product-recommendation",
+                          "solvea/bot_cn/function-manual/agents/template_capabilities/agent-square"
+                        ]
+                      },
+                      {
+                        "group": "变量",
+                        "pages": [
+                          "solvea/bot_cn/function-manual/agents/variables/variable-overview",
+                          "solvea/bot_cn/function-manual/agents/variables/variable-definition",
+                          "solvea/bot_cn/function-manual/agents/variables/predefined-variables",
+                          "solvea/bot_cn/function-manual/agents/variables/customized-variables",
+                          "solvea/bot_cn/function-manual/agents/variables/variable-application",
+                          "solvea/bot_cn/function-manual/agents/variables/variable-application-examples",
+                          "solvea/bot_cn/function-manual/agents/variables/variable-faq"
+                        ]
+                      },
+                      {
+                        "group": "工具",
+                        "pages": [
+                          "solvea/bot_cn/function-manual/agents/too/overview_tool",
+                          "solvea/bot_cn/function-manual/agents/too/what_is_tool",
+                          "solvea/bot_cn/function-manual/agents/too/template_of_tool",
+                          "solvea/bot_cn/function-manual/agents/too/coupon-code",
+                          "solvea/bot_cn/function-manual/agents/too/shipment-tracking",
+                          "solvea/bot_cn/function-manual/agents/too/customized_tool_new",
+                          "solvea/bot_cn/function-manual/agents/too/output_parameter",
+                          "solvea/bot_cn/function-manual/agents/too/state_mapping"
+                        ]
+                      },
+                      {
+                        "group": "更多任务设置",
+                        "pages": [
+                          "solvea/bot_cn/function-manual/agents/more_about_task/template_of_template",
+                          "solvea/bot_cn/function-manual/agents/more_about_task/Escalate"
+                        ]
+                      },
+                      {
+                        "group": "集成",
+                        "pages": [
+                          "solvea/bot_cn/function-manual/agents/intergrate/integration_intro",
+                          "solvea/bot_cn/function-manual/agents/intergrate/integration_channel",
+                          {
+                            "group": "集成的操作说明",
+                            "pages": [
+                              "solvea/bot_cn/function-manual/agents/intergrate/integration_function/integration_using",
+                              {
+                                "group": "Email集成",
+                                "pages": [
+                                  "solvea/bot_cn/function-manual/agents/intergrate/integration_function/integration_emailsum/integration_Email",
+                                  "solvea/bot_cn/function-manual/agents/intergrate/integration_function/integration_emailsum/integration_email_resent",
+                                  "solvea/bot_cn/function-manual/agents/intergrate/integration_function/integration_emailsum/integration_email_imap_smtp",
+                                  "solvea/bot_cn/function-manual/agents/intergrate/integration_function/integration_emailsum/integration_gmailsmtp"
+                                ]
+                              },
+                              {
+                                "group": "电商集成",
+                                "pages": [
+                                  "solvea/bot_cn/function-manual/agents/intergrate/integration_function/helpdesk_ecommerce/integartion_Amazon",
+                                  "solvea/bot_cn/function-manual/agents/intergrate/integration_function/helpdesk_ecommerce/integration_Shopify",
+                                  "solvea/bot_cn/function-manual/agents/intergrate/integration_function/helpdesk_ecommerce/integration_Shopline",
+                                  "solvea/bot_cn/function-manual/agents/intergrate/integration_function/helpdesk_ecommerce/integration_walmart",
+                                  "solvea/bot_cn/function-manual/agents/intergrate/integration_function/helpdesk_ecommerce/integration_eBay",
+                                  "solvea/bot_cn/function-manual/agents/intergrate/integration_function/helpdesk_ecommerce/tiktok-integration"
+                                ]
+                              },
+                              {
+                                "group": "聊天软件集成",
+                                "pages": [
+                                  "solvea/bot_cn/function-manual/agents/intergrate/integration_function/integration_chatsunm/integration_line",
+                                  "solvea/bot_cn/function-manual/agents/intergrate/integration_function/integration_chatsunm/integration_whatsapp"
+                                ]
+                              },
+                              "solvea/bot_cn/function-manual/agents/intergrate/integration_function/integration_otherticketsum/integration_zendesk"
+                            ]
+                          },
+                          {
+                            "group": "Livechat",
+                            "pages": [
+                              "solvea/bot_cn/function-manual/agents/intergrate/livechat/domain",
+                              "solvea/bot_cn/function-manual/agents/intergrate/livechat/integration_chatconnect",
+                              {
+                                "group": "Livechat的配置",
+                                "pages": [
+                                  "solvea/bot_cn/function-manual/agents/intergrate/livechat/livechat_config/integration_livechatinstall",
+                                  "solvea/bot_cn/function-manual/agents/intergrate/livechat/livechat_config/appearanc-and-personalization",
+                                  "solvea/bot_cn/function-manual/agents/intergrate/livechat/livechat_config/trigger-configuration"
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "group": "AI Tags",
+                        "pages": [
+                          "solvea/bot_cn/function-manual/agents/AI_Tags/Test_AI_Tags",
+                          "solvea/bot_cn/function-manual/agents/AI_Tags/Bulk_add_AI_Tags",
+                          "solvea/bot_cn/function-manual/agents/AI_Tags/what_is_AI_Tags",
+                          "solvea/bot_cn/function-manual/agents/AI_Tags/Manually_add_AI_Tags",
+                          "solvea/bot_cn/function-manual/agents/AI_Tags/Preset_AI_Tags",
+                          "solvea/bot_cn/function-manual/agents/AI_Tags/AI_Tags_Overview"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "group": "Solvea 表现",
+                    "pages": [
+                      "solvea/bot_cn/function-manual/performance/cn_inbox",
+                      "solvea/bot_cn/function-manual/performance/solvea_profile",
+                      {
+                        "group": "数据分析",
+                        "pages": [
+                          "solvea/bot_cn/function-manual/performance/report/ai_tags_analysis",
+                          "solvea/bot_cn/function-manual/performance/report/Intent_Analysis",
+                          "solvea/bot_cn/function-manual/performance/report/report_Overview",
+                          "solvea/bot_cn/function-manual/performance/report/CSAT_Analysis",
+                          "solvea/bot_cn/function-manual/performance/report/Knowledge_Use_Analysis",
+                          "solvea/bot_cn/function-manual/performance/report/Escalation_Analysis",
+                          "solvea/bot_cn/function-manual/performance/report/Agent_Performance_Analysis",
+                          "solvea/bot_cn/function-manual/performance/report/Safeguards_Analysis",
+                          "solvea/bot_cn/function-manual/performance/report/AI_Reply_Insight_Analysis",
+                          "solvea/bot_cn/function-manual/performance/report/Analysis_of_selflearning_perfomance_",
+                          "solvea/bot_cn/function-manual/performance/report/livechat-pre-sales-conversion"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "group": "Solvea 语音能力",
+                    "pages": [
+                      "solvea/bot_cn/function-manual/voice/voice-intro",
+                      "solvea/bot_cn/function-manual/voice/create-phone-numbers",
+                      "solvea/bot_cn/function-manual/voice/voice-agent",
+                      "solvea/bot_cn/function-manual/voice/voice-inbox",
+                      "solvea/bot_cn/function-manual/voice/voice-report",
+                      "solvea/bot_cn/function-manual/voice/twilio-termination-sip-uri"
+                    ]
+                  },
+                  {
+                    "group": "AI 安全",
+                    "pages": [
+                      "solvea/bot_cn/function-manual/ai_Safeguard/Chapter_Overview",
+                      "solvea/bot_cn/function-manual/ai_Safeguard/inspection-data-overview",
+                      "solvea/bot_cn/function-manual/ai_Safeguard/Service_Inspection",
+                      "solvea/bot_cn/function-manual/ai_Safeguard/Platform_Rules_Inspection",
+                      "solvea/bot_cn/function-manual/ai_Safeguard/Risk_warning",
+                      "solvea/bot_cn/function-manual/ai_Safeguard/custom-quality-check",
+                      "solvea/bot_cn/function-manual/ai_Safeguard/alert-notification"
+                    ]
+                  },
+                  "solvea/bot_cn/function-manual/faq/slow-website-access-issues-guide"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Solvea English",
+            "pages": [
+              {
+                "group": "Guide",
+                "pages": [
+                  {
+                    "group": "Learning Ability",
+                    "pages": [
+                      {
+                        "group": "Knowledge Base",
+                        "pages": [
+                          "solvea/bot_en/function-manual-en/Learning_Ability/Knowledge_Base/en_Knowledge_base_Overview",
+                          "solvea/bot_en/function-manual-en/Learning_Ability/Knowledge_Base/en_Manually_Add_Knowledge",
+                          "solvea/bot_en/function-manual-en/Learning_Ability/Knowledge_Base/en_Batch_Uploading_Knowledge",
+                          "solvea/bot_en/function-manual-en/Learning_Ability/Knowledge_Base/Knowledge_Synchronization",
+                          "solvea/bot_en/function-manual-en/Learning_Ability/Knowledge_Base/shopify-product-sync-en-US",
+                          "solvea/bot_en/function-manual-en/Learning_Ability/Knowledge_Base/Managing_and_Updating_Your_Knowledge_Base",
+                          "solvea/bot_en/function-manual-en/Learning_Ability/Knowledge_Base/variable_in_knowledge_base-en-US"
+                        ]
+                      },
+                      {
+                        "group": "Intent",
+                        "pages": [
+                          "solvea/bot_en/function-manual-en/Learning_Ability/en_intent/en_Custom_Intents",
+                          "solvea/bot_en/function-manual-en/Learning_Ability/en_intent/enen_Intent_Overview",
+                          "solvea/bot_en/function-manual-en/Learning_Ability/en_intent/en_Predefined_Intents"
+                        ]
+                      },
+                      {
+                        "group": "Knowledge Gap",
+                        "pages": [
+                          "solvea/bot_en/function-manual-en/Learning_Ability/en_en_Knowledge_Gap/Selflearning_from_Conversation_History",
+                          "solvea/bot_en/function-manual-en/Learning_Ability/en_en_Knowledge_Gap/Get_Start_from_LackofKnowledge",
+                          "solvea/bot_en/function-manual-en/Learning_Ability/en_en_Knowledge_Gap/en_knowledge_gap",
+                          "solvea/bot_en/function-manual-en/Learning_Ability/en_en_Knowledge_Gap/What_is_Knowledge_Gap"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "group": "My Performance",
+                    "pages": [
+                      "solvea/bot_en/function-manual-en/en_My_Performance/en_Inbox",
+                      "solvea/bot_en/function-manual-en/en_My_Performance/en_solvea_profile",
+                      {
+                        "group": "Report",
+                        "pages": [
+                          "solvea/bot_en/function-manual-en/en_My_Performance/en_Report/Agent-Performance-Analysis",
+                          "solvea/bot_en/function-manual-en/en_My_Performance/en_Report/en_AI_Response_Insight_Analysis",
+                          "solvea/bot_en/function-manual-en/en_My_Performance/en_Report/AI_Security_Analysis",
+                          "solvea/bot_en/function-manual-en/en_My_Performance/en_Report/AI_SelfLearning_Performance",
+                          "solvea/bot_en/function-manual-en/en_My_Performance/en_Report/Analysis_of_Escalation",
+                          "solvea/bot_en/function-manual-en/en_My_Performance/en_Report/en_Incoming_Message_Intent_Analysis",
+                          "solvea/bot_en/function-manual-en/en_My_Performance/en_Report/en_Knowledge_Usage_Analysis",
+                          "solvea/bot_en/function-manual-en/en_My_Performance/en_Report/en_Tag_Data_Analysis",
+                          "solvea/bot_en/function-manual-en/en_My_Performance/en_Report/en_User_Satisfaction_Analysis"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "group": "Safeguarding Ability",
+                    "pages": [
+                      "solvea/bot_en/function-manual-en/en_Safeguarding_Ability/inspection-data-overview-en",
+                      "solvea/bot_en/function-manual-en/en_Safeguarding_Ability/en_Service_Inspection",
+                      "solvea/bot_en/function-manual-en/en_Safeguarding_Ability/en_Platform_Rules_Inspection",
+                      "solvea/bot_en/function-manual-en/en_Safeguarding_Ability/en_Risk_Warning",
+                      "solvea/bot_en/function-manual-en/en_Safeguarding_Ability/custom-quality-inspection-en",
+                      "solvea/bot_en/function-manual-en/en_Safeguarding_Ability/alert-notification-en"
+                    ]
+                  },
+                  {
+                    "group": "Task Competence",
+                    "pages": [
+                      "solvea/bot_en/function-manual-en/en_Task_Competence/agent-strategy-en-US",
+                      "solvea/bot_en/function-manual-en/en_Task_Competence/en_Strategy",
+                      {
+                        "group": "Agent",
+                        "pages": [
+                          "solvea/bot_en/function-manual-en/en_Task_Competence/en_agent/en_AI_Single_Agent_AutoCreation",
+                          "solvea/bot_en/function-manual-en/en_Task_Competence/en_agent/en_AI_Driven_Prompt_Refinement",
+                          "solvea/bot_en/function-manual-en/en_Task_Competence/en_agent/en_build_single_agent",
+                          "solvea/bot_en/function-manual-en/en_Task_Competence/en_agent/en_What_is_an_Agent",
+                          "solvea/bot_en/function-manual-en/en_Task_Competence/en_agent/multi-agent-history-version-en"
+                        ]
+                      },
+                      {
+                        "group": "Chatflow",
+                        "pages": [
+                          "solvea/bot_en/function-manual-en/en_Task_Competence/chatflow-en/chatflow-overview-en",
+                          "solvea/bot_en/function-manual-en/en_Task_Competence/chatflow-en/chatflow-introduction-en",
+                          "solvea/bot_en/function-manual-en/en_Task_Competence/chatflow-en/chatflow-editor-en",
+                          "solvea/bot_en/function-manual-en/en_Task_Competence/chatflow-en/chatflow-canvus-en",
+                          "solvea/bot_en/function-manual-en/en_Task_Competence/chatflow-en/chatflow-node-en",
+                          "solvea/bot_en/function-manual-en/en_Task_Competence/chatflow-en/chatflow-case-en"
+                        ]
+                      },
+                      {
+                        "group": "Template Capabilities",
+                        "pages": [
+                          "solvea/bot_en/function-manual-en/en_Task_Competence/en_template_capabilities/agent-square-en",
+                          "solvea/bot_en/function-manual-en/en_Task_Competence/en_template_capabilities/product-recommendation-en"
+                        ]
+                      },
+                      {
+                        "group": "AI Tags",
+                        "pages": [
+                          "solvea/bot_en/function-manual-en/en_Task_Competence/en_AI_Tags/en_Batch_Uploading_Tags",
+                          "solvea/bot_en/function-manual-en/en_Task_Competence/en_AI_Tags/en_Manually_Adding_Tags_1",
+                          "solvea/bot_en/function-manual-en/en_Task_Competence/en_AI_Tags/en_Predefined_Tags",
+                          "solvea/bot_en/function-manual-en/en_Task_Competence/en_AI_Tags/en_Testing_AI_Tags",
+                          "solvea/bot_en/function-manual-en/en_Task_Competence/en_AI_Tags/en_What_are_AI_Tags"
+                        ]
+                      },
+                      {
+                        "group": "Integrations",
+                        "pages": [
+                          "solvea/bot_en/function-manual-en/en_Task_Competence/en_integrations/integration_intro-en-US",
+                          "solvea/bot_en/function-manual-en/en_Task_Competence/en_integrations/integration_channels",
+                          {
+                            "group": "Integration Operation Instructions",
+                            "pages": [
+                              "solvea/bot_en/function-manual-en/en_Task_Competence/en_integrations/integration_function_en/integration_using-US",
+                              "solvea/bot_en/function-manual-en/en_Task_Competence/en_integrations/integration_function_en/integration_Email-en-US",
+                              "solvea/bot_en/function-manual-en/en_Task_Competence/en_integrations/integration_function_en/integartion_Amazon-en-US",
+                              "solvea/bot_en/function-manual-en/en_Task_Competence/en_integrations/integration_function_en/integration_Shopify-en-US",
+                              "solvea/bot_en/function-manual-en/en_Task_Competence/en_integrations/integration_function_en/integration_Shopline-en-US",
+                              "solvea/bot_en/function-manual-en/en_Task_Competence/en_integrations/integration_function_en/integration_eBay-en-US",
+                              "solvea/bot_en/function-manual-en/en_Task_Competence/en_integrations/integration_function_en/integration_line-en-US",
+                              "solvea/bot_en/function-manual-en/en_Task_Competence/en_integrations/integration_function_en/integration_walmart-en-US",
+                              "solvea/bot_en/function-manual-en/en_Task_Competence/en_integrations/integration_function_en/integration_email_resent-en-US",
+                              "solvea/bot_en/function-manual-en/en_Task_Competence/en_integrations/integration_function_en/tiktok-integration-en-US",
+                              "solvea/bot_en/function-manual-en/en_Task_Competence/en_integrations/integration_function_en/integration_email_imap_smtp_en"
+                            ]
+                          },
+                          {
+                            "group": "Livechat",
+                            "pages": [
+                              "solvea/bot_en/function-manual-en/en_Task_Competence/en_integrations/livechat-en/appearanc-and-personalization-en-US",
+                              "solvea/bot_en/function-manual-en/en_Task_Competence/en_integrations/livechat-en/trigger-configuration-en-US",
+                              "solvea/bot_en/function-manual-en/en_Task_Competence/en_integrations/livechat-en/domain-en-US"
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "group": "More Task Settings",
+                        "pages": [
+                          "solvea/bot_en/function-manual-en/en_Task_Competence/e_nMore_Task_Settings/en_Escalation_Settings",
+                          "solvea/bot_en/function-manual-en/en_Task_Competence/e_nMore_Task_Settings/en_Reply_Templates"
+                        ]
+                      },
+                      {
+                        "group": "Tool",
+                        "pages": [
+                          "solvea/bot_en/function-manual-en/en_Task_Competence/en_tool/overview_tool-en-US",
+                          "solvea/bot_en/function-manual-en/en_Task_Competence/en_tool/en_What_is_a_Tool",
+                          "solvea/bot_en/function-manual-en/en_Task_Competence/en_tool/en_Tool_Templates",
+                          "solvea/bot_en/function-manual-en/en_Task_Competence/en_tool/coupon-code-en-US",
+                          "solvea/bot_en/function-manual-en/en_Task_Competence/en_tool/shipment-tracking-en-US",
+                          "solvea/bot_en/function-manual-en/en_Task_Competence/en_tool/customized_tool_new-en-US",
+                          "solvea/bot_en/function-manual-en/en_Task_Competence/en_tool/output_parameter-en-US",
+                          "solvea/bot_en/function-manual-en/en_Task_Competence/en_tool/state_mapping-en-US"
+                        ]
+                      },
+                      {
+                        "group": "Variables",
+                        "pages": [
+                          "solvea/bot_en/function-manual-en/en_Task_Competence/enen_variables/variable-overview-en-US",
+                          "solvea/bot_en/function-manual-en/en_Task_Competence/enen_variables/variable-definition-en-US",
+                          "solvea/bot_en/function-manual-en/en_Task_Competence/enen_variables/predefined-variables-en-US",
+                          "solvea/bot_en/function-manual-en/en_Task_Competence/enen_variables/customized-variables-en-US",
+                          "solvea/bot_en/function-manual-en/en_Task_Competence/enen_variables/variable-application-en-US",
+                          "solvea/bot_en/function-manual-en/en_Task_Competence/enen_variables/variable-application-examples-en-US"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Solvea 日本語",
+            "pages": [
+              {
+                "group": "Solvea",
+                "pages": [
+                  {
+                    "group": "学習能力",
+                    "pages": [
+                      {
+                        "group": " セルフラーニング",
+                        "pages": [
+                          "solvea/bot_jp/solvea_bot_jp/jp_Learning_Ability/jp_Safeguarding_Ability/jp_Selflearning_from_Conversation_History",
+                          "solvea/bot_jp/solvea_bot_jp/jp_Learning_Ability/jp_Safeguarding_Ability/jp_Selflearning_from_lack_of_knowledge",
+                          "solvea/bot_jp/solvea_bot_jp/jp_Learning_Ability/jp_Safeguarding_Ability/jp_knowledge_gap"
+                        ]
+                      },
+                      {
+                        "group": "知識ベース",
+                        "pages": [
+                          "solvea/bot_jp/solvea_bot_jp/jp_Learning_Ability/jp_knowledge_base/jp_Manually_Add_Knowledge",
+                          "solvea/bot_jp/solvea_bot_jp/jp_Learning_Ability/jp_knowledge_base/jp_Batch_Uploading_Knowledge",
+                          "solvea/bot_jp/solvea_bot_jp/jp_Learning_Ability/jp_knowledge_base/jp_Knowledge_Synchronization",
+                          "solvea/bot_jp/solvea_bot_jp/jp_Learning_Ability/jp_knowledge_base/JP_Knowledge_base_Overview",
+                          "solvea/bot_jp/solvea_bot_jp/jp_Learning_Ability/jp_knowledge_base/jp_Managing_and_Updating_Your_Knowledge_Base"
+                        ]
+                      },
+                      {
+                        "group": "インテント",
+                        "pages": [
+                          "solvea/bot_jp/solvea_bot_jp/jp_Learning_Ability/jp_intent/jp_custom_intent",
+                          "solvea/bot_jp/solvea_bot_jp/jp_Learning_Ability/jp_intent/jp_Predefined_Intents"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "group": "AIセキュリティ",
+                    "pages": [
+                      "solvea/bot_jp/solvea_bot_jp/jp_AI_Security/jp_Service_Inspection",
+                      "solvea/bot_jp/solvea_bot_jp/jp_AI_Security/jp_Platform_Rules_Inspection",
+                      "solvea/bot_jp/solvea_bot_jp/jp_AI_Security/jp_Risk_Warning"
+                    ]
+                  },
+                  {
+                    "group": "タスク能力",
+                    "pages": [
+                      "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_Strategy",
+                      {
+                        "group": "变数",
+                        "pages": [
+                          "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_AI_Fields/jp_ai_fields",
+                          "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_AI_Fields/jp_What_are_AI_Fields",
+                          "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_AI_Fields/jp_Common_Scenarios_for_AI_Fields",
+                          "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_AI_Fields/jp_How_to_Use_AI_Fields"
+                        ]
+                      },
+                      {
+                        "group": "Agent",
+                        "pages": [
+                          "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_agent/jp_what_is_a_agent",
+                          "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_agent/jp_build_single_agent",
+                          "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_agent/jp_AI_Intelligent_Optimization_for_Agent_Prompt",
+                          "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_agent/jp_AI_AutoCreation_for_Single_Agent"
+                        ]
+                      },
+                      {
+                        "group": "AI  Tags",
+                        "pages": [
+                          "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_AI_Tags/jp_Manually_Adding_Tags",
+                          "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_AI_Tags/jp_what_are_AI_Tags",
+                          "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_AI_Tags/jp_Batch_Uploading_Tags",
+                          "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_AI_Tags/jp_AI_Testing_of_AI_Tags",
+                          "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_AI_Tags/jp_Predefined_Tags"
+                        ]
+                      },
+                      {
+                        "group": "システム連携",
+                        "pages": [
+                          "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_integration/jp_Supported_Integration_Channels",
+                          "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_integration/jp_livechat",
+                          "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_integration/jp_integration"
+                        ]
+                      },
+                      {
+                        "group": "その他のタスク設定",
+                        "pages": [
+                          "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_more_task_settings/jp_Escalate_Settings",
+                          "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_more_task_settings/jp_reply_template"
+                        ]
+                      },
+                      {
+                        "group": "ツール",
+                        "pages": [
+                          "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_tool/jp_custom_tool",
+                          "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_tool/jp_Tool_Templates",
+                          "solvea/bot_jp/solvea_bot_jp/jp_Task_Competence/jp_tool/jp_what_is_a_tool"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "group": "マイパフォーマンス",
+                    "pages": [
+                      "solvea/bot_jp/solvea_bot_jp/jp_My_Performance/jp_solvea_profile",
+                      "solvea/bot_jp/solvea_bot_jp/jp_My_Performance/jp_Inbox",
+                      {
+                        "group": "レポート",
+                        "pages": [
+                          "solvea/bot_jp/solvea_bot_jp/jp_My_Performance/jp_report/jp_Incoming_Message_Intent_Analysis",
+                          "solvea/bot_jp/solvea_bot_jp/jp_My_Performance/jp_report/jp_AI_Response_Insight_Analysis",
+                          "solvea/bot_jp/solvea_bot_jp/jp_My_Performance/jp_report/jp_AI_SelfLearning_Performance",
+                          "solvea/bot_jp/solvea_bot_jp/jp_My_Performance/jp_report/jp_Analysis_of_Escalation",
+                          "solvea/bot_jp/solvea_bot_jp/jp_My_Performance/jp_report/jp_AI_Security_Analysis",
+                          "solvea/bot_jp/solvea_bot_jp/jp_My_Performance/jp_report/jp_Tag_Data_Analysis",
+                          "solvea/bot_jp/solvea_bot_jp/jp_My_Performance/jp_report/jp_Knowledge_Usage_Analysis",
+                          "solvea/bot_jp/solvea_bot_jp/jp_My_Performance/jp_report/jp_User_Satisfaction_Analysis"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Helpdesk",
+        "pages": [
+          {
+            "group": "Helpdesk 中文",
+            "pages": [
+              {
+                "group": "智能服务台",
+                "pages": [
+                  "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_integration",
+                  "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_analytics",
+                  "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_livechatusage",
+                  "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_qanda",
+                  {
+                    "group": "什么是智能服务台",
+                    "pages": [
+                      "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_intro/helpdesk_sum",
+                      "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_intro/helpdesk_frame",
+                      "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_intro/helpdesk_ticketsrule"
+                    ]
+                  },
+                  {
+                    "group": "智能服务台页面介绍",
+                    "pages": [
+                      "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_usingguide/helpdesk_ticketsviews",
+                      "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_usingguide/helpdesk_situation",
+                      "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_usingguide/helpdesk_ticketscard",
+                      "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_usingguide/helpdesk_ticketslist",
+                      "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_usingguide/helpdesk_ticketsquery"
+                    ]
+                  },
+                  {
+                    "group": "智能服务台的基础功能",
+                    "pages": [
+                      "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_functionforkp/helpdesk_transfertoagent",
+                      "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_functionforkp/helpdesk_assign",
+                      "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_functionforkp/helpdesk_ticketssolved",
+                      "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_functionforkp/helpdesk_ticketsreopen",
+                      "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_functionforkp/helpdesk_ticketsexport",
+                      "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_functionforkp/helpdesk_emailsignature"
+                    ]
+                  },
+                  {
+                    "group": "智能服务台的使用说明",
+                    "pages": [
+                      "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_functionforagnet/helpdesk_creatnewticket",
+                      "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_functionforagnet/helpdesk_bulksend",
+                      "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_functionforagnet/helpdesk_replytickets",
+                      "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_functionforagnet/helpdesk_ticketsnote",
+                      "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_functionforagnet/helpdesk_replytemplate",
+                      "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_functionforagnet/helpdesk_ticketsrecall",
+                      "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_functionforagnet/helpdesk_snoozed",
+                      "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_functionforagnet/helpdesk_emailforward",
+                      "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_functionforagnet/helpdesk_adsdelete",
+                      "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_functionforagnet/helpdesk_markasnotifications",
+                      "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_functionforagnet/helpdesk_notis_ads_edit",
+                      "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_functionforagnet/helpdesk_schedulesend"
+                    ]
+                  },
+                  {
+                    "group": "工具栏的使用",
+                    "pages": [
+                      "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_toolbar/helpdesk_cutomerinfo",
+                      "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_toolbar/helpdesk_ticketsinfo",
+                      "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_toolbar/helpdesk_tickettag",
+                      "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_toolbar/helpdesk_ecommerceinfo",
+                      "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_toolbar/helpdesk_ticketshistory"
+                    ]
+                  },
+                  {
+                    "group": "设置",
+                    "pages": [
+                      "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_settings/settings_intro",
+                      {
+                        "group": "自动化规则",
+                        "pages": [
+                          "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_settings/helpdesk-automation/helpdesk_auto",
+                          "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_settings/helpdesk-automation/helpdesk_ticketsautoclosure",
+                          "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_settings/helpdesk-automation/settings_merge"
+                        ]
+                      },
+                      {
+                        "group": "工单处理",
+                        "pages": [
+                          "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_settings/helpdesk_ticketsettings/helpdesk_customvariables",
+                          "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_settings/helpdesk_ticketsettings/settings_survey"
+                        ]
+                      },
+                      {
+                        "group": "成员与角色权限管理",
+                        "pages": [
+                          "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_settings/helpdesk_account/helpdesk_accountmanagement",
+                          "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_settings/helpdesk_account/helpdesk_accountability",
+                          "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_settings/helpdesk_account/helpdesk_rolemanage",
+                          "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_settings/helpdesk_account/helpdesk_customrole"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "group": "AI在智能服务台中的应用",
+                    "pages": [
+                      "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_AI_usage/helpdesk_aisummary",
+                      "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_AI_usage/helpdesk_aitranslate",
+                      "helpdesk/helpdesk_cn/helpdesk_top/helpdesk_AI_usage/helpdesk_airecommendedreply"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Helpdesk English",
+            "pages": [
+              {
+                "group": "Helpdesk",
+                "pages": [
+                  "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_integration-en-US",
+                  "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_aiusing-en-US",
+                  "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_qanda-en-US",
+                  {
+                    "group": "What is Helpdesk",
+                    "pages": [
+                      "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_introen/helpdesk_sum-en-US",
+                      "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_introen/helpdesk_frame-en-US",
+                      "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_introen/helpdesk_ticketsrule-en-US"
+                    ]
+                  },
+                  {
+                    "group": "Helpdesk Page Introduction",
+                    "pages": [
+                      "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_usingguideen/helpdesk_ticketsviews-en-US",
+                      "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_usingguideen/helpdesk_situation-en-US",
+                      "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_usingguideen/helpdesk_ticketscard-en-US",
+                      "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_usingguideen/helpdesk_ticketslist-en-US",
+                      "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_usingguideen/helpdesk_ticketsquery-en-US"
+                    ]
+                  },
+                  {
+                    "group": "Basic Functions of the Helpdesk",
+                    "pages": [
+                      "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_functionforkpen/helpdesk_accountmanage-en-US",
+                      "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_functionforkpen/helpdesk_transfertoagent-en-US",
+                      "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_functionforkpen/helpdesk_assign-en-US",
+                      "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_functionforkpen/helpdesk_ticketssolved-en-US",
+                      "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_functionforkpen/helpdesk_ticketsreopen-en-US",
+                      "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_functionforkpen/helpdesk_ticketsexport-en-US",
+                      "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_functionforkpen/helpdesk_emailsignature-en-US"
+                    ]
+                  },
+                  {
+                    "group": "User Guide for the Helpdesk",
+                    "pages": [
+                      "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_functionforagneten/helpdesk_creatnewticket-en-US",
+                      "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_functionforagneten/helpdesk_replytickets-en-US",
+                      "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_functionforagneten/helpdesk_ticketsnote-en-US",
+                      "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_functionforagneten/helpdesk_replytemplate-en-US",
+                      "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_functionforagneten/helpdesk_ticketsrecall-en-US",
+                      "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_functionforagneten/helpdesk_snoozed-en-US",
+                      "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_functionforagneten/helpdesk_emailforward-en-US",
+                      "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_functionforagneten/helpdesk_adsdelete-en-US"
+                    ]
+                  },
+                  {
+                    "group": "Usage of the Toolbar",
+                    "pages": [
+                      "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_toolbaren/helpdesk_cutomerinfo-en-US",
+                      "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_toolbaren/helpdesk_ticketsinfo-en-US",
+                      "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_toolbaren/helpdesk_ecommerceinfo-en-US",
+                      "helpdesk/helpdesk_en/helpdesk_en_top/helpdesk_toolbaren/helpdesk_ticketshistory-en-US"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Updates",
+        "pages": [
+          {
+            "group": "Changelog 中文",
+            "pages": [
+              {
+                "group": "Solvea",
+                "pages": [
+                  "updates/log_cn/log/V3-13-0",
+                  "updates/log_cn/log/V3-12-0",
+                  "updates/log_cn/log/V3-11-0",
+                  "updates/log_cn/log/V3-10-0",
+                  "updates/log_cn/log/V3-9-0",
+                  "updates/log_cn/log/V3-7-0",
+                  "updates/log_cn/log/V3-6-0",
+                  "updates/log_cn/log/V3-5-0",
+                  "updates/log_cn/log/V3-4-0",
+                  "updates/log_cn/log/V3-3-0",
+                  "updates/log_cn/log/V3-2-0",
+                  "updates/log_cn/log/V3-1-0",
+                  "updates/log_cn/log/V2-17-0",
+                  "updates/log_cn/log/V2-16-0",
+                  "updates/log_cn/log/V2-15-0",
+                  "updates/log_cn/log/V2-14-0",
+                  "updates/log_cn/log/V2-13-0",
+                  "updates/log_cn/log/V2-12-0",
+                  "updates/log_cn/log/V2-11-0",
+                  "updates/log_cn/log/V2-10-0",
+                  "updates/log_cn/log/V2-9-0",
+                  "updates/log_cn/log/V2-8-0",
+                  "updates/log_cn/log/V2-7-0",
+                  "updates/log_cn/log/V2-6-1",
+                  "updates/log_cn/log/v2-6-0",
+                  "updates/log_cn/log/version2-5-0",
+                  "updates/log_cn/log/version2-4-0",
+                  "updates/log_cn/log/version2-3-0",
+                  "updates/log_cn/log/version2-2-0",
+                  "updates/log_cn/log/version2-0-0"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Changelog English",
+            "pages": [
+              {
+                "group": "Solvea",
+                "pages": [
+                  "updates/log_en/solvea-log-en/V3-13-0_en",
+                  "updates/log_en/solvea-log-en/V3-12-0_en",
+                  "updates/log_en/solvea-log-en/V3-7-0-en",
+                  "updates/log_en/solvea-log-en/V3-6-0-en",
+                  "updates/log_en/solvea-log-en/V3-5-0-en",
+                  "updates/log_en/solvea-log-en/V3-4-0-en-US",
+                  "updates/log_en/solvea-log-en/V3-3-0-en-US",
+                  "updates/log_en/solvea-log-en/V3-2-0-en-US",
+                  "updates/log_en/solvea-log-en/V3-1-0-en-US",
+                  "updates/log_en/solvea-log-en/V2-17-0-en-US",
+                  "updates/log_en/solvea-log-en/V2-16-0-en-US",
+                  "updates/log_en/solvea-log-en/V2-15-0-en-US",
+                  "updates/log_en/solvea-log-en/V2-14-0-en-US",
+                  "updates/log_en/solvea-log-en/V2-13-0-en-US",
+                  "updates/log_en/solvea-log-en/V2-12-0-en-US",
+                  "updates/log_en/solvea-log-en/V2-11-0-en-US",
+                  "updates/log_en/solvea-log-en/V2-10-0-en-US",
+                  "updates/log_en/solvea-log-en/V2-9-0-en-US",
+                  "updates/log_en/solvea-log-en/en-V2-8-0",
+                  "updates/log_en/solvea-log-en/en_v2-6-1",
+                  "updates/log_en/solvea-log-en/en_v2-6-0",
+                  "updates/log_en/solvea-log-en/version2-4-0_en"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Changelog 日本語",
+            "pages": [
+              {
+                "group": "Solvea",
+                "pages": [
+                  "updates/log_jp/solvea_log_jp/jp_V2-6-1",
+                  "updates/log_jp/solvea_log_jp/jp_v2-6-0"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Announcements",
+        "pages": [
+          {
+            "group": "Notice 中文",
+            "pages": [
+              "announcements/notice_cn/solvea_notice_cn/notice_2-6-0"
+            ]
+          },
+          {
+            "group": "Notice English",
+            "pages": [
+              "announcements/notice_en/solvea_notice_en/notice_en_v2-6-0"
+            ]
+          },
+          {
+            "group": "Notice 日本語",
+            "pages": [
+              "announcements/notice_jp/solvea_notice_jp/notice_v2-6-0"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Academy",
+        "pages": [
+          {
+            "group": "Training 中文",
+            "pages": [
+              {
+                "group": "AI 训练师",
+                "pages": [
+                  {
+                    "group": "第二章节：让 Solvea 开始工作",
+                    "pages": [
+                      "academy/training_cn/aiTrainingCn/get_start/Purchasing",
+                      "academy/training_cn/aiTrainingCn/get_start/product_usage",
+                      "academy/training_cn/aiTrainingCn/get_start/trouble_shooting",
+                      "academy/training_cn/aiTrainingCn/get_start/invoice",
+                      "academy/training_cn/aiTrainingCn/get_start/Logistics_Inquiry",
+                      "academy/training_cn/aiTrainingCn/get_start/order_cancle",
+                      "academy/training_cn/aiTrainingCn/get_start/return",
+                      "academy/training_cn/aiTrainingCn/get_start/knowledge_management",
+                      "academy/training_cn/aiTrainingCn/get_start/SOP"
+                    ]
+                  },
+                  {
+                    "group": "第一章节：认识 Solvea",
+                    "pages": [
+                      "academy/training_cn/aiTrainingCn/what_is_solvea/product",
+                      "academy/training_cn/aiTrainingCn/what_is_solvea/features",
+                      "academy/training_cn/aiTrainingCn/what_is_solvea/how_to_create_an_agent"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Academy 中文",
+            "pages": [
+              {
+                "group": "培训教程",
+                "pages": [
+                  "academy/academy_cn/academyCn/standard-knowledge-base-courses",
+                  "academy/academy_cn/academyCn/chatflow"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Academy English",
+            "pages": [
+              "academy/academy_en/academyEn/standard-knowledge-base-courses-en-US"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

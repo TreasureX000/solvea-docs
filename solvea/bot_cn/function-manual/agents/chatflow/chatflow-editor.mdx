@@ -1,0 +1,109 @@
+---
+title: "认识Chatflow 编辑器"
+description: "创建 chatflow在进入 Chatflow 编辑器之前，首先先来创建 Chatflow。操作步骤① 进入「Agents」模块，点击「搭建智能体」。② 进入Agent创建页面，完成设置。服务方式：根据回信方式，在 Email、Livechat、Voice 中选择对应的 Agent 服务方式。Agent类别：选择 \"Chatflow\"。编辑器组成完成 Cha"
+legacyId: 33384
+legacySlug: "chatflow-editor"
+taxonomy: "bot_cn"
+category: "📋 功能使用手册 / Solvea 任务能力 / Chatflow"
+author: "Cassie Zhuang"
+date: "2025-11-13T10:10:39.000Z"
+sourceUrl: "https://www.voc.ai/cn/docs/bot/chatflow-editor"
+---
+
+# **创建 chatflow**
+
+在进入 Chatflow 编辑器之前，首先先来创建 Chatflow。
+
+## **操作步骤**
+
+① 进入「Agents」模块，点击「搭建智能体」。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-13/9466c61f-a00f-4207-bd93-62d59fe0cdda.png)
+
+② 进入Agent创建页面，完成设置。
+
+服务方式：根据回信方式，在 Email、Livechat、Voice 中选择对应的 Agent 服务方式。
+
+Agent类别：选择 "Chatflow"。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-13/9897e32b-0c2e-4d6e-941b-06b7547328db.png)
+
+# **编辑器组成**
+
+完成 Chatflow 创建之后，就会进入 Chatflow 编辑器，界面布局大致如下。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-13/45ec4e79-8050-4a9d-8243-80102124ac37.png)
+
+##
+
+## **顶部栏**
+
+顶部栏会展示 Chatflow 的名称，以及最新保存的草稿的状态。顶部栏的右侧可以进行全局操作。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-13/a72e1fc6-e485-4939-9382-24616bb06aa7.png)
+
+① 设置：可编辑 Chatflow 的名称和描述，设置回复的轮次上线。
+
+② 测试：实时验证 Chatflow 对话效果，高效完成调优。
+
+③ 历史版本：版本列表中保存了最近 5 个历史版本，支持版本预览与切换回溯。[具体说明](https://www.voc.ai/cn/docs/bot/multi-agent-history-version)
+
+④ 检查：检查清单中会显示 Chatflow 画布中没有完成的配置项，帮助定位问题完成搭建。
+
+⑤ 发布：搭建完成后即可发布当前编辑完成的 Chatflow。
+
+##
+
+## **底部栏**
+
+底部栏可以调节画布的展示与操作方式。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-13/922c041c-eee1-4add-8a02-ee3ef7c53be9.png)
+
+① 缩放：自由调节画布显示比例，可放大查看节点细节、缩小概览整体流程。
+
+② 指针模式：指针模式适用于多选、移动节点，鼠标右键用于选择节点。
+
+③ 手模式：切换后可拖动整个画布，方便在复杂流程中快速定位目标区域。
+
+④ 添加注释：支持在画布空白区域添加文字注释，可标注流程逻辑说明、节点用途等。
+
+⑤ 整理：一键自动排布画布节点布局。
+
+⑥ 自适应：自动调整画布显示比例，使所有节点显示在画面中。
+
+⑦ 导出图片：支持将当前画布流程导出为图片格式。
+
+##
+
+## **左侧栏**
+
+左侧工具栏是 Chatflow 流程搭建的“百宝箱”，在这里可以找到所有能添加到画布中的节点，包括各种类型的节点，以及系统内的工具。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-13/ba1e3cd6-a19f-4774-b352-e8be13f2a265.png)
+
+节点是 Chatflow 流程搭建的基础功能模块，每个节点对应特定的业务动作，通过拖拽组合即可构建自动化的工作流程。
+
+根据功能属性，节点分成以下四类：
+
+① **“倾听类”节点**：用于 Solvea 回复的前置准备工作，核心作用是 “精准捕捉关键信息” —— 即根据消费者的来信判断细分情况，或是提问收集相关信息。
+
+② **“输出类”节点**：用于 Solvea 回复，支持多种回复方式——即直接回复、Agent 回复以及知识回复。
+
+③ **“条件类”节点**：根据特定条件进行逻辑判断，用于实现 “分流”。
+
+④ **“工具类”节点**：流程结束的功能模块，可以选择“转人工”，或是直接“结束”对话。
+
+想要了解更多节点的配置详细指南？请点击查看：[节点全解析](https://www.voc.ai/cn/docs/bot/chatflow-nodes)
+
+###
+
+## **画布**
+
+画布是 Chatflow 流程搭建的核心区域，所有操作均在此完成。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-13/246dba42-495a-43bb-9489-39e9c4a506c7.png)
+
+详细的画布操作指南，请点击查看：[画布操作](https://www.voc.ai/cn/docs/bot/chatflow-canvus)
+
+🎵 Chatflow讲解视频：[https://www.voc.ai/cn/docs/academy/chatflow](https://www.voc.ai/cn/docs/academy/chatflow)

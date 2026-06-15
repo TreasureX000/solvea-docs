@@ -1,0 +1,183 @@
+---
+title: "Nodes Explanation"
+description: "Nodes are independent components used to create workflows. Each node corresponds to a specific business action. Next, we will explain the function and usage of each node.Listen\"Lis"
+legacyId: 33404
+legacySlug: "chatflow-node-en"
+taxonomy: "bot_en"
+category: "Guide / Task Competence / Chatflow"
+author: "Cassie Zhuang"
+date: "2025-11-14T11:36:24.000Z"
+sourceUrl: "https://www.voc.ai/docs/bot/chatflow-node-en"
+---
+
+Nodes are independent components used to create workflows. Each node corresponds to a specific business action. Next, we will explain the function and usage of each node.
+
+# **Listen**
+
+"Listening" nodes are used for preparatory work before Solvea's reply. Their core function is to "accurately capture key information" — they can either judge subdivided scenarios based on users' messages or take the initiative to ask questions to collect information required for the process, laying the foundation for subsequent links.
+
+## **Intent Classifier**
+
+The "Intent Classifier" node supports judging specific situations based on the user's message content at the current node at the start of the process or after the Agent node. Different intents will be diverted to corresponding branch processes.
+
+Example: In the troubleshooting scenario, use the "Intent Classifier" node to subdivide the situation into "physical damage" and "software problem".
+
+**Operation Steps:**
+
+① Select and add system pre-installed intents.
+
+② Add custom intents immediately: Enter the intent name, intent description, and examples in the add intent pop-up window.
+
+③ Choose whether to enable the "Combine with Context" function: When enabled, intent judgment will be based on the complete conversation context; when disabled, only the current user's message content will be used for recognition.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-14/884dde75-21be-4841-afe6-932241468afb.png)
+
+## **Information Collector**
+
+The core of the "Information Collector" node is to collect key information required for business SOPs, and automatically transfer to the next node after obtaining the information.
+
+Example: In the troubleshooting scenario, use the "Information Collector" node to ask consumers to provide product name, product model, etc.
+
+**Operation Steps:**
+
+① Configure the questioning script for collecting information.
+
+💡 This module has AI capabilities. You can add a Prompt and enter the requirements for questioning scripts in specific situations.
+
+② Select the type of information to be collected and add the required information.
+
+💡 There are two types of information: Variables and Reply Categories.
+
+\-To collect variables, add the corresponding variable fields;
+
+\-To judge reply categories, you need to enumerate the reply situations.
+
+③ Add the maximum number of questioning turns.
+
+💡 If the information is not collected after reaching the maximum number of questioning turns, it will be directly transferred to human.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-14/a2608e37-7ddb-4e10-aa7d-7859b2755105.png)
+
+##
+
+## **Order Extractor**
+
+The "Order Extractor" node is a special type of "Information Collector" node, mainly used for collecting order numbers.
+
+Example: In the troubleshooting scenario, use the "Order Extractor" node to ask consumers to provide the order number.
+
+**Operation Steps:**
+
+① Configure the questioning script for collecting correct order numbers.
+
+Add the questioning script for "order number not provided" and "order number does not exist".
+
+② Add the maximum number of questioning turns.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-14/8dbcb8ee-463f-4300-b28e-e1999664e923.png)
+
+#
+
+# Speak
+
+"Output" nodes are used for Solvea's replies, supporting multiple response methods — direct reply, Agent reply, and knowledge-based reply.
+
+## **Answer**
+
+The "Direct Reply" node supports simple reply scenarios, including Template Reply and AI Reply.
+
+\-Template Reply: Support selecting existing templates or adding new templates.
+
+\-AI Reply: Add a Prompt, and AI will automatically generate the reply content.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-14/39ec7f17-9169-491d-8b6f-c4b179f3a0a2.png)
+
+##
+
+## **Agent Reply**
+
+The "Agent Reply" node supports more complex reply scenarios.
+
+💡 The specific configuration steps are the same as those for Single Agent. Click to refer to: Building a Single Agent (Manual)
+
+⚠️ It is recommended that the PE of the Agent be as concise as possible. If the PE is very long and complex, it is recommended to split it into several nodes connected into a process.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-14/e01fd5b5-db65-43ad-9a12-51943ada86d3.png)
+
+##
+
+## **Knowledge Retrieval**
+
+The "Knowledge Retrieval" node is suitable for simple scenarios where knowledge is used for replies.
+
+💡 The "Knowledge Retrieval" node will also judge whether the problem is solved based on the consumer's subsequent messages and transfer to different subsequent processes.
+
+**Operation Steps:**
+
+① Add a Prompt.
+
+② Set the knowledge scope.
+
+③ Set the maximum number of reply turns.
+
+💡 There is no need to emphasize transferring to human when knowledge is insufficient in the Prompt; the logic has been configured in the node.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-14/befcbea7-3df5-4544-b173-0c7c5aaebe5f.png)
+
+# **Logic**
+
+## **IF/ELSE Node**
+
+The "Condition Node" performs logical judgments by judging variable states to achieve "diversion".
+
+① Add IF Condition: Select the target judgment variable, match the corresponding judgment operator, enter the specific judgment value, and complete the basic condition configuration.
+
+② Add ELIF Condition.
+
+💡 The difference between the "IF/ELSE Node" and the "Information Collector Node" is that it only makes judgments and does not ask questions.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-14/86528985-c4c4-449d-8f5c-95ca30859e59.png)
+
+# **Finish Tool**
+
+"Tool" nodes are functional modules for process termination, which can choose to "transfer to human" or directly "end" the conversation.
+
+## **Handoff**
+
+The "Handoff" node will transfer the conversation to human and output the specified script.
+
+There are three "Handoff" methods to choose from:
+
+\-Template Reply Handoff: Select or add a template.
+
+\-AI Reply Handoff: Add a Prompt, and AI will automatically generate the reply content.
+
+\-Direct Handoff.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-14/9c8c5741-ef19-4c3f-adfd-f0dceea5a905.png)
+
+##
+
+## **Finish**
+
+Adding a "Finish" node will end the conversation.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-14/3b7a0756-c840-45cf-9d8f-82774783a1a6.png)
+
+#
+
+# **Tools**
+
+Tools in the system can also be added in the form of nodes.
+
+**Operation Steps:**
+
+① Add fields as tool Input Variable (support adding variables or custom values).
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-14/2f8fd491-7c31-45de-9aba-4ecaf1a9020b.png)
+
+② Configure whether to use the status mapping set in the tool as the transfer condition, that is, the condition can be judged according to the tool's status mapping.
+
+③ Connect the tool node to the condition node to make the next transfer based on the tool's output parameter conditions.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-11-14/32879a9a-b400-4bb2-917d-dc95ff275677.png)

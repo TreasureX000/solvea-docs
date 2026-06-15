@@ -1,0 +1,95 @@
+---
+title: "【V2.16.0】Launch of \"ShipmentTracking\" Tool & Upgrade of Helpdesk: Improvements in Efficiency & Experience"
+description: "🎉Version 2.16.0 Upgrade🎉In this release, agent configuration adds a new logistics tracking tool, and the Helpdesk also sees a dual improvement in efficiency & experience.「ShipmentT"
+legacyId: 33314
+legacySlug: "V2.16.0-en-US"
+taxonomy: "log_en"
+category: "Solvea"
+author: "Jia Le Li"
+date: "2025-10-17T09:42:15.000Z"
+sourceUrl: "https://www.voc.ai/docs/log/V2.16.0-en-US"
+---
+
+# **🎉Version 2.16.0 Upgrade🎉**
+
+In this release, agent configuration adds a new logistics tracking tool, and the Helpdesk also sees a dual improvement in efficiency & experience.
+
+# 「ShipmentTracking」 tool is now online.
+
+The new logistics tracking tool **"ShippingTracking"** is online, solving the logistics tracking problem at once!
+
+**Previously:** 17 Track logistics tracking tool often encountered timeouts, failing to return results.
+
+**Now:** The newly launched tool optimizes query logic, supplements carrier numbers, and can quickly return logistics results, making logistics inquiry more efficient.
+
+👉 Operating instructions: [https://www.voc.ai/docs/bot/shipment-tracking-en-US](https://www.voc.ai/docs/bot/shipment-tracking-en-US)
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-10-17/125f9bc7-6904-4116-b8cc-d78bc002aa91.png)
+
+# **Helpdesk Upgrade (Gray Stage)**
+
+This issue of the Helpdesk upgrade focuses on "functional practicality, lightweight interaction, precise logic," with the following core highlights:
+
+## **🌟 New heavyweight feature: covering core needs in multiple scenarios**
+
+**① Logistics tracking number jumps to logistics trajectory:** New logistics tracking numbers from Amazon platform orders can be clicked as links. When users click, the system will automatically jump to the logistics detail page, directly displaying the package's logistics trajectory, and showing the official query link. Users do not need to manually copy the tracking number to the browser for queries, shortening the logistics information retrieval path and improving operational convenience.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-10-16/0963648f-91cb-47c1-af75-bfa0d9a5ba53.png)
+
+**② Upgrade to automatic order distribution mode:** Achieve automated and fair distribution of all tickets (new + existing), enhancing team collaboration efficiency.
+
+「Before」 Only automatic assignment rules are applied to newly entered tickets in the system.
+
+「After」 supports automatic assignment rules for existing tickets in the current system.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-10-16/b8a71297-8e97-469b-ad2e-fbf2cfd7dfae.png)
+
+**③** **Brand field full-link support:** **New "brand field" full-scenario functional coverage**, realizing unified management and association of brand information, facilitating the processing of work orders and statistical data by brand classification, and adapting to the needs of multi-brand operation scenarios. Specifically includes 3 steps:
+
+A. **Add brand field section** : When authorizing third-party channels (such as e-commerce platforms, after-sales tools) on the integration page, add an optional "brand" field to support entering single or multiple brand names;
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-10-16/80fb32ab-c388-443d-9eba-1d6fee401efe.png)
+
+**B. Brand Field Maintenance Section:** In the authorized account details page, add a "Brand Field Editing Entry" to support users in subsequently modifying, adding, or deleting the filled brand information.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-10-16/1b1829e4-02f8-47b1-b3d8-d87ce1ca154f.png)
+
+**C. Ticket and View Section :**
+
+a. The system automatically matches brand information by associating the "message channel" and "after-sales email" of the tickets, prominently displaying the brand field on the tickets details page;
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-10-16/4698b20e-15d8-42f7-ad52-a7f56bf5fb05.png)
+
+b. List view, card view add "brand" filtering conditions and search box, support quick filtering of target work orders by brand;
+
+「Card view」
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-10-16/51ef3647-9d4c-429b-a351-4aa5de2d8667.png)
+
+「List view」
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-10-16/5829ea5e-23be-455c-b257-4d62e36e3b52.png)
+
+c. The reply box supports manual replacement of brand variables.
+
+##
+
+## **✨ Interactive Optimization: Easier Operation**
+
+**① List pagination cache function:** In list mode, when the user selects the pagination number (such as 10 items / 20 items / 50 items / page), the system will automatically cache this setting; when switching views, switching tickets, or refreshing the current page, the pagination number will remain the same as the last selection, without the need to reset. Reduce repetitive operations, adapt to user habits, and enhance the smoothness of browsing the list.
+
+**② Internote details support context jump:** Added "Remark details positioning function", users can select a single remark when clicking on the details of the remark on the ticket details page. The system will directly jump to its specific location in the ticket context (such as conversation records, operation logs) based on the associated time/scene of the remark, without the need to manually scroll to find it.
+
+**③ View Permission Classification Display:** Adjust the view management interface, divide the "Public Views" (visible to all authorized users) and "Private Views" (visible only to the creator) for column display, add clear classification labels; support quick filtering by "Public / Private". Clearly distinguish different permission view resources, avoid confusion in the view list, and facilitate quick targeting of the desired view.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-10-16/1fc3b416-e5f1-4f2e-b604-618744dcd2a8.png)
+
+##
+
+## **🛠️ Logic Advancement: Experience More Precision**
+
+**① New restriction on repeated sending:** Introducing the "Short Time Repeat Sending Interception Rule for Single Tickets," the system will impose a 20-second cooldown period on individual tickets, prohibiting the repeated sending of emails during this period. This is to prevent customer disturbance caused by repeated sending and enhance the effectiveness of notification delivery.
+
+**② AI Polishing Function Upgrade:** Based on the user's original input content, optimize the expression tone and sentence structure to make it more in line with daily communication habits. Reduce customer understanding costs and enhance communication friendliness.
+
+**③ View Recognition Logic Optimization:** Iterate on the work order recognition rules for various views within the system to enhance the accuracy of field extraction and display.

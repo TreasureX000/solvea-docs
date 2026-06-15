@@ -1,0 +1,45 @@
+---
+title: "Configure the output parameters"
+description: "The output configuration supports two methods: \"manual configuration\" and \"auto-generation\". Configure the output manuallyIn the 「output parameters」， add the following information:"
+legacyId: 33066
+legacySlug: "output_parameter-en-US"
+taxonomy: "bot_en"
+category: "Guide / Task Competence / Tool"
+author: "Cassie Zhuang"
+date: "2025-08-10T13:52:17.000Z"
+sourceUrl: "https://www.voc.ai/docs/bot/output_parameter-en-US"
+---
+
+The output configuration supports two methods: "manual configuration" and "auto-generation".
+
+# Configure the output manually
+
+In the **「output parameters」，** add the following information:
+
+Parameter Name\*: Output parameter field name
+
+Parameter Description: Meaning of the field for this parameter input
+
+Type of parameter\*: Defines the field type of this parameter.
+
+Visible \*: Select "Whether the large model is visible (\*Required)
+
+⚠️ Attention: When the parent parameter type is Array, the child parameter cannot be set to Array type.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-05/9741740e-b056-40f1-9d0b-5ed79e3ebe4e.png)
+
+# **Auto-generated output**
+
+① Click "Auto-generate" to enter the auto-generate output process.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-05/44941e75-6fee-4dc7-ac26-fad8d0663150.png)
+
+② Fill in the parameter values for the input.
+
+③ Click "Start Generation" to automatically generate the output.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-05/5a929d0d-8445-442c-b18a-d0e7d5c5c7ec.png) 💡
+
+💡 Generation principle: The system will call the interface based on the input parameter values filled in, obtain the field names, field types, and field structures from the returned results, and automatically populate them in the "output parameters".
+
+⚠️ Attention: If you perform the operation of automatically generating output parameters multiple times, the newly generated results will overwrite the existing output parameters.

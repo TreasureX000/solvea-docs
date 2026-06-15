@@ -1,0 +1,51 @@
+---
+title: "What is a variable"
+description: "What is a variableVariables refer to key information fields automatically identified and extracted from user messages, also supporting manual additions by users. The presence of va"
+legacyId: 33064
+legacySlug: "variable-definition-en-US"
+taxonomy: "bot_en"
+category: "Guide / Task Competence / Variables"
+author: "Cassie Zhuang"
+date: "2025-08-10T13:22:50.000Z"
+sourceUrl: "https://www.voc.ai/docs/bot/variable-definition-en-US"
+---
+
+# **What is a variable**
+
+**Variables refer to key information fields automatically identified and extracted from user messages, also supporting manual additions by users.** The presence of variables enables Solvea to extract key information more accurately, avoiding omissions of customer information.
+
+#
+
+# Common Business Scenarios
+
+**Simplify the resolution process of complex scenarios:** By introducing variables, users can more efficiently handle complex business scenarios in Single Agent, reducing the complexity of Multi Agent configuration and repetitive classification operations, and improving the overall accuracy and maintainability of the process.
+
+**For example:** In the past, when facing the troubleshooting needs of products with multiple categories and models, it was usually necessary to use intent, strategy, configuration classifiers, and other methods to split user issues into different agents for separate handling. Now, users can achieve precise matching in a Single Agent through variables, without the need for complex process branching, to achieve a more efficient and controllable delivery experience.
+
+**Cross-system data automatic synchronization:** By using preset variables to achieve seamless circulation of information across multiple systems, Solvea can directly access synchronized data to execute processes, eliminating redundant information collection and enhancing processing efficiency.
+
+**For example:** In some customer ticketing systems, the system can automatically retrieve relevant customer information (such as order number). If these details are set as system variables, when the ticket process is handed over to Solvea, you only need to reference the corresponding variable name, and Solvea can automatically retrieve that variable.
+
+**Ensuring Consistency of Multi-Node Information (Especially Evident in Multi-Agent):**  By establishing information anchors through global unique identifiers (variables), Solvea can stably track core data in the multi-step processing of complex workflows, avoiding the risk of information misalignment during cross-node circulation.
+
+**For example:** When a Multi Agent involves multiple Agents, it may lead to confusion in the transmission of key information due to excessive processes. If key information is set as a variable (such as an order number), the variable acts as a fixed unique ID. When switching between different Agents, Solvea can accurately extract the value of that variable simply by mentioning it.
+
+# **Variable extraction method**
+
+When extracting variable values from consumer letters, Solvea will process them sequentially through three steps: engineering extraction, keyword matching, and intelligent retrieval. You can choose whether to enable "intelligent retrieval" as needed. The following is a detailed flowchart explanation.
+
+**Data automatically syncs** : Automatically sync data from additional information outside of incoming messages.
+
+**Keyword Matching** : Matching variable values based on keywords from consumer letters.
+
+**Intelligent Extraction** : Solvea understands the definition of variables and intelligently extracts variable values from consumer letters.
+
+# ![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-07/0b5c1922-6c40-4989-adf5-a12517ff6a6c.jpg)
+
+#
+
+# **Variable Application Method**
+
+Solvea will first extract variable values from consumer letters and match the content in the knowledge base with the same variable values. Then, Solvea will generate a reply based on the matched knowledge and send it to the consumer.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-07/f12a00bc-f391-458d-8d5e-83b6cfe67fc0.png)

@@ -1,0 +1,153 @@
+---
+title: "IMAP/SMTP 授权"
+description: "常用邮箱获取授权码💡 授权邮箱较复杂(邮件服务商要求)，不同邮箱需要用到邮箱的授权密码或者是应用密码，而不是简单的填写账号密码。QQ邮箱① QQ邮箱首先要开启 IMAP 服务，开启 IMAP 功能必须先完成身份校验。② 其次要申请客户端授权码，点击相关链接 查看获得授权码的方法。STEP 1：在【设置 > 账户 > POPO/IMAP/SMTP服务 > 开启"
+legacyId: 33188
+legacySlug: "integration_email_imap_smtp"
+taxonomy: "bot_cn"
+category: "📋 功能使用手册 / Solvea 任务能力 / 集成 / 集成的操作说明 / Email集成"
+author: "Jia Le Li"
+date: "2025-09-12T06:57:28.000Z"
+sourceUrl: "https://www.voc.ai/cn/docs/bot/integration_email_imap_smtp"
+---
+
+# **常用邮箱获取授权码**
+
+💡 授权邮箱较复杂(邮件服务商要求)，不同邮箱需要用到邮箱的授权密码或者是应用密码，而不是简单的填写账号密码。
+
+## **QQ邮箱**
+
+**①** QQ邮箱首先要开启 IMAP 服务，开启 IMAP 功能必须先完成身份校验。
+
+**②** 其次要申请客户端授权码，点击相关链接 查看获得授权码的方法。
+
+STEP 1：在【设置 > 账户 > POPO/IMAP/SMTP服务 > 开启IMAP服务】 验证完成后，复制/记录 授权码。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-12/89806ed3-b478-4bdf-a955-a8d47c956e69.png)
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-12/abedbe5f-1461-4509-bfb3-a697f096c7a7.png)
+
+STEP 2：发送短信校验手机号，点击我已发送。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-12/293901cf-c67b-4d3f-abc8-f0215da9b7f2.png)
+
+STEP 3：复制邮箱授权码。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-12/73389c29-a38f-4d29-81a8-071cf907fe47.png)
+
+STEP 4：将复制的授权码切换到Shulex系统【绑定邮箱】页面，输入邮箱号和对应的授权码，点击下一步，收件配置操作完成。
+
+IMAP服务器：imap.qq.com、加密：SSL、端口：993（端口会自动显示）
+
+SMTP服务器：smtp.qq.com、加密：SSL、端口：465（端口会自动显示）
+
+## **腾讯企业邮箱**
+
+📒 腾讯邮箱首先要开启 IMAP 服务。
+
+STEP 1：在【设置 > 收发信设置 >点击开启IMAP/SMTP服务】。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-12/ea0da85b-c6aa-434d-8269-37077925b751.png)
+
+STEP 2：将复制的授权码切换到Shulex系统【绑定邮箱】页面，输入邮箱号和对应的授权码，点击下一步，收件配置操作完成。
+
+接收服务器：imap.exmail.qq.com(使用SSL，端口号993)
+
+发送服务器：smtp.exmail.qq.com(使用SSL，端口号465)
+
+## **网易个人邮箱(163、126邮箱)**
+
+📒 网易163、126邮箱首先需要开启IMAP授权码服务，点击[相关链接](https://help.mail.163.com/faqDetail.do?code=d7a5dc8471cd0c0e8b4b8f4f8e49998b374173cfe9171305fa1ce630d7f67ac2a5feb28b66796d3b)查看如何开启授权码。
+
+STEP 1：在【设置 > POP3/SMTP/IMAP > 开始IMAP服务 】 验证完成后，复制/记录 授权码。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-12/80b7a8d2-2230-408e-bb6a-4590d437fdfb.png)
+
+STEP 2：会弹出账号安全提示，点击“继续开启”即可。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-12/dc24c727-5e32-48b3-bb06-7563bfa7a0b5.png)
+
+STEP 3：安全验证，需要发短信验证码。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-12/ce603dbb-8c5d-4b52-83f7-f2a09a4fb079.png)
+
+STEP 4：发送验证码之后复制授权码。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-12/68668f68-a951-4c12-ba00-05dfe24087ba.png)
+
+STEP 5：将复制的授权码切换到Shulex系统【绑定邮箱】页面，输入邮箱号和对应的授权码，点击下一步，收件配置操作完成。
+
+163邮箱：
+
+IMAP服务器：imap.163.com、加密：SSL、端口：993（端口会自动显示）；
+
+SMTP服务器：smtp.163.com、加密：SSL、端口：465（端口会自动显示）
+
+126邮箱：
+
+IMAP服务器：imap.126.com、加密：SSL、端口：993（端口会自动显示）；
+
+SMTP服务器：smtp.126.com、加密：SSL、端口：465（端口会自动显示）
+
+## **网易企业邮箱(免费版)**
+
+① 密码：直接使用登录密码，无需使用授权码。
+
+② 高级设置：
+
+收信服务器：imap.ym.163.com , SSL/TLS , 993
+
+发信服务器：smtp.ym.163.com, SSL/TLS, 465
+
+⚠️ 如使用这种方式无法登录，请联系邮箱服务商客服人员。
+
+## **5\. 网易企业邮箱(付费版)**
+
+STEP 1：在【设置 -> 客户端设置 -> 生成授权密码】
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-12/630c0e09-68db-453d-a50f-6853eeafcddd.png)
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-12/bdc24115-3dcf-443b-8928-c9519b6855bd.png)
+
+STEP 2：客户端名称填写Shulex -> 点击 “确定” 按钮复制授权密码。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-12/7f11cbb4-ce6c-429c-b7e4-b7429df212fc.png)
+
+STEP 3：将复制的授权码切换到Shulex系统【绑定邮箱】页面，输入邮箱号和对应的授权码，点击下一步，收件配置操作完成。
+
+收信服务器：imap.qiye.163.com , SSL/TLS , 端口993
+
+发信服务器：smtp.qiye.163.com , SSL/TLS , 端口465
+
+## **新浪邮箱，sina.cn\\sina.com**
+
+📒 新浪邮箱开启IMAP授权码服务，点击 [相关链接](https://help.sina.com.cn/comquestiondetail/view/1566/)查看如何开启授权码。
+
+STEP 1：在【设置 > 客户端POP/IMAP/SMTP > IMAP4服务/SMTP服务】 服务状态选择 开启 > 验证完成后，复制/记录 授权码。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-12/bce9d438-08ec-4324-b9f0-b5f887475177.png)
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-12/ee1c5ebe-428d-4aa8-b55f-af38351d62e8.png)
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-12/51c9fc67-9a03-4e81-801c-a29f621c4efa.png)
+
+STEP 2：将复制的授权码切换到Shulex系统【绑定邮箱】页面，输入邮箱号和对应的授权码，点击下一步，收件配置操作完成.
+
+IMAP服务器：imap.sina.com；加密：SSL、端口：993（端口会自动显示）；
+
+SMTP服务器：smtp.sina.com；加密：SSL、端口：465（端口会自动显示）；
+
+## **阿里邮箱**
+
+① 阿里邮箱授权码就是邮箱密码，在授权操作中填写密码即可。
+
+② 如果是企业邮箱，需要开启IMAP服务，登录阿里邮箱后台或者点击相关链接。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-12/84906be8-668d-4b37-ae23-aa0c43e487c9.png)
+
+**③** 输入邮箱号和对应的授权码，还需要输入IMAP服务器点击授权，收件配置操作完成。
+
+阿里邮箱服务器：
+
+接收服务器：imap.mxhichina.com 加密：SSL、端口：993（端口会自动显示）；
+
+发送服务器：smtp.mxhichina.com 加密：TLS、端口：465（端口会自动显示）

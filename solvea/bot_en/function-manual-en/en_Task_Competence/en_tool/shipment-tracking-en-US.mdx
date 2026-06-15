@@ -1,0 +1,73 @@
+---
+title: "Attachment: ShipmentTracking Tool User Guide"
+description: "The newly launched logistics tracking tool \"ShipmentTracking\" can quickly return logistics results, solving the issues of the old version logistics inquiry tool \"Logistics_Inquiry\""
+legacyId: 33313
+legacySlug: "shipment-tracking-en-US"
+taxonomy: "bot_en"
+category: "Guide / Task Competence / Tool"
+author: "Cassie Zhuang"
+date: "2025-10-17T09:32:59.000Z"
+sourceUrl: "https://www.voc.ai/docs/bot/shipment-tracking-en-US"
+---
+
+The newly launched logistics tracking tool **"ShipmentTracking"** can quickly return logistics results, solving the issues of the old version logistics inquiry tool **"Logistics\_Inquiry"** timing out and not returning results in one go.
+
+✅ Support single tracking number query.
+
+✅ Support batch query of multiple tracking numbers.
+
+✅ Return results quickly and accurately.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-10-17/fd4cd204-6612-4b84-9963-47ff1d528037.png)
+
+**"Logistics Inquiry" tool** Unable to find logistics details, the core reason is that the tracking numbers of many carriers are pure numbers, making it difficult for 17Track to obtain data.
+
+**"ShipmentTracking" tool** enhances the success rate of 17Track search results significantly by specifying the logistics carrier within a clear scope.
+
+#
+
+# Operation Steps
+
+① Confirm all logistics carriers.
+
+For example: Logistics carriers include FedEx, UPS.
+
+② In the **17 Track carrier ID list**, search to obtain all **Carrier IDs**.
+
+👉 Click to view: [17Track Carrier Code List](https://docs.dingtalk.com/i/nodes/dpYLaezmVN4kAr50Fgovx2PX8rMqPxX6?iframeQuery=entrance%3Ddata%26sheetId%3DhERWDMS%26viewId%3DqvGDAH2) or [17Track Official Carrier Search](https://res.17track.net/asset/carrier/info/apicarrier.all.json)
+
+⚠️ Not all logistics carriers require an ID. Carriers with purely numerical tracking numbers must obtain an ID.
+
+For example: FedEx and UPS tracking numbers are all digits, so they both require obtaining a Carrier ID. FedEx: 100003; UPS: 100002.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-10-17/33987528-00a1-4735-b35f-7446af030d72.png)
+
+③ In the input configuration of the tool, fill in all **Carrier IDs**, separated by a comma "," between multiple IDs.
+
+For example: Enter "100003, 100002" in the input box.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-10-17/2556dcd8-9f3f-4065-be36-d46a3b96738d.png)
+
+④ Completed state mapping configuration, and save.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-10-17/b4064963-cc62-4ee3-a01d-b02dac4917c3.png)
+
+# **FAQ**
+
+**Q1: I used to use** **the "Logistics\_Inquiry" tool, and I want to switch to the "ShipmentTracking" tool. Can I directly move the original states mapping over?**
+
+A1: Please note that the output parameters of the two tools are not the same and require reconfiguration of the state mapping.
+
+**Q2: Do I need to add each Carrier ID to the input parameter for all 20+ logistics carriers?**
+
+A2: You don't necessarily need to add all of them.
+
+\- Adding everything is just the safest way, not mandatory.
+
+\- Just add the corresponding Carrier ID for the carrier with the "Logistics Query Issue".
+
+\- If the carrier's tracking number is all numbers, there may be issues when using 17 Track to search, it is recommended to add this type of Carrier ID.
+
+**Q3: Why can't results be found when using the "ShipmentTracking" tool?**
+
+A3: The upper limit for single logistics queries is 20 requests per second. If you enter many CarrierIDs and at the same time query logistics details for multiple tracking numbers, it may exceed the limit and result in no results being found.

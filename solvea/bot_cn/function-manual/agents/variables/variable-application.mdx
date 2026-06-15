@@ -1,0 +1,99 @@
+---
+title: "变量的应用"
+description: "在策略中应用你可以在策略中运用变量配置条件，Solvea执行任务会更加准确。举例：假设你需要设置规则 - 亚马逊订单转人工，就可以在配置条件时引用变量「Platform」并选择Amazon平台。高阶用法你也可以将metadata中的字段定义为自定义变量，并运用在策略配置中。举例：假如你需要区分不同轮次的回复情况，可以将metadata中的\"__agent_t"
+legacyId: 33051
+legacySlug: "variable-application"
+taxonomy: "bot_cn"
+category: "📋 功能使用手册 / Solvea 任务能力 / 变量"
+author: "Cassie Zhuang"
+date: "2025-08-07T10:44:10.000Z"
+sourceUrl: "https://www.voc.ai/cn/docs/bot/variable-application"
+---
+
+# **在策略中应用**
+
+你可以在策略中运用变量配置条件，Solvea执行任务会更加准确。
+
+举例：假设你需要设置规则 - 亚马逊订单转人工，就可以在配置条件时引用变量「Platform」并选择Amazon平台。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-07/5de8c4ff-fd33-4f63-9fe8-64e44ca6b595.png)
+
+**高阶用法**
+
+你也可以将metadata中的字段定义为自定义变量，并运用在策略配置中。
+
+举例：假如你需要区分不同轮次的回复情况，可以将metadata中的"\_\_agent\_turn"设置为自定义变量（无需启用自动提取），并运用于策略配置中。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-14/203da133-1784-41bd-894d-c6c429d8a269.png)
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-14/d340d54a-8e12-4ad6-bc0f-6c477dbf1da8.png)
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-14/134b7976-fb98-4d71-97ba-4e564d3df295.png)
+
+#
+
+# **在Single Agent中应用**
+
+你只需要在Prompt中添加变量名，Solvea 即可理解变量含义、获取变量值。
+
+## **操作步骤：**
+
+输入“/”召唤出变量添加列表
+
+选择变量，即可添加变量到PE中。
+
+🌰 举例：假设你需要在PE中使用OrderNumber变量，则不需要额外解释什么是订单号，只需要引用变量名「OrderNumber」，Solvea即可提取订单号。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-07/938987ea-6360-4eb1-904f-b81d19794e00.png)
+
+#
+
+# **在知识中心应用**
+
+变量也可以运用在知识管理中。为知识文件夹匹配上对应的变量，有助于提高来信对应相关知识的优先级，Solvea 召回知识会更加精准。你可以将匹配成功的变量值简单理解为自动打在知识文件夹上的标签。
+
+⚠️ 目前支持在文件夹中应用的变量仅包括 **Category** 和**自定义变量**。
+
+**匹配原理：**当文件夹名称与 Category 或自定义变量中的某个值一致时，即可自动匹配该变量。
+
+**知识管理Tips：**建议通过品牌、品类、产品型号的维度管理知识，并且知识文件夹的名称尽量和变量值保持一致。
+
+**详细说明：** [https://www.voc.ai/cn/docs/bot/variable-application-examples](https://www.voc.ai/cn/docs/bot/variable-application-examples)
+
+🌰 举例：若文件夹名为“耳机”，而 Category 中存在“耳机”这一变量值，该文件夹就会自动打上“耳机”标签。当顾客来信中提及耳机问题时，系统将优先召回该文件夹内容。
+
+## **操作步骤**
+
+**更新已有的文件夹**
+
+点击「更新文件夹变量」就可以开始为已有的文件夹匹配上变量。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-07/6fbd9423-1722-4052-abb3-6a36c925a1b4.png)
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-07/711b33a0-a871-4c56-ad20-33604bb0f2c7.png)
+
+**新建文件夹**
+
+新建文件夹时会自动匹配上变量。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-07/ff518f0d-d389-4295-a319-1068628141a0.png)
+
+## **最终效果**
+
+与变量匹配成功的文件夹会带上标注，代表这个文件夹的知识可以精准被召回。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-07/d8b587f3-b609-408b-8c5e-c4ea474dd110.png)
+
+# **在模版中应用**
+
+您只需要在模版中添加变量名，Solvea会在回复时自动替换为提取到的变量值。
+
+🌰 举例：若您希望将称呼“customer”替换为顾客的姓名，只需在模板中使用变量「CustomerName」，Solvea 会在实际回复中自动替换为提取到的顾客名字。
+
+## **操作步骤**
+
+输入“/”召唤出变量添加列表
+
+选择所需变量，即可添加到模版中。
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-07/82b889b1-4687-4582-a9c4-9efd7daaeb13.png)

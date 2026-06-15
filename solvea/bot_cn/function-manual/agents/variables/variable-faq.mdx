@@ -1,0 +1,57 @@
+---
+title: "常见问题"
+description: "变量在策略中的使用Q1: 之前在策略中的配置的条件还生效吗？需不需要换成新的变量？之前在策略中配置的条件依旧生效，不需要换成新的变量。💡说明：之前在策略中配置的条件若是在添加列表中移除，在命名上会带上\"__\"前缀，例如\"__subject\"Q2: 我想配置的条件在列表中被移除了，我该怎么添加？可以通过添加自定义字段的方式添加变量，再把变量配置在策略中。具体步"
+legacyId: 33076
+legacySlug: "variable-faq"
+taxonomy: "bot_cn"
+category: "📋 功能使用手册 / Solvea 任务能力 / 变量"
+author: "Cassie Zhuang"
+date: "2025-08-14T07:21:14.000Z"
+sourceUrl: "https://www.voc.ai/cn/docs/bot/variable-faq"
+---
+
+# **变量在策略中的使用**
+
+## **Q1: 之前在策略中的配置的条件还生效吗？需不需要换成新的变量？**
+
+之前在策略中配置的条件依旧生效，不需要换成新的变量。
+
+💡说明：之前在策略中配置的条件若是在添加列表中移除，在命名上会带上"\_\_"前缀，例如"\_\_subject"
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-14/9e175858-8388-41ac-b607-6287bdd3c7f1.png)
+
+## **Q2: 我想配置的条件在列表中被移除了，我该怎么添加？**
+
+可以通过添加自定义字段的方式添加变量，再把变量配置在策略中。
+
+**具体步骤：**
+
+① 在metadata中找到具体字段
+
+② 将该字段定义为自定义变量
+
+③ 在策略中运用自定义变量
+
+举例：假如你需运用“bot\_id”配置策略，但是发现列表里找不到了，你可以执行一下操作：
+
+① 在metadata中找到“bot\_id”字段
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-14/c116bc97-6d91-443b-8369-5c8106316888.png)
+
+② 自定义"\_\_bot\_id"变量
+
+⚠️为了防止出错，自定义变量的名称和metadata中的字段名需要完全一致，例如："\_\_bot\_id"。
+
+命名规则：大小写，"\_"，可以忽略；空格，"-"，不能忽略，例如："bot\_id", "BotId"也可以生效
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-14/f7d5efa7-9937-4348-8381-f008a39810f9.png)
+
+③ 在策略中运用"bot\_id"变量
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-08-14/80781cd7-df7d-4f77-8660-bff54efe0db4.png)
+
+## **Q3: “CustomerEmail”和“来信邮箱”有什么区别？**
+
+新增策略条件请使用“CustomerEmail”。
+
+若之前配置的条件使用了“来信邮箱（IncomingEmail) ”，就保持原状。

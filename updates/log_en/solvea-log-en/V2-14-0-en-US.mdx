@@ -1,0 +1,129 @@
+---
+title: "【V2.14.0】Integration Capability Upgrade、Language Recognition Enhancement、PDF Recognition Feature Launched、Image Reading Optimization、Amazon Product Knowledge Sync Enhancement、New Ticket View Upgrade、New Email Snoozed Feature、Ticket Report Optimization"
+description: "🎉Version 2.14.0 Version Upgrade🎉Significant improvements have been made in the three core capabilities of integration, tasks, and learning. At the same time, the work order system "
+legacyId: 33200
+legacySlug: "V2.14.0-en-US"
+taxonomy: "log_en"
+category: "Solvea"
+author: "Cassie Zhuang"
+date: "2025-09-19T06:17:02.000Z"
+sourceUrl: "https://www.voc.ai/docs/log/V2.14.0-en-US"
+---
+
+# **🎉Version 2.14.0 Version Upgrade🎉**
+
+Significant improvements have been made in the three core capabilities of integration, tasks, and learning. At the same time, the work order system has also undergone multiple functional optimizations and iterations, laying a solid foundation for the upcoming official launch.
+
+# **Solvea Integration Capability Upgrade**
+
+## **1\. 'Email Integration' adds 'Configure Email Signature' feature**
+
+When authorizing an email account on the integrated page, in the "Function Configuration" area, add the **"Configure Email Signature"** feature. Support for setting personalized signatures including text content, line break formats, special symbols, and more.
+
+Once the signature configuration is completed and saved, when using the authorized email to send new emails or reply to emails, the signature will be automatically inserted into the input box. Meeting diverse signature needs to enhance office efficiency.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-19/07a03f83-3b90-4b28-92ea-12da36825000.png)
+
+💡 Note that every time you modify or delete a signature, you need to refresh the page for the changes to take effect.
+
+## **2 E-commerce platform "Amazon Integration" now supports integration with Amazon's Ireland (IE) site.**
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-19/f97bf3d2-f414-44e9-ae9a-0fc3725512f9.png)
+
+# **Solvea Task Capability Upgrade**
+
+## **1 Language Recognition Effect Significantly Upgraded**
+
+This time the language recognition ability is optimized, which can accurately identify the language of the customer's incoming letter, solving the various difficulties of inaccurate language recognition in the past, and greatly improving the accuracy of Agent replies.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-19/262c4db0-3fb1-4e54-a5dc-b7f4c25d193e.png)
+
+## **2 PDF recognition capabilities launched**
+
+AI now supports extracting information from PDF attachments, further enhancing multimodal recognition capabilities. ⚠️ Currently, only support extracting information from the first page of the PDF.
+
+## **3 Image Reading Capability Optimization**
+
+Optimized image loading speed, resolved timeout issues with large images when requesting large models.
+
+# **Solvea Learning Ability Upgrade**
+
+## **1 Amazon Integrated Product Knowledge Synchronization Capability Online**
+
+The product knowledge of the Amazon store can also be synchronized in one click through integration, improving the stability and timeliness of knowledge acquisition. 💡 Refer to the specific operation steps for Shopify store product knowledge synchronization. [Operation Guide](https://www.voc.ai/docs/bot/shopify-product-sync-en-US)
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-19/c79c7a52-52ad-497f-9635-8ea6f4863993.png)
+
+The successfully imported product knowledge can be viewed in "Product" - "Amazon" or in the specified folder.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-19/db8e5ab8-86fd-4f4c-9021-afa13a43d619.png)
+
+# The Desk function update (gray stage).
+
+## 1 New view upgrade
+
+The **"All" view** supports collapsing and can filter work orders that have not been assigned yet. Achieve convenient viewing and efficient distribution of work order status, improving processing efficiency.
+
+New "My tickets" view, supports convenient management of personal responsible work orders (including Snoozed) through status filtering.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-19/57e5c783-1565-4100-821b-173d0a6ddb21.png)
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-19/f859b159-37c8-4fb2-b51a-68da782db181.png)
+
+## 2 Add email "Snoozed (later processing)" function
+
+New "Snoozed" feature added, covering various scenarios where emails need to be dealt with later, accurately matching actual work needs:
+
+1.  Reminder emails for follow-up;
+2.  Unresolved transactional emails;
+3.  Customer follow-ups and collaborative work emails that need repeated attention
+
+**「User Guide」**
+
+**How to Set Snoozed?**
+
+The **Snoozed** feature is only available for tickets with the status **"In Progress"** or **"Pending"**.
+
+On the **ticket detail page**, you will find the **⏰ icon** next to the assignee's name. Click the icon to set a Snoozed reminder.
+
+1.  Snoozed time can be set **with hourly precision**, allowing flexible follow-up scheduling to suit different tasks.
+2.  You can also **add a remark** while setting the Snoozed reminder.
+3.  Both the **Snoozed status** and the **remark** are **visible to all team members**, helping ensure key follow-up points are clearly recorded and nothing is missed.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-19/ecc58497-59b1-4fc1-9748-e2ca2b0cf639.png)
+
+**How is Snoozed displayed after being set? How to modify a Snoozed setting?**
+
+After completing the Snoozed setting, the interface will display a dedicated prompt icon to visually remind you of pending emails.
+
+Snoozed icon: You can see the relevant tickets marked as Snoozed in "My Tickets".
+
+Snooze again: Click the "⏰" icon to snooze again.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-19/eb3dd9ba-735e-4f2c-9de6-d6596da0ceb4.png)
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-19/00aefabb-a98b-45ad-8d69-f8eb6e979b54.png)
+
+**How do I cancel Snoozed?**
+
+In the following scenarios, support for removing the Snoozed label on the work order is available.
+
+1.  Reply to the work order.
+2.  Mark the work order as resolved.
+3.  Manually remove Snoozed.
+
+## 3 Optimize the report exported from "Work Order Messages".
+
+In the new report, the system will automatically calculate the time of the first email, the difference in first response time, the time of the last reply, and the ticket resolution time. It also supports exporting image links in the note content.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-09-19/5fbdca2b-52db-488a-910d-0832597aadc5.png)
+
+## **4 Other optimizations**
+
+4.1 When AI calls Finish Agent, the ticket status will automatically change to "Resolved".
+
+4.2 Before the work order is passed to AI for generating a reply, the quoted content will be removed.
+
+4.3 In artificial intelligence processing, work orders also support adding notes.
+
+4.4 Interactive optimization adjustments for filtering criteria.

@@ -1,0 +1,173 @@
+---
+title: "【V3.3.0】Chatflow Upgrades, New Search Module for Knowledge Base, Faster Livechat Responses, Enhanced Strategy Keyword Matching, Improved Email Integration, and Helpdesk Updates"
+description: "🎉Version 3.3.0 Release Notes🎉In this release, Solvea receives a comprehensive upgrade. Since the launch of Chatflow, we’ve continued to iterate and add new features. The Helpdesk n"
+legacyId: 33455
+legacySlug: "V3.3.0-en-US"
+taxonomy: "log_en"
+category: "Solvea"
+author: "Cassie Zhuang"
+date: "2025-12-05T15:18:41.000Z"
+sourceUrl: "https://www.voc.ai/docs/log/V3.3.0-en-US"
+---
+
+# **🎉**Version 3.3.0 Release Notes**🎉**
+
+In this release, Solvea receives a comprehensive upgrade. Since the launch of Chatflow, we’ve continued to iterate and add new features. The Helpdesk now delivers even higher operational efficiency, while the Knowledge Base, Livechat, and Strategy Matching have all been optimized. Multiple modules have been upgraded simultaneously to enable a more efficient service experience.
+
+# Chatflow Node Upgrades
+
+## Speak Nodes Enhancements
+
+**【Agent Node】 now supports a new “Next Step” setting** and allows connecting to _all_ node types, enabling a fully continuous workflow after the Agent step and preventing flows from getting stuck at the Agent node.
+
+\-Added “Next Step” configuration
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/2bc681bf-fead-4a45-8962-a189e860860c.png)
+
+\-Supports connecting to all node types
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/9fd0c956-6274-4339-863a-0583b61215f0.png)
+
+**【Knowledge Retrieval Node】** now supports customizing the “Next Step”!
+
+**Previously:** The Knowledge Reply node only offered two default next steps—_Resolved_ or _Unresolved_—and did not support custom instructions.
+
+**Now:** You can customize the next-step description to better match your actual business scenarios, offering greater configurability. (If left empty, the system will execute the default logic.)
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/26d7175d-6780-4d08-89fd-c7ee105e21ad.png)
+
+## New Convert-Type Nodes
+
+**【Parameter Extraction Node】** extract target field values directly from the conversation context within Chatflow. This node is designed for decision-making and information-passing scenarios, without relying on global variable logic. It offers greater flexibility and adapts easily to more business workflows.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/6366785e-42ef-4bb8-8eed-1d8b1b80d592.png)
+
+**【Variable Assignment Node】** Flexibly manipulate variable values within Chatflow. You can assign tool outputs or extracted parameters to variables, clear variables when needed, or set specific values. This removes previous limitations and enables more versatile variable usage.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/93fa8ddf-ba89-4529-b94e-f64498ddf9c8.png)
+
+⚠️ These two nodes serve only the Chatflow process and do not affect global variable extraction.
+
+## Listen Node Upgrades
+
+The 【**Information Collector Node】** and 【**Order Extractor Node】** now support adding templates to their questioning phrases, enabling standardized messaging and easier centralized management.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/2289266e-e117-4663-a237-e67430040863.png)
+
+The【**Information Collector Node】** also supports collecting information based on the full conversation context. When enabled, the AI will extract required information from the history, avoiding repetitive questions and improving the customer communication experience.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/1df58c67-ab04-4c24-8f3a-a11503c1a3f0.png)
+
+The 【**Intent Classifier Node】** has been renamed to the 【**Question Classifier Node】**, emphasizing that its core purpose is to route based on the subtype of the user’s question—avoiding confusion with the “Intent” module.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/19b9a451-fe61-4352-b2c4-736f11057179.png)
+
+## Other Enhancements
+
+**Optimized “Next Step” labels across all nodes:** “Resolved” is now **“Collection and Continue”;** “Unresolved” is now **“Fail to collect — transfer to human”.** These descriptions are now more accurate and action-oriented.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/1598b2ad-fd7f-4c04-90ad-7c4407117dd4.png)
+
+Default maximum requests per node increased from **2 rounds to 10 rounds**, preventing premature escalation to human agents when users forget to adjust the settings manually.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/848209c4-57b8-4ab0-98e3-ba5f08af5707.png)
+
+Beginning and signature settings now support variable insertion, allowing for more flexible customization.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/fec3905b-5bfd-48ff-8930-7880c2baaf9b.png)
+
+The **End Node** is now more universally compatible—_all_ nodes can connect to it, resolving previous limitations that made it difficult to terminate a flow cleanly.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/897df7c9-0b9a-4f7a-a1af-f005d8e45ab6.png)
+
+# Knowledge Base Upgrades
+
+A new **Search module** is now available. You can ask any enterprise-related questions here, and the AI will generate answers based on your knowledge base. This helps customer support and service teams quickly retrieve information, generate replies, and respond efficiently to consumer inquiries.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/319fdbb4-c9f1-42ab-a7ac-8d71fa1022d4.png)
+
+# Livechat Response Acceleration
+
+Livechat response speed has been significantly improved. Average reply generation time has been reduced from **16 seconds to 9 seconds**, with initial output appearing in as fast as **4 seconds**.
+
+This delivers a smoother consumer Livechat experience and eliminates long waiting times.
+
+# Strategy Configuration Enhancements
+
+Keyword matching for strategies now supports **Exact Contains / Not Exact Contains** modes, enabling precise identification of individual keywords and significantly improving matching accuracy.
+
+**\-\[Previously\]:** Under the **“Contains” mode**, keyword matching frequently misidentified terms.
+
+For example, if a customer mentioned **“block”**, the system incorrectly recognized it as containing the keyword **“lock”**, resulting in mismatched strategies.
+
+**\-\[Now\]:** Keywords can be matched with much higher precision, ensuring strategies trigger correctly.
+
+For example, if a customer mentions **“block”**, it will _no longer_ be identified as containing the keyword **“lock”**.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/07510a30-992c-4184-8ea6-0b2d6eaea9b3.png)
+
+# Email Integration Enhancements
+
+Email authorization capabilities have been upgraded. Gmail and Outlook now support additional authorization methods beyond API authorization, and other email providers can also switch between multiple authorization methods. This ensures more stable and reliable email sending.
+
+Below are the characteristics of each authorization method:
+
+Authorization Method
+
+Advantages
+
+Disadvantages
+
+API
+
+Simple and easy setup
+
+Sync and sending speed are limited by the email service provider.
+
+Forwarding
+
+New emails sync within minutes — instant connection with no waiting
+
+More complex to configure compared to API
+
+IMAP/SMTP
+
+Highly stable, with only a 10-minute synchronization delay
+
+More complex to configure compared to API
+
+💡 We recommend enabling all available authorization methods. The system will automatically choose the most stable method for getting emails.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/f020ff85-13df-413a-9d80-b7ee8258abb8.png)
+
+# Helpdesk Updates
+
+**Amazon, eBay, Shopline order manual binding upgrade:** Added _Platform Sync_, allowing one-click import of order details during manual binding. (Store name required.)
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/fc44813c-3099-439c-93eb-0c5c7f903276.png)
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/ae3bb9a9-2aad-401e-8c19-ca0358b7e002.png)
+
+**Ticket notes improved:** New “InterNote” reminders ensure important updates aren’t missed. Clicking it shows the full note list for clearer review.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/f870f3a9-f63a-400f-88ad-f1ac1356e0ee.png)
+
+**Flexible input box:** You can switch to a fixed-size input box on the left side to avoid blocking ticket information—making it easier to read and reply simultaneously. (Recommended: keep the left sidebar open.)
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/ea2ef4cf-9e64-4aed-933f-6c745235e8ec.png)
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/7e59229d-27f7-4e72-9122-201b19abe0fa.png)
+
+**Order initialization progress visualization:** After authorizing an e-commerce platform, the initial sync shows real-time progress.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/4a1bd68c-1bf1-47fe-b1a1-d43ab049880f.png)
+
+**Scheduled sending for new tickets:** You can set a send time when creating a new ticket—easily bridging time zone gaps.
+
+![image](https://cdn.shulex-voc.com/shulex/upload/2025-12-05/1d223956-1521-4264-a70c-dcd3e1b7b928.png)
+
+**Amazon order lookup enhanced:** The system can now retrieve order information automatically through the customer’s email, even if no order number is provided—greatly increasing the success rate of identifying orders and accelerating ticket handling.
+
+**Batch ticket export limit added:** Single export is now limited to **5000 tickets**.
+
+**Attachment limits:** When replying via Email, Livechat, or Shopify, attachments are limited to **20 MB**, improving transmission stability.
